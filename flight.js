@@ -742,6 +742,7 @@ export function createRoom(host,signature,variant) {
   }
 
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const desktopLayout=matchMedia('(min-width: 900px) and (min-height: 500px)');
   let last=null, started=null;
   const observer=new ResizeObserver(resize);
   function resize(){
@@ -750,7 +751,8 @@ export function createRoom(host,signature,variant) {
     renderer.setSize(w,h,false);
     camera.aspect=w/h;
     const hfov=variant==='composer'?37:34;
-    camera.fov=2*Math.atan(Math.tan(T.MathUtils.degToRad(hfov)/2)/camera.aspect)*180/Math.PI;
+    const portraitFov=2*Math.atan(Math.tan(T.MathUtils.degToRad(hfov)/2)/camera.aspect)*180/Math.PI;
+    camera.fov=desktopLayout.matches?Math.max(variant==='composer'?47:39,portraitFov):portraitFov;
     camera.updateProjectionMatrix();
     if(reduced && last!==null) draw(last);
   }
@@ -767,8 +769,8 @@ export function createRoom(host,signature,variant) {
     if(variant==='composer'){
       const roomTime=elapsed-3.35;
       const settle=reduced?1:smoothstep(roomTime,0,2.15);
-      camera.position.set(lerp(-1.9,.16,settle)+pan,lerp(2.94,2.25,settle),lerp(5.70,4.85,settle));
-      camera.lookAt(lerp(-1.72,-.48,settle),lerp(2.26,1.57,settle),-1.4);
+      camera.position.set(lerp(-1.9,.16,settle)+pan,lerp(2.94,2.25,settle),lerp(5.70,desktopLayout.matches?5.20:4.85,settle));
+      camera.lookAt(lerp(-1.72,-.48,settle),lerp(2.26,desktopLayout.matches?1.40:1.57,settle),-1.4);
     } else {
       const isArrival=variant==='wrapped' && host.parentElement.classList.contains('mailbox');
       const approach=isArrival?smoothstep(elapsed,0,1.65):1;
@@ -829,7 +831,8 @@ export function createRoom(host,signature,variant) {
     if(variant==='wrapped' && host.classList.contains('delivery-scene')){
       const position=parcel.position.clone().add(new T.Vector3(0,.20,0)).project(camera);
       host.dispatchEvent(new CustomEvent('parcel-position',{detail:{
-        x:(position.x+1)/2, y:(1-position.y)/2*host.clientHeight/host.parentElement.clientHeight
+        x:(position.x+1)/2*host.clientWidth/host.parentElement.clientWidth,
+        y:(1-position.y)/2*host.clientHeight/host.parentElement.clientHeight
       }}));
     }
   }
