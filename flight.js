@@ -315,7 +315,56 @@ function snowField(scene,random) {
   return field;
 }
 
-export function createFlight(host,signature) {
+function makeLandmark(scene,landmark) {
+  if(!Array.isArray(landmark?.parts)) return null;
+  const parts=landmark.parts.slice(0,48).filter(part=>
+    Number.isFinite(part?.height) && part.height>0 &&
+    Array.isArray(part.ring) && part.ring.length>=3 && part.ring.length<=240 &&
+    part.ring.every(pair=>Array.isArray(pair) && pair.length===2 && pair.every(Number.isFinite))
+  );
+  if(!parts.length) return null;
+  const points=parts.flatMap(part=>part.ring);
+  const xs=points.map(([x])=>x), zs=points.map(([,z])=>z);
+  const left=Math.min(...xs), right=Math.max(...xs);
+  const near=Math.min(...zs), far=Math.max(...zs);
+  const tallest=Math.max(...parts.map(part=>part.height));
+  const scale=24/Math.max(1,right-left,far-near,tallest);
+  const centerX=(left+right)/2, centerZ=(near+far)/2;
+  const width=(right-left)*scale, depth=(far-near)*scale, elevation=tallest*scale;
+  const stage=new T.Group();
+  stage.visible=false;
+  scene.add(stage);
+  const stone=material(0xa49691,{roughness:.8});
+  const winterRoof=material(0xc4cbd2,{roughness:.83});
+  for(const part of parts){
+    const shape=new T.Shape();
+    part.ring.forEach(([x,z],i)=>{
+      const px=(x-centerX)*scale, py=(centerZ-z)*scale;
+      if(i===0) shape.moveTo(px,py);
+      else shape.lineTo(px,py);
+    });
+    shape.closePath();
+    const bottom=Number.isFinite(part.minHeight)?Math.max(0,Math.min(part.minHeight,part.height)):0;
+    if(part.height-bottom<.03) continue;
+    const geometry=new T.ExtrudeGeometry(shape,{
+      depth:(part.height-bottom)*scale,bevelEnabled:false,steps:1
+    });
+    geometry.rotateX(-Math.PI/2);
+    mesh(stage,geometry,[winterRoof,stone],0,bottom*scale,0);
+  }
+  if(!stage.children.length){
+    stage.removeFromParent();
+    winterRoof.dispose();
+    stone.dispose();
+    return null;
+  }
+  const light=new T.PointLight(0xffbd80,190,44,1.70);
+  light.position.set(-Math.max(4,width*.38),Math.max(3,elevation*.3),Math.max(5,depth*.7));
+  stage.add(light);
+  return stage;
+}
+
+export function createFlight(host,signature,landmark) {
   const canvas=document.createElement('canvas');
   const context=canvas.getContext('webgl2',{alpha:false,antialias:true});
   if(!context) return null;
@@ -337,6 +386,12 @@ export function createFlight(host,signature) {
   mountainRidge(scene,-187,210,27,0x304969);
   makeForest(scene,random);
   const [roofX,roofY,roofZ]=makeVillage(scene,random);
+  const landmarkShot=makeLandmark(scene,landmark);
+  if(landmarkShot){
+    const x=roofX-5, z=roofZ-24;
+    landmarkShot.position.set(x,height(x,z),z);
+    landmarkShot.scale.setScalar(.73);
+  }
   const {root:sleigh,deer}=makeSleigh(scene);
   const parcel=makeParcel(scene,signature);
   const snow=snowField(scene,random);
@@ -370,6 +425,7 @@ export function createFlight(host,signature) {
     if(lost) return;
     const seconds=time/1000;
     const elapsed=state.elapsed;
+    if(landmarkShot) landmarkShot.visible=Boolean(state.village);
     const pass=((elapsed+1.8)%7)/7;
     sleigh.visible=!state.roof;
     sleigh.position.set(lerp(-13,13,pass),roofY+2.7+Math.sin(pass*Math.PI)*.85,roofZ+1-pass*6);
@@ -385,14 +441,18 @@ export function createFlight(host,signature) {
       puff.material.opacity=Math.sin(Math.PI*age)*.42;
     });
     if(state.village){
-      const angle=elapsed*.44-1.65;
-      const x=roofX+Math.cos(angle)*10, z=roofZ+Math.sin(angle)*12;
+      const angle=landmarkShot ? .17+elapsed*.39 : elapsed*.44-1.65;
+      const progress=elapsed/6;
+      const x=roofX+(landmarkShot?lerp(-9,6,progress):Math.cos(angle)*10);
+      const z=roofZ+(landmarkShot?lerp(1,-4,progress):Math.sin(angle)*12);
       const heightAbove=roofY+2.3+Math.sin(angle*1.5)*.7;
+      sleigh.scale.setScalar(1);
       sleigh.position.set(x,heightAbove,z);
-      sleigh.rotation.set(.045,Math.atan2(Math.sin(angle)*10,-Math.cos(angle)*12),-.24);
-      const camAngle=angle-.39;
+      sleigh.rotation.set(.045,landmarkShot?-1.25:Math.atan2(Math.sin(angle)*10,-Math.cos(angle)*12),-.24);
+      const camAngle=landmarkShot ? 1.05+elapsed*.075 : angle-.39;
       camera.position.set(roofX+Math.cos(camAngle)*19,roofY+3.75,roofZ+Math.sin(camAngle)*21);
-      camera.lookAt(x-Math.sin(angle)*2.2,heightAbove-1.6,z+Math.cos(angle)*2.2);
+      if(landmarkShot) camera.lookAt(roofX+1,roofY+1.4,roofZ-7);
+      else camera.lookAt(x-Math.sin(angle)*2.2,heightAbove-1.6,z+Math.cos(angle)*2.2);
       parcel.visible=false;
     } else if(state.roof){
       camera.position.set(roofX-.16,roofY+5.3,roofZ+3.65);
@@ -421,7 +481,8 @@ export function createFlight(host,signature) {
     const geometries=new Set(),materials=new Set();
     scene.traverse(object=>{
       if(object.geometry) geometries.add(object.geometry);
-      if(object.material) materials.add(object.material);
+      if(Array.isArray(object.material)) object.material.forEach(paint=>materials.add(paint));
+      else if(object.material) materials.add(object.material);
     });
     geometries.forEach(geometry=>geometry.dispose());
     materials.forEach(paint=>{paint.map?.dispose();paint.dispose();});

@@ -3,24 +3,69 @@ import { advance, makeTrack } from './route.js';
 import { cities, distance } from './greeting.js';
 import { makeSleigh } from './flight.js';
 
-// Hand-authored outlines for a stylized globe. Navigation uses city coordinates.
-const land = [
-  [[-168,65],[-149,70],[-127,70],[-117,75],[-94,69],[-80,73],[-64,65],[-55,50],[-65,44],[-78,31],[-81,25],[-89,30],[-98,21],[-87,17],[-78,8],[-83,9],[-96,16],[-108,23],[-117,31],[-125,49],[-139,57],[-155,59],[-167,55]],
-  [[-81,9],[-71,12],[-58,7],[-49,0],[-35,-6],[-40,-21],[-51,-31],[-65,-56],[-73,-48],[-73,-32],[-80,-15]],
-  [[-73,77],[-58,83],[-28,82],[-17,74],[-27,67],[-44,59],[-58,65]],
-  [[-11,36],[-9,44],[-2,48],[8,54],[8,59],[18,70],[32,71],[45,66],[62,71],[83,73],[108,76],[135,73],[156,68],[179,68],[179,62],[161,57],[144,51],[132,48],[128,38],[120,30],[112,23],[106,10],[103,3],[97,12],[94,22],[88,22],[79,8],[73,16],[68,24],[59,26],[54,22],[45,13],[42,18],[36,31],[28,36],[20,40],[13,37],[11,45],[4,43]],
-  [[-17,33],[-1,36],[12,37],[31,31],[36,21],[43,12],[51,11],[43,0],[40,-13],[32,-24],[24,-35],[16,-30],[12,-17],[8,0],[-3,5],[-15,10]],
-  [[112,-23],[116,-15],[129,-12],[138,-16],[144,-11],[154,-26],[151,-36],[139,-39],[129,-33],[116,-35]],
-  [[-10,51],[-7,57],[-3,59],[1,53],[0,50]],[[130,32],[137,35],[143,44],[146,44],[140,35],[134,32]],
-  [[95,5],[105,1],[116,-7],[109,-8],[100,-4]],[[108,6],[117,7],[119,-2],[111,-4]],[[140,-3],[150,-5],[153,-10],[142,-8]],
-  [[166,-47],[176,-41],[178,-35],[173,-37],[171,-43]],[[48,-13],[50,-16],[46,-25],[43,-24]],
-  [[-180,-71],[-120,-74],[-70,-67],[-25,-75],[30,-71],[90,-66],[145,-69],[180,-72],[180,-90],[-180,-90]]
-];
+import { arcs, polygons, transform } from './assets/natural-earth-land.js';
+
 const rad = Math.PI / 180;
 const vector = ({lat,lon},radius=1) => new T.Vector3(radius*Math.cos(lat*rad)*Math.cos(lon*rad),
   radius*Math.sin(lat*rad),-radius*Math.cos(lat*rad)*Math.sin(lon*rad));
 
-function earthTexture() {
+function coastlinePaths(width,height) {
+  const land = new Path2D(), coast = new Path2D();
+  const [scaleX,scaleY] = transform.scale;
+  const [originX,originY] = transform.translate;
+  const coordinates = arcs.map(arc => {
+    let x=0, y=0;
+    return arc.map(([dx,dy]) => {
+      x+=dx;
+      y+=dy;
+      return [originX+x*scaleX,originY+y*scaleY];
+    });
+  });
+  for(const polygon of polygons){
+    const rings=polygon.map(ring=>{
+      const result=[];
+      let previous;
+      for(const index of ring){
+        const arc=index<0?coordinates[~index].slice().reverse():coordinates[index];
+        for(const [lon,lat] of result.length?arc.slice(1):arc){
+          // Unwrap rings across the date line, then draw copies either side of the atlas seam.
+          const next=previous===undefined?lon:lon+360*Math.round((previous-lon)/360);
+          result.push([next,lat]);
+          previous=next;
+        }
+      }
+      return result;
+    });
+    const center=rings[0].reduce((sum,[lon])=>sum+lon,0)/rings[0].length;
+    for(const ring of rings){
+      const ringCenter=ring.reduce((sum,[lon])=>sum+lon,0)/ring.length;
+      const alignment=360*Math.round((center-ringCenter)/360);
+      for(const wrap of [-360,0,360]){
+        const shift=wrap+alignment;
+        const x=lon=>(lon+180+shift)*width/360;
+        const y=lat=>(90-lat)*height/180;
+        const [firstLon,firstLat]=ring[0];
+        land.moveTo(x(firstLon),y(firstLat));
+        coast.moveTo(x(firstLon),y(firstLat));
+        for(const [lon,lat] of ring.slice(1)){
+          land.lineTo(x(lon),y(lat));
+          coast.lineTo(x(lon),y(lat));
+        }
+        const [lastLon]=ring.at(-1);
+        if(Math.abs(lastLon-firstLon)>180){
+          // A ring that circles a pole needs the atlas boundary to close its fill.
+          const pole=firstLat<0?-90:90;
+          land.lineTo(x(lastLon),y(pole));
+          land.lineTo(x(firstLon),y(pole));
+        }
+        land.closePath();
+      }
+    }
+  }
+  return {land,coast};
+}
+
+function earthTexture(places) {
   const canvas = document.createElement('canvas');
   canvas.width = 2048;
   canvas.height = 1024;
@@ -34,25 +79,21 @@ function earthTexture() {
   const ground = context.createLinearGradient(0,0,0,1024);
   ground.addColorStop(0,'#a4b8d0'); ground.addColorStop(.23,'#537784');
   ground.addColorStop(.52,'#3e6865'); ground.addColorStop(1,'#6a819b');
-  context.beginPath();
-  for (const polygon of land) {
-    polygon.forEach(([lon,lat],i) => i ? context.lineTo(x(lon),y(lat)) : context.moveTo(x(lon),y(lat)));
-    context.closePath();
-  }
+  const {land,coast}=coastlinePaths(canvas.width,canvas.height);
   context.fillStyle = ground;
-  context.fill();
+  context.fill(land,'evenodd');
   context.strokeStyle = '#a6c2c5b0';
   context.lineWidth = 1.5;
-  context.stroke();
+  context.stroke(coast);
   context.save();
-  context.clip();
+  context.clip(land,'evenodd');
   for (let i=1;i<2700;i++) {
     const px = (i*827.239)%2048, py = (i*389.791)%1024;
     context.fillStyle = i%5 ? '#c4e2ce24' : '#ffd08b85';
     context.fillRect(px,py,i%7 ? 1 : 2,1);
   }
   context.restore();
-  for (const city of cities) {
+  for (const city of places) {
     const cx = x(city.lon), cy = y(city.lat);
     const halo = context.createRadialGradient(cx,cy,0,cx,cy,19);
     halo.addColorStop(0,'#ffc98152'); halo.addColorStop(1,'#ffc98100');
@@ -66,6 +107,7 @@ function earthTexture() {
   const texture = new T.CanvasTexture(canvas);
   texture.colorSpace = T.SRGBColorSpace;
   texture.anisotropy = 4;
+  texture.wrapS = T.RepeatWrapping;
   return texture;
 }
 
@@ -92,7 +134,8 @@ export function createGlobe(host, from, destination) {
   key.position.set(1,2,1);
   camera.add(key,key.target);
   const sphere = new T.SphereGeometry(1,120,72);
-  const map = earthTexture();
+  const places = [...new Map([from,destination,...cities].filter(Boolean).map(city=>[city.label,city])).values()];
+  const map = earthTexture(places);
   scene.add(new T.Mesh(sphere,new T.ShaderMaterial({
     uniforms:{map:{value:map}},
     vertexShader:globeVertex,
@@ -162,7 +205,7 @@ export function createGlobe(host, from, destination) {
   const cityLayer = document.createElement('div');
   cityLayer.className = 'city-layer';
   host.append(renderer.domElement,cityLayer);
-  const labels = [...new Map([from,destination,...cities].filter(Boolean).map(city=>[city.label,city])).values()].map(city=>{
+  const labels = places.map(city=>{
     const node=document.createElement('span');
     node.textContent=city.label.split(',')[0];
     node.hidden=true;

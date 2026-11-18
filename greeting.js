@@ -46,6 +46,8 @@ export function cleanPlace(place) {
   return result;
 }
 
+export const landmarkId = value => typeof value === 'string' && /^osm\/-?\d{1,7}\/-?\d{1,7}$/.test(value) ? value : undefined;
+
 export function makeLink(card, base = location.href) {
   const url = new URL(base);
   url.hash = 'gift=' + encodeURIComponent(JSON.stringify({...card,id:crypto.randomUUID?.() || undefined}));
@@ -65,6 +67,7 @@ export function readLink(hash) {
     v:1, to: card.to.trim(), note: card.note.trim(), ink,
     from: cleanPlace(card.from) || LAPLAND, destination: cleanPlace(card.destination),
     route: typeof card.route === 'string' && card.route.length <= 780 ? card.route : '',
+    landmark: landmarkId(card.landmark),
     bank: ['wide', 'smooth', 'quick'].includes(card.bank) ? card.bank : 'smooth'
   };
 }

@@ -1,4 +1,4 @@
-import { cities, LAPLAND, cityName, findCities, exactCity, cleanPlace, distance, makeLink, readLink, inkPath } from './greeting.js';
+import { cities, LAPLAND, cityName, findCities, exactCity, cleanPlace, distance, makeLink, readLink, inkPath, landmarkId } from './greeting.js';
 import { advance, bearing, decodeRoute, encodeRoute, makeTrack, hasCoordinates } from './route.js';
 import { unlockAudio, playCue, playAmbience, toggleMuted, isMuted } from './music.js';
 
@@ -68,27 +68,49 @@ function home(invalid = false) {
   on('#make', () => { if (!isMuted()) unlockAudio(); compose(true); });
 }
 
-function mountCity(input, choices, initial) {
-  let selected = initial;
+function mountCity(input, choices, initial, signal) {
+  let selected = initial, timer, search;
   input.value = initial?.label || '';
-  function close() { choices.replaceChildren(); }
+  function close() {
+    clearTimeout(timer);
+    search?.abort();
+    choices.replaceChildren();
+  }
+  signal.addEventListener('abort',close,{once:true});
   function set(place) {
     selected = place;
     input.value = place?.label || '';
     close();
+  }
+  function append(city) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = city.label;
+    button.addEventListener('click', () => { set(city); input.focus(); });
+    choices.append(button);
   }
   input.addEventListener('input', () => {
     selected = null;
     close();
     const query = input.value.trim();
     if (!query) return;
-    for (const city of findCities(query)) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.textContent = city.label;
-      button.addEventListener('click', () => { set(city); input.focus(); });
-      choices.append(button);
-    }
+    const local = findCities(query);
+    local.forEach(append);
+    if (Array.from(query).length < 2) return;
+    timer = setTimeout(async () => {
+      const current = new AbortController();
+      search = current;
+      try {
+        const response = await fetch('./api/cities?q='+encodeURIComponent(query),{signal:current.signal});
+        if (!response.ok) return;
+        const matches = await response.json();
+        if (!Array.isArray(matches) || current.signal.aborted || selected || input.value.trim() !== query) return;
+        for (const row of matches) {
+          const city = cleanPlace(row);
+          if (city && hasCoordinates(city) && !local.some(place => distance(place,city)<3 && cityName(place)===cityName(city))) append(city);
+        }
+      } catch { /* Built-in cities and a custom city label remain available. */ }
+    },240);
   });
   return { set, read: () => selected || exactCity(input.value) || cleanPlace({label:input.value}) };
 }
@@ -164,9 +186,10 @@ function compose(enter = false) {
           <p id="lookup" class="status" aria-live="polite"></p>
           <label>To city <input id="destination" autocomplete="off" maxlength="80" placeholder="Search or enter a city"></label>
           <div id="to-matches" class="suggestions"></div>
-          <p class="hint">Choose a listed destination to steer there and see the distance. Any other city can appear on the parcel.</p>
+          <p class="hint">Choose a matching city to map the flight. A custom city name can also appear on the parcel.</p>
         </div>
       </details>
+      <p class="data-credit">City search data by <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a></p>
       <button class="button" type="submit">Wrap the card</button>
     </form>
     </dialog>
@@ -210,10 +233,10 @@ function compose(enter = false) {
   });
   $('#to').value = draft.to;
   $('#note').value = draft.note;
-  const from = mountCity($('#from'),$('#from-matches'),draft.from);
-  const destination = mountCity($('#destination'),$('#to-matches'),draft.destination);
-  const clear = mountSignature($('.signature'),draft.ink);
   const controller = new AbortController();
+  const from = mountCity($('#from'),$('#from-matches'),draft.from,controller.signal);
+  const destination = mountCity($('#destination'),$('#to-matches'),draft.destination,controller.signal);
+  const clear = mountSignature($('.signature'),draft.ink);
   const stopSound = teardown;
   teardown = () => { stopSound(); controller.abort(); };
   on('#clear-ink',clear);
@@ -465,6 +488,26 @@ function closestCity(point, endpoints) {
   return nearest;
 }
 
+function requestLandmark(card) {
+  const destination = card.destination;
+  if (!hasCoordinates(destination) || reduced.matches) return null;
+  const query = new URLSearchParams({
+    lat:destination.lat.toFixed(4),lon:destination.lon.toFixed(4)
+  });
+  if (card.landmark) query.set('id',card.landmark);
+  const pending = {value:null};
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(),10000);
+  pending.response = fetch('./api/landmark?'+query,{signal:controller.signal})
+    .then(response => response.ok ? response.json() : null)
+    .then(result => {
+      if (typeof result?.label === 'string' && Array.isArray(result.parts) && result.parts.length) pending.value=result;
+    })
+    .catch(() => {})
+    .finally(() => clearTimeout(timer));
+  return pending;
+}
+
 function beginDelivery(card, preview = false) {
   if (reduced.matches) receive(card,false,preview);
   else flight(card,true,preview);
@@ -495,6 +538,7 @@ function flight(card, viewer, preview = false, opened = false) {
   label('#route-title',viewer ? `For ${card.to}` : (destination ? cityName(destination) : 'Christmas Eve flight'));
   label('#route-sub',viewer ? (destination ? `${cityName(from)} → ${cityName(destination)}` : `A Christmas delivery from ${cityName(from)}`) : `Departing from ${cityName(from)}`);
   bindSound('flight',!viewer || soundWanted);
+  const landmark = viewer && opened ? null : requestLandmark(card);
   const stopSound = teardown;
   let point = from, heading = bearing(from,end), total = 0, last = null, frame, engine;
   let cancelled = false, sampleTime = 0, trace = [from], replayPause = reduced.matches ? 0 : 1.65;
@@ -516,7 +560,7 @@ function flight(card, viewer, preview = false, opened = false) {
       $(opened ? '.letter h2' : '#open').focus({preventScroll:true});
       return;
     }
-    rooftop({...card,route:encodeRoute(planned)});
+    rooftop({...card,route:encodeRoute(planned)},false,false,landmark);
   }
   let glowing = false;
   if (!viewer) label('#guidance','Santa is taking the scenic route');
@@ -547,7 +591,7 @@ function flight(card, viewer, preview = false, opened = false) {
         ({ point,heading } = next);
       }
       if (replayKm >= replay.length) {
-        if (viewer && !opened) { rooftop(card,true,preview); return; }
+        if (viewer && !opened) { rooftop(card,true,preview,landmark); return; }
         land(); return;
       }
     }
@@ -570,13 +614,14 @@ function flight(card, viewer, preview = false, opened = false) {
   teardown = () => { cancelled = true; cancelAnimationFrame(frame); engine?.dispose(); stopSound(); };
 }
 
-function rooftop(card, viewer = false, preview = false) {
+function rooftop(card, viewer = false, preview = false, landmark = null) {
   if (reduced.matches) { if(viewer) receive(card,false,preview); else share(card); return; }
   let village = !reduced.matches;
   show(`<section class="screen roof-screen${village ? ' village-pass' : ''}">
     <div class="art" aria-hidden="true"></div>
     <div class="bottom"><p class="eyebrow" id="roof-stage"></p><h1 id="roof-title"></h1><p class="lead" id="roof-line"></p>
-    <button id="skip" class="text">${viewer ? 'Skip to gift' : 'Go to sharing'}</button></div>
+    <button id="skip" class="text">${viewer ? 'Skip to gift' : 'Go to sharing'}</button>
+    <p id="map-credit" class="data-credit" hidden>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a></p></div>
   </section>`);
   const place = card.destination ? cityName(card.destination) : '';
   label('#roof-title',place ? 'Above ' + place : 'One more stop');
@@ -586,7 +631,7 @@ function rooftop(card, viewer = false, preview = false) {
     if (viewer) {
       receive(card,false,preview);
       $('#open').focus({preventScroll:true});
-    } else share(card);
+    } else share({...card,landmark:landmarkId(landmark?.value?.id)});
   }
   function setStage() {
     label('#roof-stage',village ? 'THE FINAL APPROACH' : 'AT THE ROOFTOP');
@@ -605,13 +650,25 @@ function rooftop(card, viewer = false, preview = false) {
     village = false;
     start = performance.now();
     $('.roof-screen').classList.remove('village-pass');
+    $('#map-credit').hidden=true;
     setStage();
     timer = setTimeout(drop,950);
   }
   setStage();
   on('#skip',finish);
-  import('./flight.js').then(({createFlight}) => {
-    if (!done) renderer = createFlight(host,card.ink);
+  import('./flight.js').then(async ({createFlight}) => {
+    if (viewer && landmark && !landmark.value) {
+      let deadline;
+      await Promise.race([landmark.response,new Promise(resolve => { deadline=setTimeout(resolve,650); })]);
+      clearTimeout(deadline);
+    }
+    if (done) return;
+    const model = viewer ? landmark?.value : null;
+    renderer = createFlight(host,card.ink,model);
+    if (renderer && model) {
+      label('#roof-line',model.label);
+      $('#map-credit').hidden=false;
+    }
   }).catch(() => {}).finally(() => {
     if (done) return;
     if (!renderer && village) reachRoof();

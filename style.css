@@ -252,3 +252,5 @@ summary{cursor:pointer;min-height:49px;padding:14px 0;color:#f4d4a2}
   .delivery .parcel-hit{left:31.5%;top:55%}
   .delivery .letter{padding:28px}
 }
+.data-credit{font-size:11px;line-height:1.5;margin:10px 0;color:inherit}
+.data-credit a{color:inherit;text-underline-offset:2px}
