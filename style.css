@@ -201,3 +201,5 @@ summary{cursor:pointer;min-height:49px;padding:14px 0;color:#f4d4a2}
  background:repeating-linear-gradient(105deg,transparent 0 14px,#84ffae34 21px,transparent 39px),linear-gradient(168deg,transparent 24%,#73ffae38 44%,#a884f960 57%,transparent 77%);
  mask-image:radial-gradient(ellipse at center,#000 22%,transparent 69%);transform:skewY(-11deg);mix-blend-mode:screen}
 .under-aurora .globe-art::after{opacity:1}
+.link-label{margin-top:8px;text-align:left;font-size:12px;color:#ffe1b0}
+.link-label .share-field{margin:0;background:#31252c;border-color:#a18369;color:#fff1dc}

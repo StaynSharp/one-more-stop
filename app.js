@@ -1,6 +1,6 @@
 import { cities, LAPLAND, cityName, findCities, exactCity, cleanPlace, distance, makeLink, readLink, inkPath } from './greeting.js';
 import { advance, bearing, record, decodeRoute, encodeRoute, makeTrack, hasCoordinates } from './route.js';
-import { playCue, playAmbience, toggleMuted, isMuted } from './music.js';
+import { unlockAudio, playCue, playAmbience, toggleMuted, isMuted } from './music.js';
 
 const app = document.querySelector('#app');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -65,7 +65,7 @@ function home(invalid = false) {
   </section>`);
   mountScenery($('.art'),'cover');
   bindSound('night');
-  on('#make', () => compose(true));
+  on('#make', () => { if (!isMuted()) unlockAudio(); compose(true); });
 }
 
 function mountCity(input, choices, initial) {
@@ -279,7 +279,7 @@ function metric(card) {
 function bindSound(kind,start = false) {
   let stop = () => {}, playing = false;
   function sync() {
-    label('#sound',playing ? 'Mute sound' : 'Play music');
+    label('#sound',playing ? 'Mute sound' : 'Tap for sound');
     $('#sound').setAttribute('aria-pressed',String(playing));
   }
   function begin() {
@@ -290,7 +290,7 @@ function bindSound(kind,start = false) {
     sync();
   }
   on('#sound', () => {
-    if (!playing) begin();
+    if (!playing) { unlockAudio(); begin(); }
     else { stop(); toggleMuted(); soundWanted = false; playing = false; sync(); }
   });
   if (start && !isMuted()) begin();
@@ -311,7 +311,7 @@ function share(card) {
         <button class="button secondary" id="postcard">Share a public postcard</button>
         <div class="share-actions"><button class="text" id="copy">Copy link</button><button class="text" id="preview">Preview greeting</button><button class="text" id="edit">Edit</button></div>
       </div>
-      <input class="share-field" id="link" readonly aria-label="Greeting link" hidden>
+      <label class="link-label">Your greeting link<input class="share-field" id="link" readonly aria-label="Greeting link"></label>
       <p class="status" id="share-status" role="status"></p>
     </div>
   </section>`);
@@ -326,6 +326,7 @@ function share(card) {
   mountScenery(art,'wrapped');
   const url = makeLink(card);
   $('#link').value = url;
+  $('#link').addEventListener('focus',event => event.target.select());
   async function copy() {
     try {
       await navigator.clipboard.writeText(url);
@@ -340,7 +341,7 @@ function share(card) {
   }
   on('#copy',copy);
   on('#share',async () => {
-    const data = {title:'One More Stop', text:'A Christmas delivery for you.',url};
+    const data = {url};
     if (navigator.share && (!navigator.canShare || navigator.canShare(data))) {
       try { await navigator.share(data); return; } catch (error) { if (error.name === 'AbortError') return; }
     }
@@ -439,6 +440,7 @@ function receive(card, opened = false, preview = false, alreadyRead = false) {
     const hotspot = $('#open');
     hotspot.innerHTML = '<span>Unwrap</span>';
     on('#open',() => {
+      if (!isMuted()) { unlockAudio(); soundWanted = true; }
       const stop = playCue('open');
       receive(card,true,preview);
       const previous = teardown;

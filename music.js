@@ -21,17 +21,33 @@ function tone(note, time, length, volume, type = 'sine') {
   return source;
 }
 
+function getAudio() {
+  const Audio = globalThis.AudioContext || globalThis.webkitAudioContext;
+  audio ??= new Audio();
+  if (!bus) {
+    bus = audio.createGain();
+    bus.gain.value = muted ? 0 : .24;
+    bus.connect(audio.destination);
+  }
+  return audio;
+}
+
+export function unlockAudio() {
+  try {
+    const context = getAudio();
+    if (context.state === 'running') return;
+    context.resume().catch(() => {});
+    const pulse = context.createBufferSource();
+    pulse.buffer = context.createBuffer(1,1,context.sampleRate);
+    pulse.connect(context.destination);
+    pulse.start();
+  } catch { /* Sound controls remain available for another attempt. */ }
+}
+
 export function playCue(kind) {
   if (muted) return () => {};
   try {
-    const Audio = globalThis.AudioContext || globalThis.webkitAudioContext;
-    audio ??= new Audio();
-    if (!bus) {
-      bus = audio.createGain();
-      bus.gain.value = .24;
-      bus.connect(audio.destination);
-    }
-    audio.resume().catch(() => {});
+    getAudio();
     const notes = kind === 'bank'
       ? [[0,55],[.25,62],[.55,69],[.8,74],[1.2,76],[1.6,81],[2.35,79],[3.1,74],[4,71],[4.75,67]]
       : [[0,62],[.38,67],[.8,71],[1.3,74]];

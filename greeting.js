@@ -48,7 +48,7 @@ export function cleanPlace(place) {
 
 export function makeLink(card, base = location.href) {
   const url = new URL(base);
-  url.hash = 'gift=' + encodeURIComponent(JSON.stringify(card));
+  url.hash = 'gift=' + encodeURIComponent(JSON.stringify({...card,id:crypto.randomUUID?.() || undefined}));
   return url.href;
 }
 
