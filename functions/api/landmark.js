@@ -213,7 +213,7 @@ function pickLandmarks(pois, lat, lon) {
     const distance = range(poiLat,poiLon,lat,lon);
     if (distance > cityRadius) continue;
     const name = label.trim().slice(0,100);
-    if (/\b(ruins|former|commemorative|plaque|statue|column|obelisk|fragment)\b/i.test(name)) continue;
+    if (/\b(ruins|former|commemorative|plaque|statue|column|obelisk|fragment|tree|ginkgo)\b|樹木|銀杏|イチョウ/i.test(name)) continue;
     const distinctive = /\b(cathedral|opera house|palace|castle|basilica)\b/i.test(name);
     if (!distinctive && category < 7) continue;
     if (category >= 9 && !distinctive && properties.class === 'historic' && !properties['name:en']) continue;
@@ -294,7 +294,7 @@ async function wikipediaLandmarks(lat, lon, pinned) {
     const coordinate = page.coordinates?.[0];
     if (!coordinate || typeof page.title !== 'string') continue;
     const description = page.description || '';
-    if (/\b(column|obelisk|statue|plaque)\b/i.test(page.title)) continue;
+    if (/\b(column|obelisk|statue|plaque|tree|ginkgo)\b|樹木|銀杏|イチョウ/i.test(page.title)) continue;
     const distance = range(coordinate.lat,coordinate.lon,center.lat,center.lon);
     const views = Object.values(page.pageviews || {}).reduce((sum,value)=>sum+(Number(value)||0),0);
     if (!/\b(tower|cathedral|palace|castle|museum|theatre|opera house|building|monument|basilica|fortress|church|library|city hall|temple|mosque|synagogue|shrine|arena)\b/i.test(description) ||
@@ -362,7 +362,7 @@ export async function onRequestGet({request, waitUntil}) {
   // Bucket adjacent requests so repeat greetings toward one city use one cached result.
   const centerLat = Number(lat.toFixed(3)), centerLon = Number(lon.toFixed(3));
   const cacheUrl = new URL(request.url);
-  cacheUrl.pathname = '/api/landmark-cache-v2';
+  cacheUrl.pathname = '/api/landmark-cache-v3';
   cacheUrl.search = new URLSearchParams({lat:centerLat,lon:centerLon,id:id || ''}).toString();
   const cache = globalThis.caches?.default;
   try {
