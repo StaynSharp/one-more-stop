@@ -34,6 +34,7 @@ function getAudio() {
 
 export function unlockAudio() {
   try {
+    if (navigator.audioSession) navigator.audioSession.type = 'playback';
     const context = getAudio();
     if (context.state === 'running') return;
     context.resume().catch(() => {});
