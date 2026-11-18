@@ -1,5 +1,5 @@
 import { cities, LAPLAND, cityName, findCities, exactCity, cleanPlace, distance, makeLink, readLink, inkPath } from './greeting.js';
-import { advance, bearing, record, decodeRoute, encodeRoute, makeTrack, hasCoordinates } from './route.js';
+import { advance, bearing, decodeRoute, encodeRoute, makeTrack, hasCoordinates } from './route.js';
 import { unlockAudio, playCue, playAmbience, toggleMuted, isMuted } from './music.js';
 
 const app = document.querySelector('#app');
@@ -478,7 +478,8 @@ function flight(card, viewer, preview = false, opened = false) {
   const directTrack = makeTrack([from,end]);
   const midpoint = directTrack.at(directTrack.length*.48);
   const aurora = advance(midpoint.point,midpoint.heading-90,Math.min(950,Math.max(85,directTrack.length*.16)));
-  const replay = makeTrack(saved.length > 1 ? saved : [from,end]);
+  const planned = [from,aurora,end];
+  const replay = makeTrack(viewer ? (saved.length > 1 ? saved : [from,end]) : planned);
   const scenic = !destination && saved.length < 2;
   show(`<section class="screen globe-screen">
     <header class="header">${viewer ? '<span></span>' : '<button class="text" id="leave">‹ Back</button>'}<button class="text" id="sound">Play music</button></header>
@@ -487,7 +488,7 @@ function flight(card, viewer, preview = false, opened = false) {
     <div class="flight-console">
       ${scenic ? '' : '<div class="distance-console"><div><strong id="odometer">0 km</strong><small>traveled</small></div><div><strong id="remaining"></strong><small>to destination</small></div><button id="unit" class="text">Show mi</button></div>'}
       <p class="hint" id="guidance" aria-live="polite"></p>
-      <div class="stack">${viewer ? '' : '<button class="button secondary" id="detour">Bank toward the aurora</button>'}
+      <div class="stack">
       <button class="text" id="skip">${viewer ? (opened ? 'Back to the card' : 'Skip to the gift') : 'Skip to the rooftop'}</button></div>
     </div>
   </section>`);
@@ -496,10 +497,9 @@ function flight(card, viewer, preview = false, opened = false) {
   bindSound('flight',!viewer || soundWanted);
   const stopSound = teardown;
   let point = from, heading = bearing(from,end), total = 0, last = null, frame, engine;
-  let cancelled = false, sampleTime = 0, points = [], trace = [from], replayPause = reduced.matches ? 0 : 1.65;
+  let cancelled = false, sampleTime = 0, trace = [from], replayPause = reduced.matches ? 0 : 1.65;
   const phase = viewer ? 'replay' : 'auto';
-  let replayLeg = replay, replayKm = 0;
-  record(points,from);
+  let replayKm = 0;
   let flyover = '';
   function update() {
     const nearby = closestCity(point, [from, destination]);
@@ -510,32 +510,19 @@ function flight(card, viewer, preview = false, opened = false) {
     label('#remaining',formatKm(viewer ? Math.max(0,replay.length-total) : distance(point,end)));
     label('#unit',unit === 'km' ? 'Show mi' : 'Show km');
   }
-  function land(skip = false) {
+  function land() {
     if (viewer) {
       receive(card,opened,preview,opened);
       $(opened ? '.letter h2' : '#open').focus({preventScroll:true});
       return;
     }
-    if (skip && point !== end) {
-      record(points,point);
-      record(points,end);
-    }
-    const next = {...card,route:encodeRoute(points)};
-    rooftop(next);
+    rooftop({...card,route:encodeRoute(planned)});
   }
-  let detoured = false, glowing = false;
+  let glowing = false;
+  if (!viewer) label('#guidance','Santa is taking the scenic route');
   if (!scenic) on('#unit',() => { unit = unit === 'km' ? 'mi' : 'km'; update(); });
   if (!viewer) on('#leave',() => compose());
-  on('#skip',() => land(true));
-  if (!viewer) on('#detour',() => {
-    if (detoured) return;
-    detoured = true;
-    record(points,point);
-    replayLeg = makeTrack([point,aurora,end]);
-    replayKm = 0;
-    $('#detour').hidden = true;
-    label('#guidance','Banking toward the northern lights');
-  });
+  on('#skip',land);
   update();
   let ready = false;
   import('./globe.js').then(({createGlobe}) => {
@@ -551,24 +538,22 @@ function flight(card, viewer, preview = false, opened = false) {
     if (replayPause > 0) {
       replayPause -= dt;
     } else if (phase === 'auto' || phase === 'replay') {
-      const speed = replayLeg.length/(reduced.matches ? 3.6 : viewer ? 7.8 : 10);
-      replayKm = Math.min(replayLeg.length,replayKm+speed*dt);
-      const next = replayLeg.at(replayKm);
+      const speed = replay.length/(reduced.matches ? 3.6 : viewer ? 7.8 : 10);
+      replayKm = Math.min(replay.length,replayKm+speed*dt);
+      const next = replay.at(replayKm);
       if (next.point) {
         if (viewer) total = replayKm;
         else total += distance(point,next.point);
         ({ point,heading } = next);
       }
-      if (replayKm >= replayLeg.length) {
+      if (replayKm >= replay.length) {
         if (viewer && !opened) { rooftop(card,true,preview); return; }
-        if (!viewer) record(points,end);
         land(); return;
       }
     }
-    if (phase !== 'ready' && sampleTime >= .24 && replayPause <= 0) {
+    if (sampleTime >= .24 && replayPause <= 0) {
       sampleTime = 0;
-      if (!viewer) record(points,point);
-      trace = viewer ? [...trace,point] : [...points];
+      trace = [...trace,point];
       update();
     }
     const nearLights = distance(point,aurora)<Math.min(500,Math.max(55,directTrack.length*.075));
@@ -578,8 +563,6 @@ function flight(card, viewer, preview = false, opened = false) {
       label('#guidance',glowing ? 'Under the northern lights' : '');
       if(glowing && soundWanted) playCue('open');
     }
-    const detour=$('#detour');
-    if(detour && !detoured && replayKm > replayLeg.length*.38) detour.hidden=true;
     engine?.draw(point,heading,now,phase,0,trace);
     frame = requestAnimationFrame(tick);
   }
