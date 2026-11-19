@@ -492,7 +492,7 @@ function requestLandmark(card) {
   const destination = card.destination;
   if (!hasCoordinates(destination) || reduced.matches) return null;
   const query = new URLSearchParams({
-    lat:destination.lat.toFixed(4),lon:destination.lon.toFixed(4),rev:'2'
+    lat:destination.lat.toFixed(4),lon:destination.lon.toFixed(4),rev:'3'
   });
   if (card.landmark) query.set('id',card.landmark);
   const pending = {value:null};
