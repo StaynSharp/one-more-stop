@@ -1,3 +1,5 @@
+import { knownLandmark } from './landmark-profiles.js';
+
 // OpenFreeMap serves OpenMapTiles vector data. Read only the two layers needed
 // for this shot so none of the map data or decoding code ships to the browser.
 const tileOrigin = 'https://tiles.openfreemap.org';
@@ -357,6 +359,8 @@ export async function onRequestGet({request, waitUntil}) {
   if (!Number.isFinite(lat) || Math.abs(lat) > maxMercatorLat || !Number.isFinite(lon) || Math.abs(lon) > 180) {
     return new Response('null',{status:400,headers});
   }
+  const profile = knownLandmark(lat,lon,id);
+  if (profile) return Response.json(profile,{headers:{'Cache-Control':'public, max-age=3600'}});
   const pinned = id ? readId(id,lat,lon) : undefined;
   if (id && !pinned) return new Response('null',{status:400,headers});
   // Bucket adjacent requests so repeat greetings toward one city use one cached result.
@@ -371,7 +375,8 @@ export async function onRequestGet({request, waitUntil}) {
   } catch { /* The map is still usable without cache access. */ }
   try {
     // Derive search coordinates from the tile center so cache hits are deterministic.
-    const landmark = await discover(centerLat,centerLon,pinned,id);
+    const landmark = await discover(centerLat,centerLon,pinned,id) ||
+      (pinned ? await discover(centerLat,centerLon,undefined,null) : null);
     const response = Response.json(landmark,{headers:{'Cache-Control':landmark?'public, max-age=604800':'public, max-age=900'}});
     if (cache && waitUntil) waitUntil(cache.put(cacheUrl.href,response.clone()).catch(()=>{}));
     return response;

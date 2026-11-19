@@ -492,7 +492,7 @@ function requestLandmark(card) {
   const destination = card.destination;
   if (!hasCoordinates(destination) || reduced.matches) return null;
   const query = new URLSearchParams({
-    lat:destination.lat.toFixed(4),lon:destination.lon.toFixed(4)
+    lat:destination.lat.toFixed(4),lon:destination.lon.toFixed(4),rev:'2'
   });
   if (card.landmark) query.set('id',card.landmark);
   const pending = {value:null};
@@ -667,7 +667,7 @@ function rooftop(card, viewer = false, preview = false, landmark = null) {
     renderer = createFlight(host,card.ink,model);
     if (renderer && model) {
       label('#roof-line',model.label);
-      $('#map-credit').hidden=false;
+      $('#map-credit').hidden=model.source!=='OpenStreetMap';
     }
   }).catch(() => {}).finally(() => {
     if (done) return;
