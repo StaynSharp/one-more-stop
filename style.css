@@ -254,3 +254,17 @@ summary{cursor:pointer;min-height:49px;padding:14px 0;color:#f4d4a2}
 }
 .data-credit{font-size:11px;line-height:1.5;margin:10px 0;color:inherit}
 .data-credit a{color:inherit;text-underline-offset:2px}
+
+.standalone-flag{height:100svh;min-height:530px;justify-content:space-between;text-align:center;isolation:isolate}
+.standalone-flag .flight-art{position:absolute;inset:0;z-index:-2;background:#17253d}
+.standalone-flag .flight-art canvas{width:100%;height:100%;display:block}
+.standalone-flag .header{background:linear-gradient(#071123bd,transparent);z-index:1}
+.standalone-flag .bottom{background:linear-gradient(transparent,#101b26eb 35%,#101b26);padding-top:50px}
+.standalone-flag h1{font-size:clamp(40px,10vw,62px)}
+.standalone-flag .lead{margin:10px auto 12px}
+.standalone-flag .dispatch{position:absolute;top:72px;left:24px;display:grid;text-align:left;border-left:1px solid #efcfaa90;padding-left:10px;text-shadow:0 2px 8px #000}
+.standalone-flag .dispatch small{font-family:var(--serif);font-style:italic}
+.standalone-flag .star{display:grid;place-items:center;margin:8px auto;border:1px solid #efcfaaa0;background:#101b26a0;color:#efcfaa;width:70px;height:70px;border-radius:50%;touch-action:none}
+.standalone-flag .star svg{width:40px;height:40px;fill:currentColor}
+.standalone-flag .star[data-held="true"],.standalone-flag .star:disabled{background:#efcfaa;color:#493318;box-shadow:0 0 48px #ffd074}
+@media(min-width:900px) and (min-height:500px){.standalone-flag .bottom{width:480px;margin:0 auto;padding-bottom:35px}.standalone-flag .dispatch{left:6vw}}

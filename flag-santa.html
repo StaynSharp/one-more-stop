@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101b26">
+<title>Flag Santa Down · One More Stop</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="app">
+  <section class="screen flight standalone-flag">
+    <div class="flight-art" aria-hidden="true"></div>
+    <header class="header"><a class="text" href="./">‹ One More Stop</a><button class="text" id="sound">Tap for sound</button></header>
+    <div class="dispatch"><small>Christmas Eve</small><strong>Santa is flying nearby</strong></div>
+    <div class="bottom">
+      <h1>Flag Santa down</h1>
+      <p class="lead" id="flag-status">Hold the star and release it as Santa flies past.</p>
+      <button id="star" class="star" type="button" aria-label="Signal Santa"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2l5.1 15.9L46 24l-16.9 6.1L24 46l-5.1-15.9L2 24l16.9-6.1z"/></svg></button>
+      <a class="text" href="./">Make a greeting</a>
+    </div>
+  </section>
+</main>
+<script type="module" src="./flag-santa.js"></script>
+</body>
+</html>

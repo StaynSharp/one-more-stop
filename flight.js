@@ -396,6 +396,13 @@ export function createFlight(host,signature,landmark) {
   const parcel=makeParcel(scene,signature);
   const snow=snowField(scene,random);
   const smokeMap=softParticle();
+  const signalLight=new T.PointLight(0xffd174,0,28,1.5);
+  signalLight.position.set(roofX,roofY+3,roofZ);
+  scene.add(signalLight);
+  const signal=new T.Mesh(new T.ConeGeometry(.65,15,16,1,true),
+    new T.MeshBasicMaterial({color:0xffcf74,transparent:true,opacity:0,depthWrite:false,side:T.DoubleSide,blending:T.AdditiveBlending}));
+  signal.position.set(roofX,roofY+7.5,roofZ);
+  scene.add(signal);
   const puffs=Array.from({length:16},(_,i)=>{
     const puff=new T.Sprite(new T.SpriteMaterial({map:smokeMap,color:0xabbbd4,transparent:true,depthWrite:false}));
     puff.renderOrder=2;
@@ -425,6 +432,9 @@ export function createFlight(host,signature,landmark) {
     if(lost) return;
     const seconds=time/1000;
     const elapsed=state.elapsed;
+    const signalStrength=state.held ? .14 : state.signal!==null && state.signal!==undefined ? Math.max(0,.26-state.signal*.055) : 0;
+    signal.material.opacity=signalStrength;
+    signalLight.intensity=signalStrength*150;
     if(landmarkShot) landmarkShot.visible=Boolean(state.village);
     const pass=((elapsed+1.8)%7)/7;
     sleigh.visible=!state.roof;
@@ -441,7 +451,7 @@ export function createFlight(host,signature,landmark) {
       puff.material.opacity=Math.sin(Math.PI*age)*.42;
     });
     if(state.village){
-      const angle=landmarkShot ? .17+elapsed*.39 : elapsed*.44-1.65;
+      const angle=landmarkShot ? .17+elapsed*.39 : (state.signal!==undefined ? (elapsed%13)*.44-1.65 : elapsed*.44-1.65);
       const progress=elapsed/6;
       const x=roofX+(landmarkShot?lerp(-9,6,progress):Math.cos(angle)*10);
       const z=roofZ+(landmarkShot?lerp(1,-4,progress):Math.sin(angle)*12);
