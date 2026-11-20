@@ -50,6 +50,7 @@ export const landmarkId = value => typeof value === 'string' && /^osm\/-?\d{1,7}
 
 export function makeLink(card, base = location.href) {
   const url = new URL(base);
+  url.searchParams.delete('g');
   url.hash = 'gift=' + encodeURIComponent(JSON.stringify({...card,id:crypto.randomUUID?.() || undefined}));
   return url.href;
 }
@@ -70,6 +71,60 @@ export function readLink(hash) {
     landmark: landmarkId(card.landmark),
     bank: ['wide', 'smooth', 'quick'].includes(card.bank) ? card.bank : 'smooth'
   };
+}
+
+
+function base64Url(bytes) {
+  let binary = '';
+  for (const byte of bytes) binary += String.fromCharCode(byte);
+  return btoa(binary).replaceAll('+','-').replaceAll('/','_').replace(/=+$/, '');
+}
+
+function decodeBase64Url(value) {
+  if (typeof value !== 'string' || !/^[A-Za-z0-9_-]+$/.test(value)) throw new Error('Invalid greeting link');
+  const binary = atob(value.replaceAll('-','+').replaceAll('_','/'));
+  return Uint8Array.from(binary, char => char.charCodeAt(0));
+}
+
+export async function makeShortLink(card, base = location.href) {
+  if (!crypto.subtle) throw new Error('Secure greeting sharing unavailable');
+  // Validate the same card structure accepted by the existing long link reader.
+  const normalized = readLink('#gift=' + encodeURIComponent(JSON.stringify(card)));
+  const key = await crypto.subtle.generateKey({name:'AES-GCM',length:256},true,['encrypt','decrypt']);
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const bytes = new TextEncoder().encode(JSON.stringify(normalized));
+  const data = await crypto.subtle.encrypt({name:'AES-GCM',iv},key,bytes);
+  const result = await fetch('/api/gifts', {
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({v:1,iv:base64Url(iv),data:base64Url(new Uint8Array(data))})
+  });
+  if (!result.ok) throw new Error('Unable to save greeting');
+  const {id} = await result.json();
+  if (!/^[A-Za-z0-9_-]{22}$/.test(id)) throw new Error('Invalid greeting link');
+  const rawKey = await crypto.subtle.exportKey('raw',key);
+  const url = new URL(base);
+  url.search = '';
+  url.searchParams.set('g',id);
+  url.hash = 'k=' + base64Url(new Uint8Array(rawKey));
+  return url.href;
+}
+
+export async function readShortLink(url = location.href) {
+  const address = new URL(url);
+  const id = address.searchParams.get('g');
+  if (!id) return null;
+  const keyText = address.hash.startsWith('#k=') ? address.hash.slice(3) : '';
+  if (!/^[A-Za-z0-9_-]{22}$/.test(id) || !/^[A-Za-z0-9_-]{43}$/.test(keyText)) {
+    throw new Error('Invalid greeting link');
+  }
+  const response = await fetch('/api/gifts/' + id, {cache:'no-store'});
+  if (!response.ok) throw new Error('Greeting unavailable');
+  const payload = await response.json();
+  if (payload?.v !== 1 || typeof payload.iv !== 'string' || typeof payload.data !== 'string' ||
+      payload.iv.length !== 16 || payload.data.length > 24000) throw new Error('Invalid greeting');
+  const key = await crypto.subtle.importKey('raw',decodeBase64Url(keyText),{name:'AES-GCM'},false,['decrypt']);
+  const plaintext = await crypto.subtle.decrypt({name:'AES-GCM',iv:decodeBase64Url(payload.iv)},key,decodeBase64Url(payload.data));
+  return readLink('#gift=' + encodeURIComponent(new TextDecoder().decode(plaintext)));
 }
 
 export function inkPath(ink, width, height) {

@@ -1,4 +1,4 @@
-import { cities, LAPLAND, cityName, findCities, exactCity, cleanPlace, distance, makeLink, readLink, inkPath, landmarkId } from './greeting.js';
+import { cities, LAPLAND, cityName, findCities, exactCity, cleanPlace, distance, makeLink, readLink, makeShortLink, readShortLink, inkPath, landmarkId } from './greeting.js';
 import { advance, bearing, decodeRoute, encodeRoute, makeTrack, hasCoordinates } from './route.js';
 import { unlockAudio, playCue, playAmbience, toggleMuted, isMuted } from './music.js';
 
@@ -347,8 +347,26 @@ function share(card) {
     } catch { /* The share button can retry the export. */ }
   },{once:true});
   mountScenery(art,'wrapped');
-  const url = makeLink(card);
-  $('#link').value = url;
+  let url = makeLink(card);
+  const linkField = $('#link');
+  linkField.value = url;
+  label('#share-status','Preparing your short link…');
+  $('#share').disabled = true;
+  $('#copy').disabled = true;
+  makeShortLink(card).then(shortUrl => {
+    if (!linkField.isConnected) return;
+    url = shortUrl;
+    linkField.value = url;
+    $('#share').disabled = false;
+    $('#copy').disabled = false;
+    label('#share-status','Your link is ready.');
+  }).catch(() => {
+    if (linkField.isConnected) {
+      $('#share').disabled = false;
+      $('#copy').disabled = false;
+      label('#share-status','Short link unavailable. Your full link is ready.');
+    }
+  });
   $('#link').addEventListener('focus',event => event.target.select());
   async function copy() {
     try {
@@ -497,7 +515,7 @@ function requestLandmark(card) {
   if (card.landmark) query.set('id',card.landmark);
   const pending = {value:null};
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(),10000);
+  const timer = setTimeout(() => controller.abort(),18000);
   pending.response = fetch('./api/landmark?'+query,{signal:controller.signal})
     .then(response => response.ok ? response.json() : null)
     .then(result => {
@@ -657,17 +675,25 @@ function rooftop(card, viewer = false, preview = false, landmark = null) {
   setStage();
   on('#skip',finish);
   import('./flight.js').then(async ({createFlight}) => {
-    if (viewer && landmark && !landmark.value) {
+    if (landmark && !landmark.value) {
       let deadline;
-      await Promise.race([landmark.response,new Promise(resolve => { deadline=setTimeout(resolve,650); })]);
+      await Promise.race([landmark.response,new Promise(resolve => { deadline=setTimeout(resolve,2500); })]);
       clearTimeout(deadline);
     }
     if (done) return;
-    const model = viewer ? landmark?.value : null;
-    renderer = createFlight(host,card.ink,model);
-    if (renderer && model) {
+    function showLandmark(model) {
+      if (done || !village || !model) return;
+      const replacement = createFlight(host,card.ink,model);
+      if (!replacement) return;
+      renderer?.dispose();
+      renderer = replacement;
       label('#roof-line',model.label);
       $('#map-credit').hidden=model.source!=='OpenStreetMap';
+    }
+    if (landmark?.value) showLandmark(landmark.value);
+    else {
+      renderer = createFlight(host,card.ink,null);
+      landmark?.response.then(() => showLandmark(landmark.value));
     }
   }).catch(() => {}).finally(() => {
     if (done) return;
@@ -684,12 +710,19 @@ function rooftop(card, viewer = false, preview = false, landmark = null) {
   teardown = () => { done = true; clearTimeout(timer); cancelAnimationFrame(frame); stop(); renderer?.dispose(); };
 }
 
-function route() {
+let routeVersion = 0;
+async function route() {
+  const version = ++routeVersion;
   try {
-    const card = readLink(location.hash);
+    const card = new URL(location.href).searchParams.has('g')
+      ? await readShortLink(location.href)
+      : readLink(location.hash);
+    if (version !== routeVersion) return;
     if (card) beginDelivery(card);
     else home();
-  } catch { home(true); }
+  } catch {
+    if (version === routeVersion) home(true);
+  }
 }
 window.addEventListener('hashchange',route);
 route();

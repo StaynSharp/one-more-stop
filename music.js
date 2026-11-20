@@ -65,8 +65,24 @@ export function playAmbience(kind) {
   const intro = playCue(kind === 'flight' ? 'bank' : 'room');
   if (!audio) return intro;
   const active = new Set();
-  const melody = [[62,69,74,78],[59,66,71,74],[55,62,67,71],[57,64,69,73]];
-  let measure = 0, next = audio.currentTime + 3;
+  // Silent Night, arranged as a gentle music-box melody in C major.
+  // Durations are in beats; sustained notes leave space for the fireplace.
+  const melody = [
+    [67,1],[69,.5],[67,.5],[64,2],
+    [67,1],[69,.5],[67,.5],[64,2],
+    [74,1.5],[74,.5],[71,2],
+    [72,1.5],[72,.5],[67,2],
+    [69,1],[69,.5],[72,.5],[71,1],[69,.5],[67,.5],
+    [69,1],[67,.5],[64,.5],[67,2],
+    [69,1],[69,.5],[72,.5],[71,1],[69,.5],[67,.5],
+    [69,1],[67,.5],[64,.5],[67,2],
+    [74,1.5],[74,.5],[77,1],[74,.5],[71,.5],
+    [72,2],[76,2],
+    [72,1],[67,.5],[64,.5],[67,1],[65,.5],[62,.5],
+    [60,4]
+  ];
+  const beat = .58;
+  let noteIndex = 0, next = audio.currentTime + 1.5;
   function add(node) {
     active.add(node);
     node.addEventListener('ended',() => active.delete(node),{once:true});
@@ -74,11 +90,18 @@ export function playAmbience(kind) {
   function schedule() {
     if (audio.state !== 'running') return;
     next = Math.max(next,audio.currentTime+.06);
-    if (next > audio.currentTime+1.4) return;
-    const chord = melody[measure++%melody.length];
-    chord.forEach((note,i) => add(tone(note,next+i*.44,2.2,kind==='hearth'?.047:.10,'sine')));
-    add(tone(chord[0]-12,next,3.2,.085));
-    next += 3.6;
+    while (next <= audio.currentTime+1.4) {
+      const [note,duration] = melody[noteIndex];
+      const length = Math.max(.18,duration*beat*.92);
+      const volume = kind === 'hearth' ? .07 : .10;
+      add(tone(note,next,length,volume,'sine'));
+      add(tone(note+12,next,Math.min(length,.8),volume*.24,'triangle'));
+      if ([0,4,8,10,12,18,24,30,34,36].includes(noteIndex)) {
+        add(tone(note-24,next,Math.min(2.6,duration*beat+1.2),volume*.48));
+      }
+      noteIndex = (noteIndex+1)%melody.length;
+      next += duration*beat;
+    }
   }
   let fire, stopped = false;
   function crackle() {
@@ -104,7 +127,7 @@ export function playAmbience(kind) {
       source.buffer=buffer;
       const filter=audio.createBiquadFilter();
       filter.type='lowpass'; filter.frequency.value=2400+Math.random()*2400;
-      const gain=audio.createGain(); gain.gain.value=.74;
+      const gain=audio.createGain(); gain.gain.value=.22;
       source.connect(filter).connect(gain).connect(bus);
       add(source); source.start();
     }
