@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 521,
+    "geonames_id": "1842485",
+    "destination": "Goyang-si",
+    "country": "KR",
+    "form": "Arena",
+    "landmark": "Goyang Stadium",
+    "landmark_lat": 37.67635278,
+    "landmark_lon": 126.74320833,
+    "map_id": "Q484713",
+    "source": "https://www.goyang.go.kr/eng/eng03/eng03_4/eng03_4_3.jsp",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.717
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 60,
+    "geonames_id": "2038180",
+    "destination": "Changchun",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Museum of the Imperial Palace of Manchukuo",
+    "landmark_lat": 43.90356,
+    "landmark_lon": 125.3428,
+    "map_id": "Q83332",
+    "source": "https://en.wikivoyage.org/wiki/Changchun#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.196
+}

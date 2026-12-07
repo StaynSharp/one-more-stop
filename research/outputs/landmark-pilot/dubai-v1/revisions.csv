@@ -1,0 +1,2 @@
+geonames_id,destination,landmark,map_id,source,phone_still,phone_clip,prior_still,revision,terra_landmark,terra_city,terra_confidence,main_issue,status
+292223,Dubai,Burj Khalifa,Q12495,https://www.som.com/projects/burj-khalifa/,103.png,103.mp4,../map-extraction-verified-pins/103.png,"Reconstructed three wings, staggered setbacks and needle spire in a stylized 828 m profile",Burj Khalifa,Dubai,High,Terra recognized the stepped taper and spire. Setbacks and facade detail are simplified.,Hold for human calibration

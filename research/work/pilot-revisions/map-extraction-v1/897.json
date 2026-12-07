@@ -1,0 +1,213 @@
+{
+  "city": {
+    "rank": 897,
+    "geonames_id": "1845457",
+    "destination": "Jeonju",
+    "country": "KR",
+    "form": "Religious building",
+    "landmark": "Jeondong Cathedral",
+    "landmark_lat": 35.813492,
+    "landmark_lon": 127.149055,
+    "map_id": "Q2942222",
+    "source": "https://en.wikivoyage.org/wiki/Jeonju#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Jeondong Cathedral",
+    "parts": [
+      {
+        "ring": [
+          [
+            9.8,
+            24
+          ],
+          [
+            5.4,
+            -2.1
+          ],
+          [
+            16.6,
+            -4
+          ],
+          [
+            20.9,
+            22.1
+          ]
+        ],
+        "height": 11,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            5.9,
+            0.8
+          ],
+          [
+            9.8,
+            24
+          ],
+          [
+            6.9,
+            24.5
+          ],
+          [
+            3,
+            1.3
+          ]
+        ],
+        "height": 8,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            2.5,
+            -0.7
+          ],
+          [
+            3,
+            -1.6
+          ],
+          [
+            5.4,
+            -1.1
+          ],
+          [
+            5.4,
+            1.3
+          ],
+          [
+            3.5,
+            1.3
+          ]
+        ],
+        "height": 12,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            5.9,
+            0.8
+          ],
+          [
+            3,
+            1.3
+          ],
+          [
+            2.5,
+            -1.6
+          ],
+          [
+            5.4,
+            -2.1
+          ]
+        ],
+        "height": 8,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            17,
+            -0.7
+          ],
+          [
+            19.9,
+            -1.6
+          ],
+          [
+            23.8,
+            21.6
+          ],
+          [
+            20.9,
+            22.1
+          ]
+        ],
+        "height": 8,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            16.6,
+            -3.1
+          ],
+          [
+            17,
+            -4
+          ],
+          [
+            18.5,
+            -4.5
+          ],
+          [
+            19.5,
+            -3.6
+          ],
+          [
+            19.9,
+            -2.1
+          ],
+          [
+            17.5,
+            -1.1
+          ]
+        ],
+        "height": 12,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            17,
+            -0.7
+          ],
+          [
+            16.6,
+            -4
+          ],
+          [
+            19.5,
+            -4.5
+          ],
+          [
+            19.9,
+            -1.6
+          ]
+        ],
+        "height": 8,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            19.5,
+            -3.1
+          ],
+          [
+            19,
+            -1.6
+          ],
+          [
+            17,
+            -1.6
+          ],
+          [
+            17.5,
+            -4
+          ]
+        ],
+        "height": 14,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/358135/1271491"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.545
+}

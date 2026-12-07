@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 540,
+    "geonames_id": "1796556",
+    "destination": "Sanya",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Crown of Beauty Theatre",
+    "landmark_lat": 18.256822,
+    "landmark_lon": 109.515528,
+    "map_id": "Q3698726",
+    "source": "https://en.wikipedia.org/wiki/Crown_of_Beauty_Theatre",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 7,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.933
+}

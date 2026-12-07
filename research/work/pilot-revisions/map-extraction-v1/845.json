@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 845,
+    "geonames_id": "1645528",
+    "destination": "Denpasar",
+    "country": "ID",
+    "form": "Monument",
+    "landmark": "Bajra Sandhi Monument",
+    "landmark_lat": -8.671667,
+    "landmark_lon": 115.233889,
+    "map_id": "Q4848938",
+    "source": "https://en.wikipedia.org/wiki/Bajra_Sandhi_Monument",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.263
+}

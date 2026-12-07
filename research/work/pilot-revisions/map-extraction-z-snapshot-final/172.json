@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 172,
+    "geonames_id": "2357048",
+    "destination": "Ouagadougou",
+    "country": "BF",
+    "form": "Religious building",
+    "landmark": "Ouagadougou Cathedral",
+    "landmark_lat": 12.361979,
+    "landmark_lon": -1.526989,
+    "map_id": "Q1736205",
+    "source": "https://en.wikivoyage.org/wiki/Ouagadougou#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 4,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.645
+}

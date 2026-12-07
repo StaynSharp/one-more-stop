@@ -1,0 +1,112 @@
+{
+  "city": {
+    "rank": 606,
+    "geonames_id": "3838583",
+    "destination": "Rosario",
+    "country": "AR",
+    "form": "Monument",
+    "landmark": "National Flag Memorial",
+    "landmark_lat": -32.9479,
+    "landmark_lon": -60.629752,
+    "map_id": "Q798629",
+    "source": "https://en.wikipedia.org/wiki/National_Flag_Memorial_(Argentina)",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "National Flag Memorial",
+    "parts": [
+      {
+        "ring": [
+          [
+            8,
+            5.9
+          ],
+          [
+            -7.5,
+            1.9
+          ],
+          [
+            -8.5,
+            5.4
+          ],
+          [
+            -30.6,
+            -0.6
+          ],
+          [
+            -29.1,
+            -6.1
+          ],
+          [
+            -14.5,
+            -2.1
+          ],
+          [
+            -10.5,
+            -18.2
+          ],
+          [
+            -24.1,
+            -21.7
+          ],
+          [
+            -22.1,
+            -28.2
+          ],
+          [
+            0,
+            -22.2
+          ],
+          [
+            -1,
+            -18.7
+          ],
+          [
+            14,
+            -14.6
+          ],
+          [
+            13,
+            -11.6
+          ],
+          [
+            14.5,
+            -11.1
+          ],
+          [
+            14,
+            -8.6
+          ],
+          [
+            15.5,
+            -8.1
+          ],
+          [
+            13,
+            1.9
+          ],
+          [
+            10.5,
+            0.9
+          ],
+          [
+            10,
+            3.9
+          ],
+          [
+            8.5,
+            3.4
+          ]
+        ],
+        "height": 7,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-329479/-606298"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.239
+}

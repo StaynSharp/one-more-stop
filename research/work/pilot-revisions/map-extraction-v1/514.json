@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 514,
+    "geonames_id": "415189",
+    "destination": "Aden",
+    "country": "YE",
+    "form": "Fortification",
+    "landmark": "Sira Fortress",
+    "landmark_lat": 12.7791,
+    "landmark_lon": 45.0495,
+    "map_id": "Q1527588",
+    "source": "https://en.wikivoyage.org/wiki/Aden#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.562
+}

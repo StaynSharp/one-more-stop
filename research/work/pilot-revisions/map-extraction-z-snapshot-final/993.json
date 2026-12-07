@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 993,
+    "geonames_id": "1269321",
+    "destination": "Jammu",
+    "country": "IN",
+    "form": "Museum",
+    "landmark": "Amar Mahal Palace Museum",
+    "landmark_lat": 32.748,
+    "landmark_lon": 74.872,
+    "map_id": "Q4740023",
+    "source": "https://en.wikivoyage.org/wiki/Jammu#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 3,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.593
+}

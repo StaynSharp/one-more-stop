@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 415,
+    "geonames_id": "1797798",
+    "destination": "Qingpu",
+    "country": "CN",
+    "form": "Bridge",
+    "landmark": "Fangsheng Bridge",
+    "landmark_lat": 31.11343889,
+    "landmark_lon": 121.05162778,
+    "map_id": "Q11078914",
+    "source": "https://english.shanghai.gov.cn/en-CityTour/20250319/596f290785df484a90f6e85afe2a0626.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.29
+}

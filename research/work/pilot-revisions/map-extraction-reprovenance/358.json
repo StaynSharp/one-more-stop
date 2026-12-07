@@ -1,0 +1,64 @@
+{
+  "city": {
+    "rank": 358,
+    "geonames_id": "1279259",
+    "destination": "Agra",
+    "country": "IN",
+    "form": "Needs classification",
+    "landmark": "Taj Mahal",
+    "landmark_lat": 27.175,
+    "landmark_lon": 78.0419,
+    "map_id": "Q9141",
+    "source": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Taj Mahal",
+    "parts": [
+      {
+        "ring": [
+          [
+            -1.9,
+            25.6
+          ],
+          [
+            -9.3,
+            18.1
+          ],
+          [
+            -9.3,
+            -23.3
+          ],
+          [
+            -2.4,
+            -30.7
+          ],
+          [
+            39.5,
+            -30.7
+          ],
+          [
+            46.4,
+            -24.3
+          ],
+          [
+            46.9,
+            18.7
+          ],
+          [
+            40.5,
+            25.6
+          ]
+        ],
+        "height": 30,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/271750/780419"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.207
+}

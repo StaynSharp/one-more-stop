@@ -1,0 +1,134 @@
+{
+  "city": {
+    "rank": 648,
+    "geonames_id": "4259418",
+    "destination": "Indianapolis",
+    "country": "US",
+    "form": "Monument",
+    "landmark": "Soldiers and Sailors Monument",
+    "landmark_lat": 39.76833333,
+    "landmark_lon": -86.15805556,
+    "map_id": "Q1748884",
+    "source": "https://en.wikipedia.org/?curid=2554565",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Soldiers and Sailors Monument",
+    "parts": [
+      {
+        "ring": [
+          [
+            -3.8,
+            -30.3
+          ],
+          [
+            6.3,
+            -29.8
+          ],
+          [
+            6.3,
+            -28.9
+          ],
+          [
+            9,
+            -28.9
+          ],
+          [
+            9,
+            -25.2
+          ],
+          [
+            11.3,
+            -25.2
+          ],
+          [
+            11.3,
+            -16.5
+          ],
+          [
+            8.5,
+            -16.5
+          ],
+          [
+            8.5,
+            -12.8
+          ],
+          [
+            5.8,
+            -12.8
+          ],
+          [
+            5.8,
+            -11.9
+          ],
+          [
+            -4.3,
+            -11.9
+          ],
+          [
+            -4.3,
+            -13.3
+          ],
+          [
+            -7,
+            -13.3
+          ],
+          [
+            -7,
+            -17
+          ],
+          [
+            -9.3,
+            -17
+          ],
+          [
+            -8.9,
+            -25.7
+          ],
+          [
+            -6.6,
+            -25.7
+          ],
+          [
+            -6.6,
+            -29.3
+          ],
+          [
+            -3.8,
+            -29.3
+          ]
+        ],
+        "height": 6,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            -23.8
+          ],
+          [
+            4.4,
+            -23.8
+          ],
+          [
+            4,
+            -17.9
+          ],
+          [
+            -1.5,
+            -18.3
+          ]
+        ],
+        "height": 86,
+        "minHeight": 82
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/397683/-861581"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.565
+}

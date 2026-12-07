@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 265,
+    "geonames_id": "3633009",
+    "destination": "Maracaibo",
+    "country": "VE",
+    "form": "Needs classification",
+    "landmark": "Basílica de Nuestra Señora de Chiquinquirá",
+    "landmark_lat": 10.64297,
+    "landmark_lon": -71.61592,
+    "map_id": "Q5721959",
+    "source": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Chiquinquir%C3%A1",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.41
+}

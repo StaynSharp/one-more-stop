@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 280,
+    "geonames_id": "1260086",
+    "destination": "Patna",
+    "country": "IN",
+    "form": "Museum",
+    "landmark": "Bihar Museum",
+    "landmark_lat": 25.60807,
+    "landmark_lon": 85.120992,
+    "map_id": "Q15961638",
+    "source": "https://en.wikivoyage.org/wiki/Patna#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 1.36
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 523,
+    "geonames_id": "1268865",
+    "destination": "Jodhpur",
+    "country": "IN",
+    "form": "Fortification",
+    "landmark": "Mehrangarh Fort",
+    "landmark_lat": 26.298056,
+    "landmark_lon": 73.018889,
+    "map_id": "Q1483099",
+    "source": "https://en.wikivoyage.org/wiki/Jodhpur#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.59
+}

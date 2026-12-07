@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 554,
+    "geonames_id": "1679432",
+    "destination": "Zamboanga",
+    "country": "PH",
+    "form": "Fortification",
+    "landmark": "Fort Pilar",
+    "landmark_lat": 6.90111111,
+    "landmark_lon": 122.08222222,
+    "map_id": "Q1438657",
+    "source": "https://en.wikipedia.org/wiki/Fort_Pilar",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.201
+}

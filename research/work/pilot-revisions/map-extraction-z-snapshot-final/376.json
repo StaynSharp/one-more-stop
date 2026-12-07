@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 376,
+    "geonames_id": "1580240",
+    "destination": "Huế",
+    "country": "VN",
+    "form": "Religious building",
+    "landmark": "Thien Mu Pagoda",
+    "landmark_lat": 16.45355,
+    "landmark_lon": 107.54461,
+    "map_id": "Q975568",
+    "source": "https://en.wikivoyage.org/wiki/Hue#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 10,
+    "minimumHeight": 6,
+    "nearPinParts": 3
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.468
+}

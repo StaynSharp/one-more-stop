@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 602,
+    "geonames_id": "1803567",
+    "destination": "Linfen",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Tiefo Temple (also called Dayun Temple)",
+    "landmark_lat": 36.08,
+    "landmark_lon": 111.50226,
+    "map_id": "Q15951124",
+    "source": "https://en.wikivoyage.org/wiki/Linfen#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.045
+}

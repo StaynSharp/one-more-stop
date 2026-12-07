@@ -1,0 +1,48 @@
+{
+  "city": {
+    "rank": 146,
+    "geonames_id": "1853909",
+    "destination": "Osaka",
+    "country": "JP",
+    "form": "Fortification",
+    "landmark": "Osaka Castle",
+    "landmark_lat": 34.68722,
+    "landmark_lon": 135.52583,
+    "map_id": "Q321242",
+    "source": "https://en.wikivoyage.org/wiki/Osaka/Osaka_castle#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Osaka Castle",
+    "parts": [
+      {
+        "ring": [
+          [
+            -12.2,
+            -36.9
+          ],
+          [
+            20.2,
+            -34.4
+          ],
+          [
+            16.8,
+            2.9
+          ],
+          [
+            -15.6,
+            0.4
+          ]
+        ],
+        "height": 15,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/346872/1355258"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.325
+}

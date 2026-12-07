@@ -105,10 +105,10 @@ function mountCity(input, choices, initial, signal) {
         if (!response.ok) return;
         const matches = await response.json();
         if (!Array.isArray(matches) || current.signal.aborted || selected || input.value.trim() !== query) return;
-        for (const row of matches) {
-          const city = cleanPlace(row);
-          if (city && hasCoordinates(city) && !local.some(place => distance(place,city)<3 && cityName(place)===cityName(city))) append(city);
-        }
+        const catalogCities = matches.map(cleanPlace).filter(city => city && hasCoordinates(city));
+        choices.replaceChildren();
+        local.filter(place => !catalogCities.some(city => distance(place,city)<3 && cityName(place)===cityName(city))).forEach(append);
+        catalogCities.forEach(append);
       } catch { /* Built-in cities and a custom city label remain available. */ }
     },240);
   });
@@ -510,9 +510,10 @@ function requestLandmark(card) {
   const destination = card.destination;
   if (!hasCoordinates(destination) || reduced.matches) return null;
   const query = new URLSearchParams({
-    lat:destination.lat.toFixed(4),lon:destination.lon.toFixed(4),rev:'3'
+    lat:destination.lat.toFixed(4),lon:destination.lon.toFixed(4),rev:'4'
   });
   if (card.landmark) query.set('id',card.landmark);
+  if (destination.id) query.set('destinationId',destination.id);
   const pending = {value:null};
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(),18000);

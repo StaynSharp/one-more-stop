@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 200,
+    "geonames_id": "1645524",
+    "destination": "Depok",
+    "country": "ID",
+    "form": "Religious building",
+    "landmark": "Golden Dome Mosque",
+    "landmark_lat": -6.384098,
+    "landmark_lon": 106.772003,
+    "map_id": "Q12497288",
+    "source": "https://en.wikivoyage.org/wiki/Depok#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.254
+}

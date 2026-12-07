@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 836,
+    "geonames_id": "4544349",
+    "destination": "Oklahoma City",
+    "country": "US",
+    "form": "Needs classification",
+    "landmark": "Oklahoma State Capitol",
+    "landmark_lat": 35.492225,
+    "landmark_lon": -97.505826,
+    "map_id": "Q2937492",
+    "source": "https://en.wikipedia.org/wiki/Oklahoma_State_Capitol",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 17,
+    "usableParts": 2,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 4.928
+}

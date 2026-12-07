@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 501,
+    "geonames_id": "2331447",
+    "destination": "Maiduguri",
+    "country": "NG",
+    "form": "Museum",
+    "landmark": "Borno State Museum",
+    "landmark_lat": 11.829855,
+    "landmark_lon": 13.148201,
+    "map_id": "Q109376439",
+    "source": "https://www.nigerianheritage.ng/tour-detail.php?id=401",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.471
+}

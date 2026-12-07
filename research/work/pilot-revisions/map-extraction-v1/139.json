@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 139,
+    "geonames_id": "1668399",
+    "destination": "Taichung",
+    "country": "TW",
+    "form": "Monument",
+    "landmark": "Luce Memorial Chapel",
+    "landmark_lat": 24.178792,
+    "landmark_lon": 120.600518,
+    "map_id": "Q6415390",
+    "source": "https://en.wikivoyage.org/wiki/Taichung/Central_Taichung#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.222
+}

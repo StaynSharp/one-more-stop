@@ -1,0 +1,47 @@
+{
+  "city": {
+    "rank": 312,
+    "geonames_id": "1800627",
+    "destination": "Mianyang",
+    "country": "CN",
+    "form": "Tower",
+    "landmark": "Yuewang Tower",
+    "landmark_lat": 31.47188,
+    "landmark_lon": 104.75315,
+    "map_id": "",
+    "source": "https://en.wikipedia.org/wiki/Yuewang_Tower",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Yuewang Tower",
+    "parts": [
+      {
+        "ring": [
+          [
+            -16,
+            -52.1
+          ],
+          [
+            37.9,
+            -52.1
+          ],
+          [
+            38.4,
+            2.8
+          ],
+          [
+            -16,
+            2.8
+          ]
+        ],
+        "height": 55,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/314719/1047532"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.193
+}

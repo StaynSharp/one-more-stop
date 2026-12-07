@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 428,
+    "geonames_id": "1808316",
+    "destination": "Heshan",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "White Deer Temple",
+    "landmark_lat": 28.58888889,
+    "landmark_lon": 112.34083333,
+    "map_id": "Q99770209",
+    "source": "https://www.hnhs.gov.cn/22556/32612/content_1186086.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 1.84
+}

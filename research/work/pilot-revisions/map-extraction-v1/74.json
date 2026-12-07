@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 74,
+    "geonames_id": "1785286",
+    "destination": "Zibo",
+    "country": "CN",
+    "form": "Arena",
+    "landmark": "Zibo Sports Center Stadium",
+    "landmark_lat": 36.81330556,
+    "landmark_lon": 117.98285556,
+    "map_id": "Q3277438",
+    "source": "https://en.wikipedia.org/wiki/Zibo_Sports_Center_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.414
+}

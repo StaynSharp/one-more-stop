@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 92,
+    "geonames_id": "1810821",
+    "destination": "Fuzhou",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Hualin Temple",
+    "landmark_lat": 26.10364,
+    "landmark_lon": 119.29207,
+    "map_id": "Q4620346",
+    "source": "https://en.wikivoyage.org/wiki/Fuzhou#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.201
+}

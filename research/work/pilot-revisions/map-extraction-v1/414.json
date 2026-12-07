@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 414,
+    "geonames_id": "214481",
+    "destination": "Kananga",
+    "country": "CD",
+    "form": "Religious building",
+    "landmark": "St. Clement Cathedral",
+    "landmark_lat": -5.8926,
+    "landmark_lon": 22.4096,
+    "map_id": "",
+    "source": "https://gcatholic.org/churches/africa/3233",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.418
+}

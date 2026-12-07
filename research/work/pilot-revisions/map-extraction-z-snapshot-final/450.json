@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 450,
+    "geonames_id": "1255634",
+    "destination": "Srinagar",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "Hazratbal Mosque",
+    "landmark_lat": 34.1292,
+    "landmark_lon": 74.8422,
+    "map_id": "Q2478856",
+    "source": "https://en.wikivoyage.org/wiki/Srinagar#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 3,
+    "usableParts": 6,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.759
+}

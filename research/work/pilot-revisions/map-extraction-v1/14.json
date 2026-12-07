@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 14,
+    "geonames_id": "1790630",
+    "destination": "Xi’an",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Giant Wild Goose Pagoda",
+    "landmark_lat": 34.218248,
+    "landmark_lon": 108.961963,
+    "map_id": "Q1047061",
+    "source": "https://en.xa.gov.cn/CultureTravel/Attractions/1691691504798126082.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.326
+}

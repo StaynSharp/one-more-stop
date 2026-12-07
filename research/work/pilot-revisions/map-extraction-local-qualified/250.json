@@ -1,0 +1,248 @@
+{
+  "city": {
+    "rank": 250,
+    "geonames_id": "3904906",
+    "destination": "Santa Cruz de la Sierra",
+    "country": "BO",
+    "form": "Religious building",
+    "landmark": "Cathedral Basilica of St Lawrence",
+    "landmark_lat": -17.7842,
+    "landmark_lon": -63.1817,
+    "map_id": "Q5758383",
+    "source": "https://en.wikipedia.org/?curid=51059227",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Cathedral Basilica of St Lawrence",
+    "parts": [
+      {
+        "ring": [
+          [
+            12.8,
+            -35
+          ],
+          [
+            13.4,
+            -31.6
+          ],
+          [
+            5.4,
+            -31.1
+          ],
+          [
+            8.3,
+            0.2
+          ],
+          [
+            13.4,
+            -0.4
+          ],
+          [
+            17.9,
+            43.9
+          ],
+          [
+            -22.4,
+            46.7
+          ],
+          [
+            -25.8,
+            4.1
+          ],
+          [
+            -18.4,
+            3.6
+          ],
+          [
+            -20.7,
+            -29.4
+          ],
+          [
+            -26.4,
+            -28.8
+          ],
+          [
+            -26.4,
+            -32.2
+          ],
+          [
+            -16.2,
+            -32.8
+          ],
+          [
+            -15.6,
+            -31.1
+          ],
+          [
+            2.6,
+            -32.8
+          ],
+          [
+            2,
+            -34.5
+          ]
+        ],
+        "height": 12,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -13.3,
+            -31.1
+          ],
+          [
+            0.3,
+            -32.2
+          ],
+          [
+            6,
+            38.8
+          ],
+          [
+            5.4,
+            41.1
+          ],
+          [
+            1.4,
+            42.8
+          ],
+          [
+            -2,
+            43.3
+          ],
+          [
+            -5.9,
+            42.2
+          ],
+          [
+            -8.2,
+            38.8
+          ]
+        ],
+        "height": 24,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            1.4,
+            -45.3
+          ],
+          [
+            11.7,
+            -45.8
+          ],
+          [
+            12.8,
+            -35
+          ],
+          [
+            2,
+            -34.5
+          ]
+        ],
+        "height": 12,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -16.2,
+            -32.8
+          ],
+          [
+            2,
+            -34.5
+          ],
+          [
+            2.6,
+            -32.8
+          ],
+          [
+            -15.6,
+            -31.1
+          ]
+        ],
+        "height": 17,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -26.4,
+            -41.9
+          ],
+          [
+            -17.9,
+            -42.4
+          ],
+          [
+            -16.7,
+            -33.3
+          ],
+          [
+            -25.8,
+            -32.8
+          ]
+        ],
+        "height": 21,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -27.5,
+            -42.4
+          ],
+          [
+            -16.7,
+            -43.6
+          ],
+          [
+            -16.2,
+            -32.8
+          ],
+          [
+            -26.4,
+            -32.2
+          ]
+        ],
+        "height": 12,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -20.7,
+            64.3
+          ],
+          [
+            -22.4,
+            46.7
+          ],
+          [
+            17.9,
+            43.9
+          ],
+          [
+            19,
+            58.1
+          ],
+          [
+            17.3,
+            61.5
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-177842/-631817"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.267
+}

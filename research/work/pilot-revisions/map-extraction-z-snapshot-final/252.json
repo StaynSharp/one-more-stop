@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 252,
+    "geonames_id": "325363",
+    "destination": "Adana",
+    "country": "TR",
+    "form": "Bridge",
+    "landmark": "Stone Bridge (Adana)",
+    "landmark_lat": 36.986111,
+    "landmark_lon": 35.335278,
+    "map_id": "Q1438450",
+    "source": "https://en.wikipedia.org/wiki/Stone_Bridge_%28Adana%29",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 7,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.821
+}

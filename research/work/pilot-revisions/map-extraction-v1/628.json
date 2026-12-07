@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 628,
+    "geonames_id": "2319133",
+    "destination": "Warri",
+    "country": "NG",
+    "form": "Palace",
+    "landmark": "Olu Of Warri Palace",
+    "landmark_lat": 5.5785,
+    "landmark_lon": 5.7753,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Warri#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.522
+}

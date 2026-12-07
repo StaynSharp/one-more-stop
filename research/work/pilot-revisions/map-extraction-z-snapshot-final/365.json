@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 365,
+    "geonames_id": "1816234",
+    "destination": "Bozhou",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Huaxi Theatre",
+    "landmark_lat": 33.88639,
+    "landmark_lon": 115.7675,
+    "map_id": "Q16076076",
+    "source": "https://cgj.bozhou.gov.cn/file_bz/34/202507/20250709a15c5192aaf24ffca1895fa28b7b1f57.pdf",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 0,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.437
+}

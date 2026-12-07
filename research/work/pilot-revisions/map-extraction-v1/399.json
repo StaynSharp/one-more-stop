@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 399,
+    "geonames_id": "2210247",
+    "destination": "Tripoli",
+    "country": "LY",
+    "form": "Needs classification",
+    "landmark": "Arch of Marcus Aurelius",
+    "landmark_lat": 32.8999,
+    "landmark_lon": 13.1757,
+    "map_id": "Q3621785",
+    "source": "https://en.wikivoyage.org/wiki/Tripoli#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.412
+}

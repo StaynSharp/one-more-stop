@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 412,
+    "geonames_id": "792680",
+    "destination": "Belgrade",
+    "country": "RS",
+    "form": "Religious building",
+    "landmark": "Temple of Saint Sava",
+    "landmark_lat": 44.7981,
+    "landmark_lon": 20.4685,
+    "map_id": "Q330385",
+    "source": "https://en.wikivoyage.org/wiki/Belgrade#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.275
+}

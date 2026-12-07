@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 696,
+    "geonames_id": "1786770",
+    "destination": "Yibin",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Yibin Museum",
+    "landmark_lat": 28.795779,
+    "landmark_lon": 104.681174,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Yibin#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.273
+}

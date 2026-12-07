@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 465,
+    "geonames_id": "2377450",
+    "destination": "Nouakchott",
+    "country": "MR",
+    "form": "Arena",
+    "landmark": "Nouakchott Olympic Stadium",
+    "landmark_lat": 18.10472222,
+    "landmark_lon": -15.98527778,
+    "map_id": "Q772511",
+    "source": "https://en.wikipedia.org/wiki/Nouakchott_Olympic_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.51
+}

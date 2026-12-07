@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 99,
+    "geonames_id": "6986104",
+    "destination": "Zhongshan",
+    "country": "CN",
+    "form": "Arena",
+    "landmark": "Zhongshan Sports Center Stadium",
+    "landmark_lat": 22.509925,
+    "landmark_lon": 113.383332,
+    "map_id": "Q5929803",
+    "source": "https://en.wikipedia.org/wiki/Zhongshan_Sports_Center_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.425
+}

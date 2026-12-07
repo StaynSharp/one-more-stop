@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 545,
+    "geonames_id": "1270396",
+    "destination": "Howrah",
+    "country": "IN",
+    "form": "Bridge",
+    "landmark": "Howrah Bridge",
+    "landmark_lat": 22.58527,
+    "landmark_lon": 88.34694,
+    "map_id": "Q739641",
+    "source": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/kolkata/howrah-bridge.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 7,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.054
+}

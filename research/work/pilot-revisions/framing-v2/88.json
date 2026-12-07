@@ -1,0 +1,10 @@
+{
+  "model": {
+    "label": "Great Pyramid of Giza",
+    "source": "procedural",
+    "reference": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
+    "wikidata": "Q37200",
+    "framing": "wide",
+    "parts": [{"form":"pyramid", "ring":[[-115,-115],[115,-115],[115,115],[-115,115]], "height":139}]
+  }
+}

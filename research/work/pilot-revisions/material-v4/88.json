@@ -1,0 +1,15 @@
+{
+  "model": {
+    "label": "Great Pyramid of Giza",
+    "source": "procedural",
+    "reference": "https://giza.fas.harvard.edu/photos/80/full/",
+    "wikidata": "Q37200",
+    "framing": "skyline",
+    "parts": [
+      {"form":"pyramid", "ring":[[-115,-115],[115,-115],[115,115],[-115,115]], "height":139, "color":12754025},
+      {"form":"pyramid", "ring":[[-340,58],[-126,58],[-126,272],[-340,272]], "height":136, "color":11764824},
+      {"form":"pyramid", "ring":[[-261,137],[-205,137],[-205,193],[-261,193]], "minHeight":101, "height":136.5, "color":15786429},
+      {"form":"pyramid", "ring":[[-453,249],[-351,249],[-351,351],[-453,351]], "height":61, "color":12157285}
+    ]
+  }
+}

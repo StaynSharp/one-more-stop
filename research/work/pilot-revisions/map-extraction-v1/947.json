@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 947,
+    "geonames_id": "106281",
+    "destination": "Ha'il",
+    "country": "SA",
+    "form": "Fortification",
+    "landmark": "A'arif Fort",
+    "landmark_lat": 27.517279975448684,
+    "landmark_lon": 41.703964033607335,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Ha%27il#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.41
+}

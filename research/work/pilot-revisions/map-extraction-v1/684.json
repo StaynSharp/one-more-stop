@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 684,
+    "geonames_id": "498677",
+    "destination": "Saratov",
+    "country": "RU",
+    "form": "Bridge",
+    "landmark": "Saratov Bridge",
+    "landmark_lat": 51.52585,
+    "landmark_lon": 46.064653,
+    "map_id": "",
+    "source": "https://en.wikipedia.org/wiki/Saratov_Bridge",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.527
+}

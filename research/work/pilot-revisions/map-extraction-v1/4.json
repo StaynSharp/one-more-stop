@@ -1,0 +1,201 @@
+{
+  "city": {
+    "rank": 4,
+    "geonames_id": "1816670",
+    "destination": "Beijing",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Forbidden City",
+    "landmark_lat": 39.91583333,
+    "landmark_lon": 116.39083333,
+    "map_id": "Q80290",
+    "source": "https://en.wikipedia.org/wiki/Forbidden_City",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Forbidden City",
+    "parts": [
+      {
+        "ring": [
+          [
+            -32,
+            -22.5
+          ],
+          [
+            28,
+            -23.9
+          ],
+          [
+            28.9,
+            8.6
+          ],
+          [
+            -31.1,
+            10
+          ]
+        ],
+        "height": 41,
+        "minHeight": 27
+      },
+      {
+        "ring": [
+          [
+            -28.3,
+            -19.3
+          ],
+          [
+            24.3,
+            -20.2
+          ],
+          [
+            25.2,
+            5.4
+          ],
+          [
+            -27.9,
+            6.3
+          ]
+        ],
+        "height": 27,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -32.9,
+            -23.4
+          ],
+          [
+            28.9,
+            -24.8
+          ],
+          [
+            29.8,
+            9.5
+          ],
+          [
+            -32,
+            11.4
+          ]
+        ],
+        "height": 21,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -35.6,
+            -25.7
+          ],
+          [
+            31.2,
+            -27.5
+          ],
+          [
+            32.1,
+            11.8
+          ],
+          [
+            -34.7,
+            13.6
+          ]
+        ],
+        "height": 9,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -27.9,
+            6.3
+          ],
+          [
+            25.2,
+            5.4
+          ],
+          [
+            32.1,
+            11.8
+          ],
+          [
+            -34.7,
+            13.6
+          ]
+        ],
+        "height": 24,
+        "minHeight": 21
+      },
+      {
+        "ring": [
+          [
+            25.2,
+            5.4
+          ],
+          [
+            24.3,
+            -20.2
+          ],
+          [
+            31.2,
+            -27.5
+          ],
+          [
+            32.1,
+            11.8
+          ]
+        ],
+        "height": 24,
+        "minHeight": 21
+      },
+      {
+        "ring": [
+          [
+            -34.7,
+            13.6
+          ],
+          [
+            -35.6,
+            -25.7
+          ],
+          [
+            -28.3,
+            -19.3
+          ],
+          [
+            -27.9,
+            6.3
+          ]
+        ],
+        "height": 24,
+        "minHeight": 21
+      },
+      {
+        "ring": [
+          [
+            24.3,
+            -20.2
+          ],
+          [
+            -28.3,
+            -19.3
+          ],
+          [
+            -35.6,
+            -25.7
+          ],
+          [
+            31.2,
+            -27.5
+          ]
+        ],
+        "height": 24,
+        "minHeight": 21
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/399158/1163908"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.296
+}

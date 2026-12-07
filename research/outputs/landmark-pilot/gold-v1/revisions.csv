@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,baseline,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+Kyoto,Kinkaku-ji Temple,Q270983,https://www.shokoku-ji.jp/en/kinkakuji/guide/,Live lookup returned no model,Gold upper stories with two overhanging roofs and pond cue,343.png,343.mp4,Kinkaku-ji,Kyoto,Low,Gold pavilion and water suggest the site; simplified veranda and pond limit confidence,Hold for human calibration and facade detail

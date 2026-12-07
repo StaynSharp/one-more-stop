@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 513,
+    "geonames_id": "2337639",
+    "destination": "Ilorin",
+    "country": "NG",
+    "form": "Religious building",
+    "landmark": "Ilorin central mosque",
+    "landmark_lat": 8.4968224,
+    "landmark_lon": 4.5481,
+    "map_id": "",
+    "source": "https://web.prayersconnect.com/en/mosques/56624991-ilorin-central-mosque-ilorin-kwara-nigeria",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.546
+}

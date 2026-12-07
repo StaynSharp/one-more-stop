@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 370,
+    "geonames_id": "2037355",
+    "destination": "Fushun",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Fushun War Criminals Management Centre",
+    "landmark_lat": 41.88388889,
+    "landmark_lon": 123.90138889,
+    "map_id": "Q826694",
+    "source": "https://en.wikipedia.org/wiki/Fushun_War_Criminals_Management_Centre",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.19
+}

@@ -1,0 +1,84 @@
+{
+  "city": {
+    "rank": 522,
+    "geonames_id": "1785781",
+    "destination": "Yulin",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Yulin Museum",
+    "landmark_lat": 22.654311088692474,
+    "landmark_lon": 110.18039360586138,
+    "map_id": "",
+    "source": "https://www.gov.cn/zhengce/zhengceku/2020-05/22/5513734/files/1b6a0d01bf584c20bf17d5801a3e3e6f.pdf",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Yulin Museum",
+    "parts": [
+      {
+        "ring": [
+          [
+            -205.3,
+            85.5
+          ],
+          [
+            -138.7,
+            23.3
+          ],
+          [
+            -87,
+            78.9
+          ],
+          [
+            -45.2,
+            39.9
+          ],
+          [
+            -97.4,
+            -15.7
+          ],
+          [
+            -45.7,
+            -64.2
+          ],
+          [
+            -19.8,
+            -64.2
+          ],
+          [
+            44,
+            3
+          ],
+          [
+            -2.8,
+            47
+          ],
+          [
+            -13.2,
+            36
+          ],
+          [
+            -93.6,
+            111.4
+          ],
+          [
+            -83.1,
+            122.4
+          ],
+          [
+            -129.4,
+            165.9
+          ]
+        ],
+        "height": 15,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/226543/1101804"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.239
+}

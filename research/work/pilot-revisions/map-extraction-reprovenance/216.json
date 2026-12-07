@@ -1,0 +1,56 @@
+{
+  "city": {
+    "rank": 216,
+    "geonames_id": "3674962",
+    "destination": "Medellín",
+    "country": "CO",
+    "form": "Needs classification",
+    "landmark": "Coltejer Building",
+    "landmark_lat": 6.25,
+    "landmark_lon": -75.56611111,
+    "map_id": "Q3057904",
+    "source": "https://en.wikipedia.org/wiki/Coltejer_Building",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Coltejer Building",
+    "parts": [
+      {
+        "ring": [
+          [
+            11.3,
+            7.1
+          ],
+          [
+            -20.1,
+            -10.7
+          ],
+          [
+            -5.3,
+            -36.8
+          ],
+          [
+            10.7,
+            -25.5
+          ],
+          [
+            17.8,
+            -37.4
+          ],
+          [
+            31.5,
+            -29.1
+          ]
+        ],
+        "height": 140,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/62500/-755661"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.25
+}

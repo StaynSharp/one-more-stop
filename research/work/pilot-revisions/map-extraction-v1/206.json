@@ -1,0 +1,47 @@
+{
+  "city": {
+    "rank": 206,
+    "geonames_id": "964137",
+    "destination": "Pretoria",
+    "country": "ZA",
+    "form": "Fortification",
+    "landmark": "Voortrekker Monument and Fort Scanskop",
+    "landmark_lat": -25.776389,
+    "landmark_lon": 28.175833,
+    "map_id": "Q963472",
+    "source": "https://en.wikivoyage.org/wiki/Pretoria#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Voortrekker Monument and Fort Scanskop",
+    "parts": [
+      {
+        "ring": [
+          [
+            -11.3,
+            -9.3
+          ],
+          [
+            4.9,
+            -9.3
+          ],
+          [
+            4.9,
+            6.3
+          ],
+          [
+            -11.3,
+            6.3
+          ]
+        ],
+        "height": 40,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-257764/281758"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.289
+}

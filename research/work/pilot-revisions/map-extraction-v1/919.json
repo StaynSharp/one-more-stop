@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 919,
+    "geonames_id": "2648579",
+    "destination": "Glasgow",
+    "country": "GB",
+    "form": "Museum",
+    "landmark": "Kelvingrove Art Gallery and Museum",
+    "landmark_lat": 55.8685,
+    "landmark_lon": -4.2908,
+    "map_id": "Q1061094",
+    "source": "https://www.glasgowlife.org.uk/museums/venues/kelvingrove-art-gallery-and-museum",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.229
+}

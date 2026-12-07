@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 223,
+    "geonames_id": "379252",
+    "destination": "Khartoum",
+    "country": "SD",
+    "form": "Museum",
+    "landmark": "National Museum of Sudan",
+    "landmark_lat": 15.606,
+    "landmark_lon": 32.508,
+    "map_id": "Q643453",
+    "source": "https://en.wikivoyage.org/wiki/Khartoum#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.482
+}

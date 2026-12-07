@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 759,
+    "geonames_id": "8469289",
+    "destination": "Ōta",
+    "country": "JP",
+    "form": "Needs classification",
+    "landmark": "Ikegami Honmon-ji",
+    "landmark_lat": 35.578889,
+    "landmark_lon": 139.705167,
+    "map_id": "Q1537312",
+    "source": "https://en.wikipedia.org/?curid=17438155",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.396
+}

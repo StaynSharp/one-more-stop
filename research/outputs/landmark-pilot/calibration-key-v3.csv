@@ -1,0 +1,7 @@
+scene,capture,destination,selected landmark,visible candidate,Terra landmark,Terra city,Terra confidence
+1,monas-v1/36.png,Jakarta,The National Monument,The National Monument,Monas,Jakarta,Moderate
+2,map-extraction-v1/11.png,Tianjin,Tianjin Radio and Television Tower,,Unknown,Unknown,No confident identification
+3,bridge-v4/701.png,San Francisco,Golden Gate Bridge,Golden Gate Bridge,Golden Gate Bridge,San Francisco,Low
+4,empire-v1/35.png,New York City,Empire State Building,Empire State Building,Empire State Building,New York City,Low
+5,eaves-v1/578.png,Yueyang,Yueyang Tower,Yueyang Tower,Unknown,Unknown,Low
+6,map-extraction-v1/19.png,Karachi,Mohatta Palace Museum,,Unknown,Unknown,No confident identification

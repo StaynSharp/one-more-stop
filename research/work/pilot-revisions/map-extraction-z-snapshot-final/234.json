@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 234,
+    "geonames_id": "276781",
+    "destination": "Beirut",
+    "country": "LB",
+    "form": "Religious building",
+    "landmark": "The Maronite Cathedral of St. George",
+    "landmark_lat": 33.895272,
+    "landmark_lon": 35.50531,
+    "map_id": "Q7401302",
+    "source": "https://en.wikivoyage.org/wiki/Beirut/Downtown#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 47,
+    "usableParts": 17,
+    "minimumHeight": 6,
+    "nearPinParts": 2
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.292
+}

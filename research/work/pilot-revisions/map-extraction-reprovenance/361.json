@@ -1,0 +1,108 @@
+{
+  "city": {
+    "rank": 361,
+    "geonames_id": "706483",
+    "destination": "Kharkiv",
+    "country": "UA",
+    "form": "Religious building",
+    "landmark": "Annunciation Cathedral",
+    "landmark_lat": 49.990278,
+    "landmark_lon": 36.224167,
+    "map_id": "Q578671",
+    "source": "https://en.wikipedia.org/wiki/Annunciation_Cathedral,_Kharkiv",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Annunciation Cathedral",
+    "parts": [
+      {
+        "ring": [
+          [
+            -12.3,
+            -12.9
+          ],
+          [
+            -15.8,
+            -48.2
+          ],
+          [
+            -2.4,
+            -49.8
+          ],
+          [
+            1.1,
+            -14.1
+          ]
+        ],
+        "height": 23,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            1.1,
+            -14.1
+          ],
+          [
+            -2.4,
+            -49.8
+          ],
+          [
+            -1.2,
+            -49.8
+          ],
+          [
+            1.5,
+            -47.8
+          ],
+          [
+            4.9,
+            -16.8
+          ],
+          [
+            2.6,
+            -14.5
+          ]
+        ],
+        "height": 21,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -12.3,
+            -12.9
+          ],
+          [
+            -13.5,
+            -12.9
+          ],
+          [
+            -16.2,
+            -15.2
+          ],
+          [
+            -19.6,
+            -45.9
+          ],
+          [
+            -16.9,
+            -48.2
+          ],
+          [
+            -15.8,
+            -48.2
+          ]
+        ],
+        "height": 21,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/499903/362242"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.249
+}

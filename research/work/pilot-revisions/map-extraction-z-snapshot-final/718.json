@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 718,
+    "geonames_id": "2409306",
+    "destination": "Freetown",
+    "country": "SL",
+    "form": "Religious building",
+    "landmark": "St. George's Cathedral",
+    "landmark_lat": 8.48998,
+    "landmark_lon": -13.23565,
+    "map_id": "Q7588097",
+    "source": "https://en.wikipedia.org/wiki/St._George%27s_Cathedral,_Freetown",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 7,
+    "usableParts": 37,
+    "minimumHeight": 6,
+    "nearPinParts": 3
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.727
+}

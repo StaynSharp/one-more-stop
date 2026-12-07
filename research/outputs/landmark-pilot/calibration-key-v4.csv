@@ -1,0 +1,21 @@
+scene,capture,destination,selected landmark,visible candidate,Terra landmark,Terra city,Terra confidence
+1,lattice-v1/202.png,Paris,Eiffel Tower,Eiffel Tower,Eiffel Tower,Paris,Low
+2,lattice-v1/25.png,Tokyo,Tokyo Tower,Tokyo Tower,Tokyo Tower,Tokyo,Low
+3,brick-pagoda-v1/14.png,Xi’an,Giant Wild Goose Pagoda,Giant Wild Goose Pagoda,Giant Wild Goose Pagoda,Xi’an,Low to moderate
+4,bridge-v4/701.png,San Francisco,Golden Gate Bridge,Golden Gate Bridge,Golden Gate Bridge,San Francisco,Low
+5,tower-framing/5.png,Guangzhou,Canton Tower,Canton Tower,Canton Tower,Guangzhou,Low to medium
+6,empire-v1/35.png,New York City,Empire State Building,Empire State Building,Empire State Building,New York City,Low
+7,mosque-v1/8.png,Istanbul,Sultanahmet Mosque,Sultanahmet Mosque,Sultan Ahmed Mosque,Istanbul,Low
+8,corcovado-v1/51.png,Rio de Janeiro,Christ the Redeemer,Christ the Redeemer,Christ the Redeemer,Rio de Janeiro,Moderate
+9,tower-framing/1.png,Shanghai,Oriental Pearl Tower,Oriental Pearl Tower,Oriental Pearl Tower,Shanghai,Medium
+10,dome-v2/358.png,Agra,Taj Mahal,Taj Mahal,Taj Mahal,Agra,High
+11,pilot-final/141.png,Toronto,CN Tower,CN Tower,CN Tower,Toronto,Medium
+12,gold-v1/343.png,Kyoto,Kinkaku-ji Temple,Kinkaku-ji Temple,Kinkaku-ji,Kyoto,Low
+13,material-v4/88.png,Giza,Great Pyramid of Giza,Great Pyramid of Giza,Santa Claus Village,Rovaniemi,Low
+14,tower-framing/44.png,Hong Kong,Bank of China Tower,Bank of China Tower,Bank of China Tower,Hong Kong,Low
+15,pilot-final/182.png,Rome,Colosseum,Colosseum,Colosseum,Rome,High
+16,pilot-final/21.png,Moscow,Saint Basil’s Cathedral,Saint Basil’s Cathedral,Saint Basil’s Cathedral,Moscow,High
+17,fort-v2/94.png,New Taipei City,Fort San Domingo,Fort San Domingo,Unknown,Unknown,Low
+18,tower-v2/34.png,London,Elizabeth Tower (Big Ben),Elizabeth Tower (Big Ben),Unknown,Unknown,Low
+19,sails-v1/62.png,Sydney,Sydney Opera House,Sydney Opera House,Sydney Opera House,Sydney,High
+20,eaves-v1/578.png,Yueyang,Yueyang Tower,Yueyang Tower,Unknown,Unknown,Low

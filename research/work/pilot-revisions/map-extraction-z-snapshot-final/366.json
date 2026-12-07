@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 366,
+    "geonames_id": "1797318",
+    "destination": "Qujing",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Jingning Pagoda",
+    "landmark_lat": 25.482869,
+    "landmark_lon": 103.773862,
+    "map_id": "",
+    "source": "https://mapcarta.com/W1068578757",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.435
+}

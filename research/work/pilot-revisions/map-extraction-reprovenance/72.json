@@ -1,0 +1,214 @@
+{
+  "city": {
+    "rank": 72,
+    "geonames_id": "3369157",
+    "destination": "Cape Town",
+    "country": "ZA",
+    "form": "Fortification",
+    "landmark": "Castle of Good Hope",
+    "landmark_lat": -33.9259,
+    "landmark_lon": 18.4278,
+    "map_id": "Q1049562",
+    "source": "https://en.wikipedia.org/wiki/Castle_of_Good_Hope",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Castle of Good Hope",
+    "parts": [
+      {
+        "ring": [
+          [
+            -16.3,
+            14.3
+          ],
+          [
+            -20.2,
+            7.9
+          ],
+          [
+            0.5,
+            -5.5
+          ],
+          [
+            6.5,
+            0
+          ]
+        ],
+        "height": 10,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            6.5,
+            0
+          ],
+          [
+            0.5,
+            -5.5
+          ],
+          [
+            48.6,
+            -35.7
+          ],
+          [
+            47.6,
+            -26.3
+          ]
+        ],
+        "height": 10,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -20.2,
+            7.9
+          ],
+          [
+            -16.3,
+            14.3
+          ],
+          [
+            -45,
+            32.6
+          ],
+          [
+            -49.4,
+            26.2
+          ]
+        ],
+        "height": 10,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            47.1,
+            -51.5
+          ],
+          [
+            -27.7,
+            -82.2
+          ],
+          [
+            -85.1,
+            -15.9
+          ],
+          [
+            -89,
+            -8.9
+          ],
+          [
+            -77.2,
+            10.4
+          ],
+          [
+            -79.1,
+            11.4
+          ],
+          [
+            -88.1,
+            -2
+          ],
+          [
+            -90.5,
+            -2
+          ],
+          [
+            -92,
+            -5
+          ],
+          [
+            -97,
+            -1.5
+          ],
+          [
+            -107.8,
+            -10.9
+          ],
+          [
+            -99.9,
+            -15.4
+          ],
+          [
+            -92,
+            -8.9
+          ],
+          [
+            -89.5,
+            -11.9
+          ],
+          [
+            -91,
+            -13.4
+          ],
+          [
+            -89,
+            -15.4
+          ],
+          [
+            -88.1,
+            -13.9
+          ],
+          [
+            -86.1,
+            -16.9
+          ],
+          [
+            -87.6,
+            -17.8
+          ],
+          [
+            -61.8,
+            -46.1
+          ],
+          [
+            -38.6,
+            -73.3
+          ],
+          [
+            -40,
+            -74.3
+          ],
+          [
+            -33.1,
+            -81.7
+          ],
+          [
+            -38.1,
+            -86.1
+          ],
+          [
+            -33.1,
+            -99
+          ],
+          [
+            -31.6,
+            -99.5
+          ],
+          [
+            -22.2,
+            -91.6
+          ],
+          [
+            -25.2,
+            -84.2
+          ],
+          [
+            48.1,
+            -54
+          ]
+        ],
+        "height": 7,
+        "minHeight": 4
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-339259/184278"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.267
+}

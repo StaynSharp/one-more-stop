@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 994,
+    "geonames_id": "10063567",
+    "destination": "Iskandar Puteri",
+    "country": "MY",
+    "form": "Arena",
+    "landmark": "Sultan Ibrahim Stadium",
+    "landmark_lat": 1.481723,
+    "landmark_lon": 103.61925,
+    "map_id": "Q48727156",
+    "source": "https://en.wikivoyage.org/wiki/Iskandar_Puteri#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 3,
+    "usableParts": 2,
+    "minimumHeight": 6,
+    "nearPinParts": 2
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.919
+}

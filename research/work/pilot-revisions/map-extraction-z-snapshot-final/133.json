@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 133,
+    "geonames_id": "3646738",
+    "destination": "Caracas",
+    "country": "VE",
+    "form": "Needs classification",
+    "landmark": "National Pantheon of Venezuela",
+    "landmark_lat": 10.5129,
+    "landmark_lon": -66.9126,
+    "map_id": "Q994694",
+    "source": "https://en.wikipedia.org/wiki/National_Pantheon_of_Venezuela",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 25,
+    "usableParts": 5,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 3.078
+}

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 395,
+    "geonames_id": "8533133",
+    "destination": "Liupanshui",
+    "country": "CN",
+    "form": "Bridge",
+    "landmark": "Duge Bridge",
+    "landmark_lat": 26.3866,
+    "landmark_lon": 104.676,
+    "map_id": "Q18109819",
+    "source": "https://www.eguizhou.gov.cn/2024-09/24/c_1024876.htm",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 0,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.13
+}

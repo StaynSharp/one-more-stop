@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 605,
+    "geonames_id": "2343279",
+    "destination": "Enugu",
+    "country": "NG",
+    "form": "Arena",
+    "landmark": "Nnamdi Azikiwe Stadium",
+    "landmark_lat": 6.4443,
+    "landmark_lon": 7.4965,
+    "map_id": "Q763975",
+    "source": "https://en.wikipedia.org/?curid=5927783",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.424
+}

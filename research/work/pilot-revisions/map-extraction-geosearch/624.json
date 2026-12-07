@@ -1,0 +1,70 @@
+{
+  "city": {
+    "rank": 624,
+    "geonames_id": "4509177",
+    "destination": "Columbus",
+    "country": "US",
+    "form": "Needs classification",
+    "landmark": "Ohio Statehouse",
+    "landmark_lat": 39.96138889,
+    "landmark_lon": -82.99888889,
+    "map_id": "Q2281225",
+    "source": "https://en.wikipedia.org/?curid=1758506",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Ohio Statehouse",
+    "parts": [
+      {
+        "ring": [
+          [
+            -43.3,
+            -0.6
+          ],
+          [
+            3.8,
+            -8
+          ],
+          [
+            7,
+            15.8
+          ],
+          [
+            -40.1,
+            22.7
+          ]
+        ],
+        "height": 21,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -52.9,
+            -34
+          ],
+          [
+            3.3,
+            -42.7
+          ],
+          [
+            17.5,
+            49.7
+          ],
+          [
+            -38.3,
+            58.3
+          ]
+        ],
+        "height": 17,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/399614/-829989"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.734
+}

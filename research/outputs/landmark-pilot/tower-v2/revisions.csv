@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+London,Elizabeth Tower (Big Ben),Q38106,https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/,../tower-v1/34.png,Corner pinnacles and stepped clock chamber,34.png,34.mp4,Unknown,Unknown,Low,Still reads as a generic clock tower at mobile scale,Hold

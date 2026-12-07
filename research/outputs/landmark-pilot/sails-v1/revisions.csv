@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+Sydney,Sydney Opera House,Q45178,https://www.sydneyoperahouse.com/our-story/the-spherical-solution,../62.png,Replaced incorrect feature with overlapping ivory shell roofs and stepped podium by water,62.png,62.mp4,Sydney Opera House,Sydney,High,Shells and podium recognized; shapes are stylized extrusions and human review is pending,Hold for human calibration

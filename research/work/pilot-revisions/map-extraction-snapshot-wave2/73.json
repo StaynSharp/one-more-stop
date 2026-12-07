@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 73,
+    "geonames_id": "1168197",
+    "destination": "Peshawar",
+    "country": "PK",
+    "form": "Arena",
+    "landmark": "Imran Khan Cricket Stadium",
+    "landmark_lat": 34.02166667,
+    "landmark_lon": 71.57833333,
+    "map_id": "Q4784602",
+    "source": "https://en.wikipedia.org/wiki/Imran_Khan_Cricket_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.393
+}

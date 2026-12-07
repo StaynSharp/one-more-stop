@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 940,
+    "geonames_id": "1275248",
+    "destination": "Borivli",
+    "country": "IN",
+    "form": "Needs classification",
+    "landmark": "Kanheri Caves",
+    "landmark_lat": 19.20833333,
+    "landmark_lon": 72.90638889,
+    "map_id": "Q1356198",
+    "source": "https://en.wikipedia.org/?curid=833606",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 0,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.249
+}

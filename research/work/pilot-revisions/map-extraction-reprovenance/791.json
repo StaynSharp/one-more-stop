@@ -1,0 +1,52 @@
+{
+  "city": {
+    "rank": 791,
+    "geonames_id": "1854383",
+    "destination": "Okayama",
+    "country": "JP",
+    "form": "Fortification",
+    "landmark": "Okayama Castle",
+    "landmark_lat": 34.665278,
+    "landmark_lon": 133.936111,
+    "map_id": "Q1013448",
+    "source": "https://en.wikipedia.org/wiki/Okayama_Castle",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Okayama Castle",
+    "parts": [
+      {
+        "ring": [
+          [
+            -24.4,
+            3.5
+          ],
+          [
+            -8.7,
+            -2.4
+          ],
+          [
+            12.4,
+            3
+          ],
+          [
+            11.9,
+            19.2
+          ],
+          [
+            -24.4,
+            19.2
+          ]
+        ],
+        "height": 22,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/346653/1339361"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.285
+}

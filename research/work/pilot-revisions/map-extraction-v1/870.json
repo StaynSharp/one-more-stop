@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 870,
+    "geonames_id": "5907364",
+    "destination": "Brampton",
+    "country": "CA",
+    "form": "Museum",
+    "landmark": "Peel Art Gallery, Museum and Archives",
+    "landmark_lat": 43.685255,
+    "landmark_lon": -79.757222,
+    "map_id": "Q7160202",
+    "source": "https://pama.peelregion.ca/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.529
+}

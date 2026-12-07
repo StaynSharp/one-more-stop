@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 174,
+    "geonames_id": "3399415",
+    "destination": "Fortaleza",
+    "country": "BR",
+    "form": "Needs classification",
+    "landmark": "Estádio Presidente Vargas (Ceará)",
+    "landmark_lat": -3.74583333,
+    "landmark_lon": -38.53666667,
+    "map_id": "Q10277413",
+    "source": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Presidente_Vargas_%28Cear%C3%A1%29",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 147,
+    "usableParts": 6,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.114
+}

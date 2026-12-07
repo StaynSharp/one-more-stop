@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 243,
+    "geonames_id": "1668355",
+    "destination": "Tainan",
+    "country": "TW",
+    "form": "Fortification",
+    "landmark": "Anping Fort",
+    "landmark_lat": 23.001747,
+    "landmark_lon": 120.160919,
+    "map_id": "Q20706255",
+    "source": "https://en.wikivoyage.org/wiki/Tainan#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.423
+}

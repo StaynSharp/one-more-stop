@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+New York City,Empire State Building,Q9188,https://www.openstreetmap.org/?mlat=40.7483&mlon=-73.9856#map=19/40.7483/-73.9856,../35.png,Reused OpenStreetMap building parts with a procedural mast and tower framing,35.png,35.mp4,Empire State Building,New York City,Low,Stepped silhouette and mast suggest the landmark but facade detail is absent and a roof covers the base,Hold for human calibration and facade detail

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 164,
+    "geonames_id": "6619347",
+    "destination": "Navi Mumbai",
+    "country": "IN",
+    "form": "Bridge",
+    "landmark": "Vashi Bridge",
+    "landmark_lat": 19.061226,
+    "landmark_lon": 72.971612,
+    "map_id": "Q7916503",
+    "source": "https://en.wikipedia.org/wiki/Vashi_Bridge",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.408
+}

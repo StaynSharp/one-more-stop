@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 619,
+    "geonames_id": "1257629",
+    "destination": "Salem",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "Sugavaneshwarar Temple",
+    "landmark_lat": 11.65737,
+    "landmark_lon": 78.16023,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Salem_%28India%29#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.927
+}

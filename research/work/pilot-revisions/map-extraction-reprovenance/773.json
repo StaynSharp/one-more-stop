@@ -1,0 +1,80 @@
+{
+  "city": {
+    "rank": 773,
+    "geonames_id": "1858421",
+    "destination": "Kumamoto",
+    "country": "JP",
+    "form": "Fortification",
+    "landmark": "Kumamoto Castle",
+    "landmark_lat": 32.806064,
+    "landmark_lon": 130.705972,
+    "map_id": "Q613355",
+    "source": "https://castle.kumamoto-guide.jp/en/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Kumamoto Castle",
+    "parts": [
+      {
+        "ring": [
+          [
+            -27.2,
+            -39.7
+          ],
+          [
+            -4.6,
+            -39.2
+          ],
+          [
+            -4.6,
+            -22.7
+          ],
+          [
+            2.4,
+            -22.7
+          ],
+          [
+            1.9,
+            -11.1
+          ],
+          [
+            0.4,
+            -11.1
+          ],
+          [
+            0.4,
+            3.9
+          ],
+          [
+            3.9,
+            3.9
+          ],
+          [
+            3.9,
+            14.4
+          ],
+          [
+            -24.1,
+            13.9
+          ],
+          [
+            -24.1,
+            -10.1
+          ],
+          [
+            -27.7,
+            -10.1
+          ]
+        ],
+        "height": 30,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/328061/1307060"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.291
+}

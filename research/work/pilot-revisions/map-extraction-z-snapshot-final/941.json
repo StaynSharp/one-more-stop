@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 941,
+    "geonames_id": "3698350",
+    "destination": "Chiclayo",
+    "country": "PE",
+    "form": "Religious building",
+    "landmark": "St. Mary's Cathedral",
+    "landmark_lat": -6.7717,
+    "landmark_lon": -79.8376,
+    "map_id": "Q5657325",
+    "source": "https://en.wikivoyage.org/wiki/Chiclayo#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 3,
+    "usableParts": 15,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.166
+}

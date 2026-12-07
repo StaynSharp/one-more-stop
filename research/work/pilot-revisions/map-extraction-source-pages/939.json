@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 939,
+    "geonames_id": "1273780",
+    "destination": "Cuttack",
+    "country": "IN",
+    "form": "Fortification",
+    "landmark": "Barabati Fort",
+    "landmark_lat": 20.48463056,
+    "landmark_lon": 85.864425,
+    "map_id": "Q3635691",
+    "source": "https://en.wikipedia.org/?curid=12004170",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.699
+}

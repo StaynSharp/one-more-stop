@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 340,
+    "geonames_id": "1797353",
+    "destination": "Quanzhou",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Kaiyuan Temple",
+    "landmark_lat": 24.9168,
+    "landmark_lon": 118.581,
+    "map_id": "Q1721819",
+    "source": "https://en.wikivoyage.org/wiki/Quanzhou#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.206
+}

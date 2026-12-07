@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 136,
+    "geonames_id": "1806776",
+    "destination": "Huizhou",
+    "country": "CN",
+    "form": "Arena",
+    "landmark": "Huizhou Olympic Stadium",
+    "landmark_lat": 23.0333,
+    "landmark_lon": 114.4465,
+    "map_id": "Q5935303",
+    "source": "https://en.wikipedia.org/wiki/Huizhou_Olympic_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.192
+}

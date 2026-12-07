@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 336,
+    "geonames_id": "1814870",
+    "destination": "Yiwu",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Jingju Temple (Yiwu)",
+    "landmark_lat": 29.386295,
+    "landmark_lon": 120.089759,
+    "map_id": "Q55615092",
+    "source": "https://en.wikipedia.org/wiki/Jingju_Temple_%28Yiwu%29",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.478
+}

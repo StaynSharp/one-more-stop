@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 95,
+    "geonames_id": "12747063",
+    "destination": "New Territories",
+    "country": "HK",
+    "form": "Needs classification",
+    "landmark": "Yuen Yuen Institute",
+    "landmark_lat": 22.38333333,
+    "landmark_lon": 114.12277778,
+    "map_id": "Q2439778",
+    "source": "https://en.wikipedia.org/wiki/Yuen_Yuen_Institute",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.34
+}

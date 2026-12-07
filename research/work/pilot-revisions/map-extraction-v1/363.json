@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 363,
+    "geonames_id": "1797658",
+    "destination": "Jinjiang",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Cao’an Temple",
+    "landmark_lat": 24.773611,
+    "landmark_lon": 118.529722,
+    "map_id": "",
+    "source": "https://whc.unesco.org/en/list/1561/multiple=1",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.191
+}

@@ -1,0 +1,232 @@
+{
+  "city": {
+    "rank": 41,
+    "geonames_id": "3936456",
+    "destination": "Lima",
+    "country": "PE",
+    "form": "Palace",
+    "landmark": "Government Palace, Peru",
+    "landmark_lat": -12.0448,
+    "landmark_lon": -77.0298,
+    "map_id": "Q385938",
+    "source": "https://en.wikipedia.org/wiki/Government_Palace%2C_Peru",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Government Palace, Peru",
+    "parts": [
+      {
+        "ring": [
+          [
+            -17.2,
+            24.8
+          ],
+          [
+            -20.7,
+            22.5
+          ],
+          [
+            0.3,
+            -6.7
+          ],
+          [
+            10.8,
+            0.3
+          ],
+          [
+            -5,
+            23.1
+          ],
+          [
+            -1.5,
+            26
+          ],
+          [
+            -6.1,
+            32.4
+          ]
+        ],
+        "height": 17,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -2.1,
+            0.3
+          ],
+          [
+            0.3,
+            -3.2
+          ],
+          [
+            6.7,
+            0.3
+          ],
+          [
+            3.8,
+            4.4
+          ]
+        ],
+        "height": 18,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -67.4,
+            8.5
+          ],
+          [
+            22.4,
+            -48.7
+          ],
+          [
+            41.7,
+            -42.3
+          ],
+          [
+            59.8,
+            -24.7
+          ],
+          [
+            7.9,
+            93.1
+          ],
+          [
+            10.8,
+            84.3
+          ],
+          [
+            -0.9,
+            87.8
+          ],
+          [
+            7.9,
+            69.8
+          ],
+          [
+            10.8,
+            63.3
+          ],
+          [
+            20.7,
+            49.9
+          ],
+          [
+            13.1,
+            38.3
+          ],
+          [
+            1.4,
+            36.5
+          ],
+          [
+            -1.5,
+            26
+          ],
+          [
+            10.8,
+            0.3
+          ],
+          [
+            -20.7,
+            22.5
+          ],
+          [
+            -25.4,
+            9.1
+          ],
+          [
+            -37.6,
+            11.4
+          ],
+          [
+            -49.3,
+            8.5
+          ],
+          [
+            -57.5,
+            13.8
+          ],
+          [
+            -61.6,
+            20.8
+          ],
+          [
+            -77.3,
+            41.8
+          ],
+          [
+            -75,
+            33.6
+          ],
+          [
+            -84.3,
+            37.1
+          ],
+          [
+            -84.3,
+            33.6
+          ],
+          [
+            -79.1,
+            23.7
+          ]
+        ],
+        "height": 16,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -17.2,
+            24.8
+          ],
+          [
+            -19,
+            26
+          ],
+          [
+            -21.3,
+            24.3
+          ],
+          [
+            -20.7,
+            22.5
+          ]
+        ],
+        "height": 18,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -6.1,
+            32.4
+          ],
+          [
+            -7.3,
+            33.6
+          ],
+          [
+            -9.1,
+            32.4
+          ],
+          [
+            -8.5,
+            30.7
+          ]
+        ],
+        "height": 18,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-120448/-770298"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.296
+}

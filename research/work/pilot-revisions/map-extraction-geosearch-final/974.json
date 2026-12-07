@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 974,
+    "geonames_id": "1165221",
+    "destination": "Shekhupura",
+    "country": "PK",
+    "form": "Needs classification",
+    "landmark": "Hiran Minar",
+    "landmark_lat": 31.74305556,
+    "landmark_lon": 73.95519444,
+    "map_id": "Q3785753",
+    "source": "https://en.wikipedia.org/?curid=6269342",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.41
+}

@@ -1,0 +1,48 @@
+{
+  "city": {
+    "rank": 79,
+    "geonames_id": "1255364",
+    "destination": "Surat",
+    "country": "IN",
+    "form": "Fortification",
+    "landmark": "Surat castle",
+    "landmark_lat": 21.1968895,
+    "landmark_lon": 72.8190608,
+    "map_id": "Q28153959",
+    "source": "https://en.wikivoyage.org/wiki/Surat#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Surat castle",
+    "parts": [
+      {
+        "ring": [
+          [
+            -8.8,
+            -6.3
+          ],
+          [
+            -8.8,
+            -20.7
+          ],
+          [
+            20.7,
+            -20.2
+          ],
+          [
+            20.7,
+            -5.7
+          ]
+        ],
+        "height": 8,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/211969/728191"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.213
+}

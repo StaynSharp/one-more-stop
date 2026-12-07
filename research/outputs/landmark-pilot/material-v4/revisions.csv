@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status,next_review_action
+Giza,Great Pyramid of Giza,Q37200,https://giza.fas.harvard.edu/photos/80/full/,../site-v3/88.png,Warm limestone colors and a lighter cap representing Khafre's surviving casing,88.png,88.mp4,Santa Claus Village,Rovaniemi,Low,Winter village cues dominate the pyramids at this scale,Hold after blind geometry screening,Increase the pyramids’ screen prominence and preserve the plateau arrangement.

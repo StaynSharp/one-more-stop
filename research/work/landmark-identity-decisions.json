@@ -1,0 +1,119 @@
+{
+  "Q713077": {
+    "destinations": ["12908892"],
+    "relationship": "Fort San Domingo is in Tamsui District, New Taipei City",
+    "source": "https://en.tshs.ntpc.gov.tw/xmdoc/cont?lang=en&xsmsid=0G292396897604829770",
+    "coordinate_source": "https://www.wikidata.org/wiki/Q713077",
+    "latitude": 25.175,
+    "longitude": 121.433
+  },
+  "Q5944378": {
+    "destinations": ["1814087"],
+    "relationship": "Lüshunkou District in Dalian",
+    "source": "https://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202308/t20230818_20535127.htm"
+  },
+  "Q2594708": {
+    "destinations": ["1794903"],
+    "relationship": "Wudang Mountains Tourism Economic Special Zone in Shiyan",
+    "source": "https://whc.unesco.org/document/165236"
+  },
+  "Q96074708": {
+    "destinations": ["1785725"],
+    "relationship": "Liantan, Yunan County in Yunfu",
+    "source": "https://www.gdszx.gov.cn/xsyz/jbxs/content/post_3175.html"
+  },
+  "Q18109819": {
+    "destinations": ["8533133"],
+    "relationship": "Regional bridge connecting Liupanshui and Xuanwei across the provincial border",
+    "source": "https://www.eguizhou.gov.cn/2024-09/24/c_1027086.htm"
+  },
+  "Q32174988": {
+    "destinations": ["1806408"],
+    "relationship": "Hailing Island in Yangjiang",
+    "source": "https://www.gdfao.gov.cn/zwgk/zdly/yjs/content/post_1333499.html"
+  },
+  "Q223207": {
+    "destinations": ["1796236", "1798524"],
+    "relationship": "District and parent city: Oriental Pearl Tower is in Pudong, Shanghai",
+    "source": "https://english.shanghai.gov.cn/en-ScenicSpots/20231205/19a5f5184eca45728fd57a4d4c8efc61.html"
+  },
+  "Q462372": {
+    "destinations": ["1791247", "1791351"],
+    "relationship": "District and parent city: Yellow Crane Tower is in Wuchang, Wuhan",
+    "source": "https://english.wuhan.gov.cn/H_1/NWP/202607/t20260727_2825602.shtml"
+  },
+  "Q739641": {
+    "destinations": ["1275004", "1270396"],
+    "relationship": "Shared bridge: Howrah Bridge connects Kolkata and Howrah",
+    "source": "https://www.wbtourism.gov.in/topDestination/details1?id=63da5bcc171e967049012c30&template_id=1"
+  },
+  "Q10285": {
+    "destinations": ["3169070"],
+    "relationship": "Colosseum in Municipio I, Rome",
+    "source": "https://colosseo.it/en/area/the-colosseum/",
+    "coordinate_source": "https://www.wikidata.org/wiki/Q10285",
+    "latitude": 41.8902778,
+    "longitude": 12.4922222
+  },
+  "Q214855": {
+    "destinations": [
+      "1819729"
+    ],
+    "relationship": "Bank of China Tower at 1 Garden Road, Central, Hong Kong",
+    "source": "https://www.bochk.com/en/aboutus/corpprofile/boctower.html",
+    "coordinate_source": "https://www.wikidata.org/wiki/Q214855",
+    "latitude": 22.2791667,
+    "longitude": 114.1613889
+  },
+  "Q79961": {
+    "destinations": [
+      "3451190"
+    ],
+    "relationship": "Christ the Redeemer on Corcovado in Rio de Janeiro",
+    "source": "https://whc.unesco.org/en/list/1100/",
+    "coordinate_source": "https://www.wikidata.org/wiki/Q79961",
+    "latitude": -22.9519156,
+    "longitude": -43.2104641
+  },
+  "Q83101": {
+    "destinations": [
+      "1668341"
+    ],
+    "relationship": "Taipei 101 in Xinyi District, Taipei",
+    "source": "https://www.travel.taipei/en/must-visit/attractions/",
+    "coordinate_source": "https://www.wikidata.org/wiki/Q83101",
+    "latitude": 25.03361111,
+    "longitude": 121.56472222
+  },
+  "Q575901": {
+    "destinations": [
+      "5368361"
+    ],
+    "relationship": "Griffith Observatory in Griffith Park, Los Angeles",
+    "source": "https://griffithobservatory.lacity.gov/about/",
+    "coordinate_source": "https://www.wikidata.org/wiki/Q575901",
+    "latitude": 34.11856111,
+    "longitude": -118.30036944
+  },
+  "Q12495": {
+    "destinations": [
+      "292223"
+    ],
+    "relationship": "Burj Khalifa in Downtown Dubai",
+    "source": "https://www.visitdubai.com/en/places-to-visit/burj-khalifa",
+    "coordinate_source": "https://www.wikidata.org/wiki/Q12495",
+    "latitude": 25.19722222,
+    "longitude": 55.27416667
+  },
+  "Q615404": {
+    "destinations": [
+      "323786",
+      "6955677"
+    ],
+    "relationship": "Anıtkabir is in Çankaya district, Ankara. Shared landmark needs district-aware recognition review.",
+    "source": "https://www.cankaya.bel.tr/sayfalar/anitkabirin-tarihi",
+    "coordinate_source": "https://www.wikidata.org/wiki/Q615404",
+    "latitude": 39.925,
+    "longitude": 32.8369444
+  }
+}

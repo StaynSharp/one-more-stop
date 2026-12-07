@@ -1,0 +1,2 @@
+geonames_id,destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+1642911,Jakarta,The National Monument,Q145151,https://www.jakarta.go.id/wisata-bersejarah%20,../map-extraction-v1/36.png,Replaced unverified extrusion with a procedural obelisk and gold flame,36.png,36.mp4,Monas,Jakarta,Moderate,Landmark cues support recognition; surroundings provide no independent city evidence,Hold for human calibration

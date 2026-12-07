@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 967,
+    "geonames_id": "1860827",
+    "destination": "Kagoshima",
+    "country": "JP",
+    "form": "Needs classification",
+    "landmark": "Sakurajima",
+    "landmark_lat": 31.58055556,
+    "landmark_lon": 130.65805556,
+    "map_id": "Q128841",
+    "source": "https://en.wikipedia.org/?curid=956560",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.958
+}

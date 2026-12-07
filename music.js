@@ -65,23 +65,18 @@ export function playAmbience(kind) {
   const intro = playCue(kind === 'flight' ? 'bank' : 'room');
   if (!audio) return intro;
   const active = new Set();
-  // Silent Night, arranged as a gentle music-box melody in C major.
-  // Durations are in beats; sustained notes leave space for the fireplace.
+  // Jingle Bells chorus, played as a gentle music-box arrangement in C major.
   const melody = [
-    [67,1],[69,.5],[67,.5],[64,2],
-    [67,1],[69,.5],[67,.5],[64,2],
-    [74,1.5],[74,.5],[71,2],
-    [72,1.5],[72,.5],[67,2],
-    [69,1],[69,.5],[72,.5],[71,1],[69,.5],[67,.5],
-    [69,1],[67,.5],[64,.5],[67,2],
-    [69,1],[69,.5],[72,.5],[71,1],[69,.5],[67,.5],
-    [69,1],[67,.5],[64,.5],[67,2],
-    [74,1.5],[74,.5],[77,1],[74,.5],[71,.5],
-    [72,2],[76,2],
-    [72,1],[67,.5],[64,.5],[67,1],[65,.5],[62,.5],
-    [60,4]
+    [64,.5],[64,.5],[64,1], [64,.5],[64,.5],[64,1],
+    [64,.5],[67,.5],[60,.75],[62,.25],[64,2],
+    [65,.5],[65,.5],[65,.75],[65,.25],[65,.5],[64,.5],[64,.5],[64,.25],[64,.25],
+    [64,.5],[62,.5],[62,.5],[64,.5],[62,1],[67,1],
+    [64,.5],[64,.5],[64,1], [64,.5],[64,.5],[64,1],
+    [64,.5],[67,.5],[60,.75],[62,.25],[64,2],
+    [65,.5],[65,.5],[65,.75],[65,.25],[65,.5],[64,.5],[64,.5],[64,.25],[64,.25],
+    [67,.5],[67,.5],[65,.5],[62,.5],[60,2]
   ];
-  const beat = .58;
+  const beat = .44;
   let noteIndex = 0, next = audio.currentTime + 1.5;
   function add(node) {
     active.add(node);
@@ -96,7 +91,7 @@ export function playAmbience(kind) {
       const volume = kind === 'hearth' ? .07 : .10;
       add(tone(note,next,length,volume,'sine'));
       add(tone(note+12,next,Math.min(length,.8),volume*.24,'triangle'));
-      if ([0,4,8,10,12,18,24,30,34,36].includes(noteIndex)) {
+      if ([0,3,6,11,16,24,28,31,34,39,44,52].includes(noteIndex)) {
         add(tone(note-24,next,Math.min(2.6,duration*beat+1.2),volume*.48));
       }
       noteIndex = (noteIndex+1)%melody.length;

@@ -1,0 +1,70 @@
+{
+  "city": {
+    "rank": 874,
+    "geonames_id": "4930956",
+    "destination": "Boston",
+    "country": "US",
+    "form": "Needs classification",
+    "landmark": "Old State House",
+    "landmark_lat": 42.35875,
+    "landmark_lon": -71.05747,
+    "map_id": "Q1320533",
+    "source": "https://en.wikipedia.org/?curid=1418090",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Old State House",
+    "parts": [
+      {
+        "ring": [
+          [
+            -1.6,
+            -0.4
+          ],
+          [
+            4.2,
+            -0.9
+          ],
+          [
+            4.6,
+            4.8
+          ],
+          [
+            -1.1,
+            5.3
+          ]
+        ],
+        "height": 25,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -16.5,
+            -3.1
+          ],
+          [
+            16.5,
+            -4.9
+          ],
+          [
+            17,
+            7.5
+          ],
+          [
+            -16.1,
+            9.3
+          ]
+        ],
+        "height": 20,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/423588/-710575"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.38
+}

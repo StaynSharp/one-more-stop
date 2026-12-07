@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+San Francisco,Golden Gate Bridge,Q44440,https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/,../701.png,Replaced incorrect museum result with procedural suspension span and orange steel towers,701.png,701.mp4,Unknown,Unknown,Low,Orange suspension bridge visible but deck and tower portals read too small; no water cues,Hold for bridge framing and portal silhouette

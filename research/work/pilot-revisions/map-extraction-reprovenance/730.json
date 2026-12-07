@@ -1,0 +1,64 @@
+{
+  "city": {
+    "rank": 730,
+    "geonames_id": "1254163",
+    "destination": "Thiruvananthapuram",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "Padmanabhaswamy Temple",
+    "landmark_lat": 8.482778,
+    "landmark_lon": 76.943611,
+    "map_id": "Q1473969",
+    "source": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Padmanabhaswamy Temple",
+    "parts": [
+      {
+        "ring": [
+          [
+            -19.9,
+            -18.2
+          ],
+          [
+            46.8,
+            -18.8
+          ],
+          [
+            46.8,
+            -1.7
+          ],
+          [
+            54.5,
+            -1.7
+          ],
+          [
+            54.5,
+            7.2
+          ],
+          [
+            47.4,
+            7.2
+          ],
+          [
+            47.4,
+            23.7
+          ],
+          [
+            -19.3,
+            24.3
+          ]
+        ],
+        "height": 60,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/84828/769436"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.327
+}

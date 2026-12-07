@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 297,
+    "geonames_id": "2037860",
+    "destination": "Daqing",
+    "country": "CN",
+    "form": "Tower",
+    "landmark": "Daqing Radio and Television Tower",
+    "landmark_lat": 46.5975,
+    "landmark_lon": 125.08083333,
+    "map_id": "Q1325880",
+    "source": "https://en.wikipedia.org/wiki/Daqing_Radio_and_Television_Tower",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 1,
+    "minimumHeight": 19,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.73
+}

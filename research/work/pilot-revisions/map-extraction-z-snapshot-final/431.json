@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 431,
+    "geonames_id": "1805518",
+    "destination": "Jining",
+    "country": "CN",
+    "form": "Tower",
+    "landmark": "Taibai Tower",
+    "landmark_lat": 35.4014,
+    "landmark_lon": 116.5795,
+    "map_id": "",
+    "source": "https://dlrk.jining.gov.cn/art/2021/3/19/art_65759_2896117.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 0,
+    "minimumHeight": 19,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.781
+}

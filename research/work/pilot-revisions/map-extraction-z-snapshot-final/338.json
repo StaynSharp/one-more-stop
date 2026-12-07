@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 338,
+    "geonames_id": "1622786",
+    "destination": "Makassar",
+    "country": "ID",
+    "form": "Fortification",
+    "landmark": "Fort Rotterdam",
+    "landmark_lat": -5.13439,
+    "landmark_lon": 119.40575,
+    "map_id": "Q29771",
+    "source": "https://en.wikivoyage.org/wiki/Makassar#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 14,
+    "usableParts": 19,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.357
+}

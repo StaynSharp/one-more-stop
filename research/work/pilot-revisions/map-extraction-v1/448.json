@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 448,
+    "geonames_id": "186301",
+    "destination": "Mombasa",
+    "country": "KE",
+    "form": "Fortification",
+    "landmark": "Fort Jesus",
+    "landmark_lat": -4.062736,
+    "landmark_lon": 39.679636,
+    "map_id": "",
+    "source": "https://whc.unesco.org/en/list/1295/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.426
+}

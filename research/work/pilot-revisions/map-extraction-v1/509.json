@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 509,
+    "geonames_id": "1624917",
+    "destination": "Bandar Lampung",
+    "country": "ID",
+    "form": "Museum",
+    "landmark": "Lampung Museum",
+    "landmark_lat": -5.37223,
+    "landmark_lon": 105.24092,
+    "map_id": "Q20426941",
+    "source": "https://disparekraf.lampungprov.go.id/detail-post/museum-lampung",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.216
+}

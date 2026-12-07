@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 851,
+    "geonames_id": "101628",
+    "destination": "Tabuk",
+    "country": "SA",
+    "form": "Fortification",
+    "landmark": "Tabuk Castle",
+    "landmark_lat": 28.38277778,
+    "landmark_lon": 36.55666667,
+    "map_id": "Q25454119",
+    "source": "https://en.wikipedia.org/?curid=60062703",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.417
+}

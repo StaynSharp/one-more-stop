@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 584,
+    "geonames_id": "2113015",
+    "destination": "Chiba",
+    "country": "JP",
+    "form": "Tower",
+    "landmark": "Chiba Port Tower",
+    "landmark_lat": 35.6002,
+    "landmark_lon": 140.09806,
+    "map_id": "Q5095310",
+    "source": "https://en.wikipedia.org/wiki/Chiba_Port_Tower",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.282
+}

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 320,
+    "geonames_id": "1859642",
+    "destination": "Kawasaki",
+    "country": "JP",
+    "form": "Religious building",
+    "landmark": "Wakamiya Hachiman-gū Shrine",
+    "landmark_lat": 35.5346,
+    "landmark_lon": 139.7246,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Kawasaki#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 38,
+    "usableParts": 75,
+    "minimumHeight": 6,
+    "nearPinParts": 8
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.214
+}

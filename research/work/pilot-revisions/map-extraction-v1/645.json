@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 645,
+    "geonames_id": "1798654",
+    "destination": "Pingxiang",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Pingxiang Confucian Temple",
+    "landmark_lat": 27.6225,
+    "landmark_lon": 113.8464,
+    "map_id": "Q17059997",
+    "source": "https://en.wikivoyage.org/wiki/Pingxiang_%28Jiangxi%29#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.406
+}

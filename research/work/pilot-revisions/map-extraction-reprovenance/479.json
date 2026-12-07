@@ -1,0 +1,136 @@
+{
+  "city": {
+    "rank": 479,
+    "geonames_id": "2655603",
+    "destination": "Birmingham",
+    "country": "GB",
+    "form": "Needs classification",
+    "landmark": "Library of Birmingham",
+    "landmark_lat": 52.47972,
+    "landmark_lon": -1.90846,
+    "map_id": "Q6542576",
+    "source": "https://en.wikivoyage.org/wiki/Birmingham#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Library of Birmingham",
+    "parts": [
+      {
+        "ring": [
+          [
+            7.5,
+            -28.2
+          ],
+          [
+            23.9,
+            7
+          ],
+          [
+            -10.3,
+            23
+          ],
+          [
+            -26.6,
+            -11.9
+          ]
+        ],
+        "height": 52,
+        "minHeight": 44
+      },
+      {
+        "ring": [
+          [
+            -43.7,
+            -14.4
+          ],
+          [
+            3.9,
+            -36.2
+          ],
+          [
+            23.9,
+            7
+          ],
+          [
+            -23,
+            28.8
+          ]
+        ],
+        "height": 44,
+        "minHeight": 29
+      },
+      {
+        "ring": [
+          [
+            -23,
+            28.8
+          ],
+          [
+            -43.7,
+            -14.4
+          ],
+          [
+            3.9,
+            -36.2
+          ],
+          [
+            23.9,
+            7
+          ]
+        ],
+        "height": 29,
+        "minHeight": 25
+      },
+      {
+        "ring": [
+          [
+            -41.5,
+            -10.4
+          ],
+          [
+            9,
+            -34
+          ],
+          [
+            29.7,
+            11.4
+          ],
+          [
+            -20.4,
+            34.6
+          ]
+        ],
+        "height": 13,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -43.7,
+            -14.4
+          ],
+          [
+            12.3,
+            -39.9
+          ],
+          [
+            39.1,
+            17.9
+          ],
+          [
+            -16.4,
+            43.7
+          ]
+        ],
+        "height": 25,
+        "minHeight": 12
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/524797/-19085"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.274
+}

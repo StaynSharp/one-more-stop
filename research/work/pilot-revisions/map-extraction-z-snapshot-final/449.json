@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 449,
+    "geonames_id": "1311874",
+    "destination": "Mandalay",
+    "country": "MM",
+    "form": "Palace",
+    "landmark": "Royal Palace",
+    "landmark_lat": 21.992817,
+    "landmark_lon": 96.097236,
+    "map_id": "",
+    "source": "https://tourism.gov.mm/en/regions/mandalay",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 13,
+    "minimumHeight": 6,
+    "nearPinParts": 3
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.612
+}

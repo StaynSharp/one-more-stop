@@ -1,0 +1,2 @@
+geonames_id,destination,landmark,map_id,source,phone_still,phone_clip,prior_still,revision,terra_landmark,terra_city,terra_confidence,main_issue,status
+2538475,Rabat,Hassan Tower,Q579331,https://www.archnet.org/sites/2557?media_content_id=132148,285.png,285.mp4,../rabat-v3/285.png,Used continuous extruded arch profiles on two faces and retained the courtyard sample,Unknown,Unknown,Low,Terra saw two rows of arched openings but could not identify the tower or city. The lattice ornament and courtyard remain indistinct.,Hold after blind geometry screening

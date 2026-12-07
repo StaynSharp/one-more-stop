@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 922,
+    "geonames_id": "2023469",
+    "destination": "Irkutsk",
+    "country": "RU",
+    "form": "Religious building",
+    "landmark": "Epiphany Cathedral",
+    "landmark_lat": 52.292189,
+    "landmark_lon": 104.282569,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Irkutsk#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 21,
+    "usableParts": 6,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.731
+}

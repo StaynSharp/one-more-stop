@@ -1,0 +1,150 @@
+{
+  "city": {
+    "rank": 356,
+    "geonames_id": "306571",
+    "destination": "Konya",
+    "country": "TR",
+    "form": "Museum",
+    "landmark": "Mevlana Museum",
+    "landmark_lat": 37.8706,
+    "landmark_lon": 32.5047,
+    "map_id": "Q902957",
+    "source": "https://en.wikivoyage.org/wiki/Konya#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Mevlana Museum",
+    "parts": [
+      {
+        "ring": [
+          [
+            2.2,
+            -26.6
+          ],
+          [
+            24.8,
+            -27.1
+          ],
+          [
+            24.8,
+            -33.2
+          ],
+          [
+            28.6,
+            -33.2
+          ],
+          [
+            28.6,
+            -31.8
+          ],
+          [
+            47.4,
+            -32.2
+          ],
+          [
+            47.9,
+            -12.5
+          ],
+          [
+            43.7,
+            -12
+          ],
+          [
+            44.1,
+            2.1
+          ],
+          [
+            40.4,
+            2.1
+          ],
+          [
+            40.8,
+            8.3
+          ],
+          [
+            30.5,
+            8.3
+          ],
+          [
+            30.5,
+            11.1
+          ],
+          [
+            18.2,
+            11.6
+          ],
+          [
+            19.7,
+            9.7
+          ],
+          [
+            19.7,
+            7.3
+          ],
+          [
+            18.2,
+            5.9
+          ],
+          [
+            13.5,
+            5.9
+          ],
+          [
+            13.1,
+            -2.1
+          ],
+          [
+            2.7,
+            -2.1
+          ]
+        ],
+        "height": 15,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            14,
+            7.3
+          ],
+          [
+            15.9,
+            5.9
+          ],
+          [
+            18.2,
+            5.9
+          ],
+          [
+            19.7,
+            7.3
+          ],
+          [
+            19.7,
+            9.7
+          ],
+          [
+            18.2,
+            11.6
+          ],
+          [
+            15.9,
+            11.6
+          ],
+          [
+            14,
+            9.7
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/378706/325047"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.269
+}

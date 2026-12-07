@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 473,
+    "geonames_id": "3067696",
+    "destination": "Prague",
+    "country": "CZ",
+    "form": "Bridge",
+    "landmark": "Charles Bridge",
+    "landmark_lat": 50.086447,
+    "landmark_lon": 14.411856,
+    "map_id": "Q204871",
+    "source": "https://prague.eu/en/objevujte/charles-bridge-karluv-most/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.488
+}

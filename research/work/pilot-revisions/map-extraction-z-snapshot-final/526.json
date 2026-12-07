@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 526,
+    "geonames_id": "964420",
+    "destination": "Gqeberha",
+    "country": "ZA",
+    "form": "Arena",
+    "landmark": "Nelson Mandela Bay Stadium",
+    "landmark_lat": -33.93777778,
+    "landmark_lon": 25.59888889,
+    "map_id": "Q181445",
+    "source": "https://en.wikipedia.org/wiki/Nelson_Mandela_Bay_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 2,
+    "minimumHeight": 6,
+    "nearPinParts": 2
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.757
+}

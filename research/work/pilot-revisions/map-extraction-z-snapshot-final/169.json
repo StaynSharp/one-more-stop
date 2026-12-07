@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 169,
+    "geonames_id": "1214520",
+    "destination": "Medan",
+    "country": "ID",
+    "form": "Palace",
+    "landmark": "Maimoon Palace",
+    "landmark_lat": 3.575278,
+    "landmark_lon": 98.683889,
+    "map_id": "Q1674833",
+    "source": "https://en.wikivoyage.org/wiki/Medan#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 13,
+    "usableParts": 20,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.982
+}

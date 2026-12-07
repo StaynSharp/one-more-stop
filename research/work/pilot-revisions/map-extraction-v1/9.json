@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 9,
+    "geonames_id": "2332459",
+    "destination": "Lagos",
+    "country": "NG",
+    "form": "Needs classification",
+    "landmark": "National Theatre, Nigeria",
+    "landmark_lat": 6.47638889,
+    "landmark_lon": 3.36944444,
+    "map_id": "Q6970499",
+    "source": "https://en.wikipedia.org/wiki/National_Theatre%2C_Nigeria",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 1.417
+}

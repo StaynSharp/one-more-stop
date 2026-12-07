@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 644,
+    "geonames_id": "3394023",
+    "destination": "Natal",
+    "country": "BR",
+    "form": "Needs classification",
+    "landmark": "Forte dos Reis Magos",
+    "landmark_lat": -5.75638889,
+    "landmark_lon": -35.19472222,
+    "map_id": "Q3304114",
+    "source": "https://en.wikipedia.org/?curid=23155482",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.615
+}

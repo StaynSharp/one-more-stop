@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 699,
+    "geonames_id": "2290956",
+    "destination": "Bouaké",
+    "country": "CI",
+    "form": "Religious building",
+    "landmark": "St. Teresa of Infant Jesus Cathedral",
+    "landmark_lat": 7.688154,
+    "landmark_lon": -5.02852,
+    "map_id": "Q2942507",
+    "source": "https://en.wikivoyage.org/wiki/Bouak%C3%A9#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "Incomplete tile retrieval",
+  "detail": "1/1 failed tiles: The operation was aborted due to timeout",
+  "diagnostics": {
+    "buildingFeatures": 0,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 12.006
+}

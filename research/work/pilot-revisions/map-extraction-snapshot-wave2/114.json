@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 114,
+    "geonames_id": "1793346",
+    "destination": "Tangshan",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Tangshan Museum",
+    "landmark_lat": 39.629178,
+    "landmark_lon": 118.18613,
+    "map_id": "Q15914051",
+    "source": "https://en.wikivoyage.org/wiki/Tangshan#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.412
+}

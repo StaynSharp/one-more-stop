@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 532,
+    "geonames_id": "2335953",
+    "destination": "Jos",
+    "country": "NG",
+    "form": "Museum",
+    "landmark": "Jos National Museum",
+    "landmark_lat": 9.9138,
+    "landmark_lon": 8.8866,
+    "map_id": "Q6279125",
+    "source": "https://museum.ng/national-museums-list/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 19,
+    "minimumHeight": 6,
+    "nearPinParts": 4
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.623
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 695,
+    "geonames_id": "965301",
+    "destination": "Pietermaritzburg",
+    "country": "ZA",
+    "form": "Needs classification",
+    "landmark": "Pietermaritzburg City Hall",
+    "landmark_lat": -29.6015,
+    "landmark_lon": 30.3796,
+    "map_id": "",
+    "source": "https://en.wikipedia.org/wiki/Pietermaritzburg_City_Hall",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.424
+}

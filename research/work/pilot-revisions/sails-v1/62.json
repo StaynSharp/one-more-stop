@@ -1,0 +1,225 @@
+{
+  "model": {
+    "label": "Sydney Opera House",
+    "wikidata": "Q45178",
+    "source": "procedural",
+    "reference": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+    "framing": "skyline",
+    "setting": "water-crossing",
+    "parts": [
+      {
+        "ring": [
+          [
+            -46,
+            -23
+          ],
+          [
+            46,
+            -23
+          ],
+          [
+            46,
+            23
+          ],
+          [
+            -46,
+            23
+          ]
+        ],
+        "minHeight": 0,
+        "height": 4,
+        "color": 10191210
+      },
+      {
+        "ring": [
+          [
+            -41,
+            -19
+          ],
+          [
+            41,
+            -19
+          ],
+          [
+            41,
+            17
+          ],
+          [
+            -41,
+            17
+          ]
+        ],
+        "minHeight": 4,
+        "height": 8,
+        "color": 12231562
+      },
+      {
+        "ring": [
+          [
+            -36,
+            -15
+          ],
+          [
+            36,
+            -15
+          ],
+          [
+            36,
+            9
+          ],
+          [
+            -36,
+            9
+          ]
+        ],
+        "minHeight": 8,
+        "height": 12,
+        "color": 5327688
+      },
+      {
+        "ring": [
+          [
+            -34,
+            -9
+          ],
+          [
+            -16,
+            -9
+          ],
+          [
+            -16,
+            1
+          ],
+          [
+            -34,
+            1
+          ]
+        ],
+        "minHeight": 11,
+        "height": 27,
+        "color": 16115915,
+        "form": "sail"
+      },
+      {
+        "ring": [
+          [
+            -26,
+            -13
+          ],
+          [
+            0,
+            -13
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -26,
+            1
+          ]
+        ],
+        "minHeight": 11,
+        "height": 41,
+        "color": 16115915,
+        "form": "sail"
+      },
+      {
+        "ring": [
+          [
+            -10,
+            -15
+          ],
+          [
+            18,
+            -15
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            -10,
+            1
+          ]
+        ],
+        "minHeight": 11,
+        "height": 58,
+        "color": 16115915,
+        "form": "sail"
+      },
+      {
+        "ring": [
+          [
+            3,
+            -2
+          ],
+          [
+            27,
+            -2
+          ],
+          [
+            27,
+            10
+          ],
+          [
+            3,
+            10
+          ]
+        ],
+        "minHeight": 11,
+        "height": 45,
+        "color": 16115915,
+        "form": "sail"
+      },
+      {
+        "ring": [
+          [
+            19,
+            0
+          ],
+          [
+            37,
+            0
+          ],
+          [
+            37,
+            10
+          ],
+          [
+            19,
+            10
+          ]
+        ],
+        "minHeight": 11,
+        "height": 32,
+        "color": 16115915,
+        "form": "sail"
+      },
+      {
+        "ring": [
+          [
+            -39,
+            5
+          ],
+          [
+            -25,
+            5
+          ],
+          [
+            -25,
+            13
+          ],
+          [
+            -39,
+            13
+          ]
+        ],
+        "minHeight": 11,
+        "height": 22,
+        "color": 16115915,
+        "form": "sail"
+      }
+    ]
+  }
+}

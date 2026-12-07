@@ -1,0 +1,64 @@
+{
+  "city": {
+    "rank": 19,
+    "geonames_id": "1174872",
+    "destination": "Karachi",
+    "country": "PK",
+    "form": "Museum",
+    "landmark": "Mohatta Palace Museum",
+    "landmark_lat": 24.81446,
+    "landmark_lon": 67.03272,
+    "map_id": "Q3456819",
+    "source": "https://en.wikivoyage.org/wiki/Karachi#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Mohatta Palace Museum",
+    "parts": [
+      {
+        "ring": [
+          [
+            2.9,
+            2.4
+          ],
+          [
+            1.8,
+            3.5
+          ],
+          [
+            -0.9,
+            4.1
+          ],
+          [
+            -2.5,
+            3
+          ],
+          [
+            -2.5,
+            0.8
+          ],
+          [
+            -1.5,
+            -0.8
+          ],
+          [
+            0.2,
+            -1.4
+          ],
+          [
+            2.3,
+            0.3
+          ]
+        ],
+        "height": 17,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/248145/670327"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.225
+}

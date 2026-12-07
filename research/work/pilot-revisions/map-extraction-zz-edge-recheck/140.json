@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 140,
+    "geonames_id": "1267995",
+    "destination": "Kanpur",
+    "country": "IN",
+    "form": "Arena",
+    "landmark": "Green Park Stadium",
+    "landmark_lat": 26.48194444,
+    "landmark_lon": 80.34777778,
+    "map_id": "Q5602959",
+    "source": "https://en.wikipedia.org/wiki/Green_Park_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.911
+}

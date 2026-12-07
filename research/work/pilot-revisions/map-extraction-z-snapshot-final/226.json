@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 226,
+    "geonames_id": "1794035",
+    "destination": "Songjiang",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Sheshan Basilica",
+    "landmark_lat": 31.0963234,
+    "landmark_lon": 121.1878821,
+    "map_id": "Q2330137",
+    "source": "https://en.wikipedia.org/wiki/Sheshan_Basilica",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 5,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.471
+}

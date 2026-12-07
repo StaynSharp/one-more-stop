@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 42,
+    "geonames_id": "3688689",
+    "destination": "Bogotá",
+    "country": "CO",
+    "form": "Arena",
+    "landmark": "Estadio El Campín",
+    "landmark_lat": 4.64611111,
+    "landmark_lon": -74.0775,
+    "map_id": "Q179027",
+    "source": "https://en.wikipedia.org/wiki/Estadio_El_Camp%C3%ADn",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.537
+}

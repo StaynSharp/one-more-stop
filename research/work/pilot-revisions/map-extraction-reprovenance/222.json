@@ -1,0 +1,156 @@
+{
+  "city": {
+    "rank": 222,
+    "geonames_id": "1526384",
+    "destination": "Almaty",
+    "country": "KZ",
+    "form": "Religious building",
+    "landmark": "Ascension Cathedral",
+    "landmark_lat": 43.2586,
+    "landmark_lon": 76.9533,
+    "map_id": "Q1078589",
+    "source": "https://en.wikivoyage.org/wiki/Almaty#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Ascension Cathedral",
+    "parts": [
+      {
+        "ring": [
+          [
+            -35.1,
+            -25.7
+          ],
+          [
+            -20.3,
+            -27
+          ],
+          [
+            -20.8,
+            -33.5
+          ],
+          [
+            7,
+            -35.7
+          ],
+          [
+            7.9,
+            -29.6
+          ],
+          [
+            9.6,
+            -30
+          ],
+          [
+            10.9,
+            -14.4
+          ],
+          [
+            8.8,
+            -14.4
+          ],
+          [
+            9.6,
+            -7.9
+          ],
+          [
+            -18.6,
+            -5.3
+          ],
+          [
+            -19,
+            -11.3
+          ],
+          [
+            -33.8,
+            -10.5
+          ]
+        ],
+        "height": 13,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            9.6,
+            -7.9
+          ],
+          [
+            8.8,
+            -14.4
+          ],
+          [
+            10.9,
+            -14.4
+          ],
+          [
+            9.6,
+            -30
+          ],
+          [
+            7.9,
+            -29.6
+          ],
+          [
+            7,
+            -35.7
+          ],
+          [
+            9.2,
+            -36.1
+          ],
+          [
+            9.6,
+            -30.9
+          ],
+          [
+            11.4,
+            -30.9
+          ],
+          [
+            13.1,
+            -13.5
+          ],
+          [
+            11.4,
+            -13.5
+          ],
+          [
+            11.8,
+            -7.9
+          ]
+        ],
+        "height": 6,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -42.9,
+            -24.8
+          ],
+          [
+            -35.1,
+            -25.7
+          ],
+          [
+            -33.8,
+            -10.5
+          ],
+          [
+            -41.6,
+            -9.6
+          ]
+        ],
+        "height": 6,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/432586/769533"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.241
+}

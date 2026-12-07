@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 627,
+    "geonames_id": "1804609",
+    "destination": "Laibin",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Laibin Museum",
+    "landmark_lat": 23.7560328299,
+    "landmark_lon": 109.2175446177,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Laibin#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.448
+}

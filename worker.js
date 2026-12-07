@@ -12,7 +12,10 @@ export default {
     if (request.method === 'GET') {
       if (url.pathname === '/api/location') return onRequestGet({request});
       if (url.pathname === '/api/cities') return getCities(request,env.ASSETS);
-      if (url.pathname === '/api/landmark') return getLandmark({request,waitUntil:ctx.waitUntil.bind(ctx)});
+      if (url.pathname === '/api/landmark') {
+        url.searchParams.set('rev','4');
+        return getLandmark({request:new Request(url,request)});
+      }
     }
     return env.ASSETS.fetch(request);
   }

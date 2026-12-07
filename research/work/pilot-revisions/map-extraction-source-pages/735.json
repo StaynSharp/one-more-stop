@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 735,
+    "geonames_id": "358619",
+    "destination": "Port Said",
+    "country": "EG",
+    "form": "Tower",
+    "landmark": "Port Said Lighthouse",
+    "landmark_lat": 31.26388889,
+    "landmark_lon": 32.31166667,
+    "map_id": "Q3064168",
+    "source": "https://en.wikipedia.org/?curid=29930242",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.441
+}

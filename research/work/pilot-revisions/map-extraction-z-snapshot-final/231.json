@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 231,
+    "geonames_id": "1625084",
+    "destination": "Tangerang",
+    "country": "ID",
+    "form": "Museum",
+    "landmark": "Benteng Heritage Museum",
+    "landmark_lat": -6.178687,
+    "landmark_lon": 106.629668,
+    "map_id": "Q16862716",
+    "source": "https://en.wikivoyage.org/wiki/Tangerang#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 3,
+    "usableParts": 81,
+    "minimumHeight": 6,
+    "nearPinParts": 6
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.165
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 57,
+    "geonames_id": "1799869",
+    "destination": "Nanning",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Nanning Mosque",
+    "landmark_lat": 22.81779,
+    "landmark_lon": 108.31418,
+    "map_id": "Q19840469",
+    "source": "https://en.wikivoyage.org/wiki/Nanning#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.216
+}

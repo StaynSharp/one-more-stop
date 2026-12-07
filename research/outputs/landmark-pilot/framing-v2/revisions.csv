@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+Giza,Great Pyramid of Giza,Q37200,https://egymonuments.gov.eg/monuments/the-great-pyramid/,../geometry-v1/88.png,Higher camera and lower sleigh path for wide landmarks,88.png,88.mp4,Unknown,Unknown,Very low,Visible apex and faces read as a generic pyramidal mountain or structure; some lower edges remain obstructed,Hold for distinctive site details and retest

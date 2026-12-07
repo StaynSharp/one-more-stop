@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 267,
+    "geonames_id": "625144",
+    "destination": "Minsk",
+    "country": "BY",
+    "form": "Religious building",
+    "landmark": "St Simon and St Helena Church",
+    "landmark_lat": 53.8965271,
+    "landmark_lon": 27.5453701,
+    "map_id": "Q1742825",
+    "source": "https://en.wikivoyage.org/wiki/Minsk#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 94,
+    "usableParts": 14,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.539
+}

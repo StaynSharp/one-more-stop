@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 177,
+    "geonames_id": "1835329",
+    "destination": "Daegu",
+    "country": "KR",
+    "form": "Tower",
+    "landmark": "83 Tower",
+    "landmark_lat": 35.85353,
+    "landmark_lon": 128.566535,
+    "map_id": "Q2472610",
+    "source": "https://en.wikivoyage.org/wiki/Daegu#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 35,
+    "usableParts": 3,
+    "minimumHeight": 19,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.024
+}

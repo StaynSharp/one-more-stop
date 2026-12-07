@@ -1,0 +1,95 @@
+{
+  "city": {
+    "rank": 322,
+    "geonames_id": "4726206",
+    "destination": "San Antonio",
+    "country": "US",
+    "form": "Needs classification",
+    "landmark": "Alamo Mission",
+    "landmark_lat": 29.42583333,
+    "landmark_lon": -98.48611111,
+    "map_id": "Q2636724",
+    "source": "https://en.wikipedia.org/wiki/Alamo_Mission",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Alamo Mission",
+    "parts": [
+      {
+        "ring": [
+          [
+            -7.4,
+            0
+          ],
+          [
+            5.6,
+            3.1
+          ],
+          [
+            5.1,
+            6.7
+          ],
+          [
+            13.4,
+            7.8
+          ],
+          [
+            12.9,
+            10.9
+          ],
+          [
+            17.5,
+            11.4
+          ],
+          [
+            16,
+            21.8
+          ],
+          [
+            10.8,
+            21.3
+          ],
+          [
+            10.3,
+            24.9
+          ],
+          [
+            0.9,
+            23.3
+          ],
+          [
+            1.4,
+            20.2
+          ],
+          [
+            -10.5,
+            18.1
+          ],
+          [
+            -11,
+            22.3
+          ],
+          [
+            -16.7,
+            21.3
+          ],
+          [
+            -13.6,
+            2.6
+          ],
+          [
+            -7.9,
+            3.6
+          ]
+        ],
+        "height": 8,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/294258/-984861"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.81
+}

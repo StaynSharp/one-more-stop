@@ -1,0 +1,144 @@
+{
+  "city": {
+    "rank": 669,
+    "geonames_id": "1629001",
+    "destination": "Samarinda",
+    "country": "ID",
+    "form": "Religious building",
+    "landmark": "Islamic Center Mosque",
+    "landmark_lat": -0.502312,
+    "landmark_lon": 117.120312,
+    "map_id": "",
+    "source": "https://en.wikipedia.org/wiki/Islamic_Center_Mosque,_Samarinda",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Islamic Center Mosque",
+    "parts": [
+      {
+        "ring": [
+          [
+            -45.1,
+            -68.6
+          ],
+          [
+            -36.1,
+            -66.2
+          ],
+          [
+            -33.7,
+            -74.5
+          ],
+          [
+            -32,
+            -73.9
+          ],
+          [
+            -30.8,
+            -78.1
+          ],
+          [
+            104.6,
+            -24.4
+          ],
+          [
+            98.7,
+            -9.5
+          ],
+          [
+            95.1,
+            -10.7
+          ],
+          [
+            94.5,
+            -8.9
+          ],
+          [
+            118.4,
+            0.6
+          ],
+          [
+            120.1,
+            -4.1
+          ],
+          [
+            135.6,
+            1.8
+          ],
+          [
+            98.7,
+            95.5
+          ],
+          [
+            77.8,
+            87.1
+          ],
+          [
+            70.6,
+            104.4
+          ],
+          [
+            48,
+            95.5
+          ],
+          [
+            50.9,
+            86.5
+          ],
+          [
+            -79.7,
+            35.2
+          ],
+          [
+            -76.1,
+            26.3
+          ],
+          [
+            -82.7,
+            23.9
+          ],
+          [
+            -76.7,
+            9.6
+          ],
+          [
+            -72.5,
+            11.4
+          ],
+          [
+            -64.8,
+            -8.3
+          ],
+          [
+            -71.3,
+            -10.7
+          ],
+          [
+            -60.6,
+            -37.5
+          ],
+          [
+            -52.8,
+            -34.6
+          ],
+          [
+            -45.1,
+            -53.6
+          ],
+          [
+            -49.9,
+            -56
+          ]
+        ],
+        "height": 55,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-5023/1171203"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.25
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 541,
+    "geonames_id": "1185188",
+    "destination": "Rangpur",
+    "country": "BD",
+    "form": "Palace",
+    "landmark": "Tajhat Palace",
+    "landmark_lat": 25.725057,
+    "landmark_lon": 89.280367,
+    "map_id": "Q3661445",
+    "source": "https://en.wikivoyage.org/wiki/Rangpur_%28Bangladesh%29#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.48
+}

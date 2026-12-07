@@ -1,0 +1,100 @@
+{
+  "city": {
+    "rank": 85,
+    "geonames_id": "1138958",
+    "destination": "Kabul",
+    "country": "AF",
+    "form": "Palace",
+    "landmark": "Tajbeg Palace",
+    "landmark_lat": 34.454662,
+    "landmark_lon": 69.113365,
+    "map_id": "Q937209",
+    "source": "https://en.wikivoyage.org/wiki/Kabul#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Tajbeg Palace",
+    "parts": [
+      {
+        "ring": [
+          [
+            35.9,
+            -10.6
+          ],
+          [
+            70.8,
+            -0.3
+          ],
+          [
+            64.9,
+            17.4
+          ],
+          [
+            28,
+            6.1
+          ],
+          [
+            24.1,
+            19.9
+          ],
+          [
+            -3.5,
+            11.5
+          ],
+          [
+            0.5,
+            -0.3
+          ],
+          [
+            -24.1,
+            -7.7
+          ],
+          [
+            -28.1,
+            -12.6
+          ],
+          [
+            -29,
+            -16.5
+          ],
+          [
+            -27.1,
+            -21.9
+          ],
+          [
+            -24.6,
+            -24.4
+          ],
+          [
+            -21.7,
+            -25.9
+          ],
+          [
+            -18.7,
+            -25.9
+          ],
+          [
+            5.9,
+            -18.5
+          ],
+          [
+            7.4,
+            -22.9
+          ],
+          [
+            36.9,
+            -14.6
+          ]
+        ],
+        "height": 11,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/344547/691134"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.27
+}

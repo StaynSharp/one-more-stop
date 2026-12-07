@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 195,
+    "geonames_id": "1790437",
+    "destination": "Zhuhai",
+    "country": "CN",
+    "form": "Palace",
+    "landmark": "New Yuanming Palace",
+    "landmark_lat": 22.24344,
+    "landmark_lon": 113.53306,
+    "map_id": "Q10927500",
+    "source": "https://www.travelchinaguide.com/attraction/guangdong/zhuhai/new-yuanming-palace.htm",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 48,
+    "usableParts": 9,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.536
+}

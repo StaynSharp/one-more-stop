@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 747,
+    "geonames_id": "1185128",
+    "destination": "Rajshahi",
+    "country": "BD",
+    "form": "Museum",
+    "landmark": "Varendra Research Museum",
+    "landmark_lat": 24.3671,
+    "landmark_lon": 88.5924,
+    "map_id": "Q7915600",
+    "source": "https://en.wikipedia.org/wiki/Varendra_Research_Museum",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 28,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.467
+}

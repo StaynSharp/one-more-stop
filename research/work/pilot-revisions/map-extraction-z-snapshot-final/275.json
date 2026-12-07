@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 275,
+    "geonames_id": "953781",
+    "destination": "Soweto",
+    "country": "ZA",
+    "form": "Museum",
+    "landmark": "Hector Pieterson Museum",
+    "landmark_lat": -26.23483333,
+    "landmark_lon": 27.90861667,
+    "map_id": "Q1432044",
+    "source": "https://en.wikipedia.org/wiki/Hector_Pieterson_Museum",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 13,
+    "usableParts": 2,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.257
+}

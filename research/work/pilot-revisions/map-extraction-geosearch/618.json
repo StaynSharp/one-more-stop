@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 618,
+    "geonames_id": "2038087",
+    "destination": "Chengde",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Putuo Zongcheng Temple",
+    "landmark_lat": 41.0125,
+    "landmark_lon": 117.928,
+    "map_id": "Q1683898",
+    "source": "https://en.wikipedia.org/?curid=11254606",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.511
+}

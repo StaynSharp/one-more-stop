@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 423,
+    "geonames_id": "10630003",
+    "destination": "Xuzhou",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Huaihai Campaign Memorial Museum",
+    "landmark_lat": 34.2347,
+    "landmark_lon": 117.19316,
+    "map_id": "",
+    "source": "https://www.atlasofchina.com/places/xuzhou-huaihai-campaign-martyrs-memorial/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.85
+}

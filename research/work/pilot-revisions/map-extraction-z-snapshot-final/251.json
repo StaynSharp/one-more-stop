@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 251,
+    "geonames_id": "1253573",
+    "destination": "Vadodara",
+    "country": "IN",
+    "form": "Palace",
+    "landmark": "Laxmi Vilas Palace",
+    "landmark_lat": 22.2938,
+    "landmark_lon": 73.1916,
+    "map_id": "Q3360979",
+    "source": "https://en.wikivoyage.org/wiki/Vadodara#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 2,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.719
+}

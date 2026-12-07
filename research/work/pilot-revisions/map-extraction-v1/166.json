@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 166,
+    "geonames_id": "2298890",
+    "destination": "Kumasi",
+    "country": "GH",
+    "form": "Museum",
+    "landmark": "Manhyia Palace Museum",
+    "landmark_lat": 6.70348,
+    "landmark_lon": -1.61579,
+    "map_id": "Q6749385",
+    "source": "https://en.wikivoyage.org/wiki/Kumasi#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.272
+}

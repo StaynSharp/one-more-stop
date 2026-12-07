@@ -1,0 +1,23 @@
+{
+  "model": {
+    "label":"Elizabeth Tower (Big Ben)", "source":"procedural", "wikidata":"Q38106",
+    "reference":"https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/",
+    "clock":{"height":55,"diameter":7,"faceOffset":6.25},
+    "parts":[
+      {"ring":[[-6,-6],[6,-6],[6,6],[-6,6]],"height":49},
+      {"ring":[[-6.7,-6.7],[6.7,-6.7],[6.7,6.7],[-6.7,6.7]],"minHeight":47,"height":49},
+      {"ring":[[-6.2,-6.2],[6.2,-6.2],[6.2,6.2],[-6.2,6.2]],"minHeight":49,"height":62},
+      {"ring":[[-6.8,-6.8],[6.8,-6.8],[6.8,6.8],[-6.8,6.8]],"minHeight":62,"height":64},
+      {"ring":[[-4.5,-4.5],[4.5,-4.5],[4.5,4.5],[-4.5,4.5]],"minHeight":64,"height":73},
+      {"form":"pyramid","ring":[[-5.8,-5.8],[5.8,-5.8],[5.8,5.8],[-5.8,5.8]],"minHeight":73,"height":96,"color":4474952},
+      {"ring":[[-6.7,-6.7],[-4.9,-6.7],[-4.9,-4.9],[-6.7,-4.9]],"height":76},
+      {"ring":[[4.9,-6.7],[6.7,-6.7],[6.7,-4.9],[4.9,-4.9]],"height":76},
+      {"ring":[[-6.7,4.9],[-4.9,4.9],[-4.9,6.7],[-6.7,6.7]],"height":76},
+      {"ring":[[4.9,4.9],[6.7,4.9],[6.7,6.7],[4.9,6.7]],"height":76},
+      {"form":"pyramid","ring":[[-6.7,-6.7],[-4.9,-6.7],[-4.9,-4.9],[-6.7,-4.9]],"minHeight":76,"height":81},
+      {"form":"pyramid","ring":[[4.9,-6.7],[6.7,-6.7],[6.7,-4.9],[4.9,-4.9]],"minHeight":76,"height":81},
+      {"form":"pyramid","ring":[[-6.7,4.9],[-4.9,4.9],[-4.9,6.7],[-6.7,6.7]],"minHeight":76,"height":81},
+      {"form":"pyramid","ring":[[4.9,4.9],[6.7,4.9],[6.7,6.7],[4.9,6.7]],"minHeight":76,"height":81}
+    ]
+  }
+}

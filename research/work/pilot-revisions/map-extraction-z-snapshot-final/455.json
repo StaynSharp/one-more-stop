@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 455,
+    "geonames_id": "3492914",
+    "destination": "Santiago de los Caballeros",
+    "country": "DO",
+    "form": "Monument",
+    "landmark": "Monument of Santiago",
+    "landmark_lat": 19.450912,
+    "landmark_lon": -70.69473,
+    "map_id": "Q6906955",
+    "source": "https://en.wikivoyage.org/wiki/Santiago_de_los_Caballeros#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 8,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.775
+}

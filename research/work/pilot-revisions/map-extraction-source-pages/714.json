@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 714,
+    "geonames_id": "4012176",
+    "destination": "Culiacán",
+    "country": "MX",
+    "form": "Religious building",
+    "landmark": "Culiacán Cathedral",
+    "landmark_lat": 24.8087,
+    "landmark_lon": -107.3939,
+    "map_id": "Q5648854",
+    "source": "https://en.wikipedia.org/?curid=52603191",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.433
+}

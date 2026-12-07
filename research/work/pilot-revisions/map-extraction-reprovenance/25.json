@@ -1,0 +1,218 @@
+{
+  "city": {
+    "rank": 25,
+    "geonames_id": "1850147",
+    "destination": "Tokyo",
+    "country": "JP",
+    "form": "Tower",
+    "landmark": "Tokyo Tower",
+    "landmark_lat": 35.658611,
+    "landmark_lon": 139.745556,
+    "map_id": "Q183536",
+    "source": "https://www.japan.travel/en/spot/1709/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Tokyo Tower",
+    "parts": [
+      {
+        "ring": [
+          [
+            -7.2,
+            15.8
+          ],
+          [
+            -23.6,
+            4.7
+          ],
+          [
+            -12.5,
+            -11.3
+          ],
+          [
+            3.5,
+            -0.2
+          ]
+        ],
+        "height": 150,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -9.6,
+            20.2
+          ],
+          [
+            -26.1,
+            9
+          ],
+          [
+            -27.5,
+            2.2
+          ],
+          [
+            -16.8,
+            -14.2
+          ],
+          [
+            -10.1,
+            -15.2
+          ],
+          [
+            6.4,
+            -4.5
+          ],
+          [
+            7.9,
+            2.7
+          ],
+          [
+            -2.8,
+            18.2
+          ]
+        ],
+        "height": 130,
+        "minHeight": 120
+      },
+      {
+        "ring": [
+          [
+            -25.6,
+            5.2
+          ],
+          [
+            -13,
+            -13.3
+          ],
+          [
+            5.4,
+            -0.7
+          ],
+          [
+            -7.2,
+            17.8
+          ]
+        ],
+        "height": 120,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -6.7,
+            19.7
+          ],
+          [
+            -27.5,
+            5.6
+          ],
+          [
+            -13.5,
+            -15.2
+          ],
+          [
+            7.4,
+            -1.1
+          ]
+        ],
+        "height": 106,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            9.3,
+            -1.6
+          ],
+          [
+            -6.2,
+            21.6
+          ],
+          [
+            -29.4,
+            6.1
+          ],
+          [
+            -13.9,
+            -17.1
+          ]
+        ],
+        "height": 97,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -14.4,
+            -19.1
+          ],
+          [
+            11.3,
+            -1.6
+          ],
+          [
+            -6.2,
+            23.6
+          ],
+          [
+            -31.4,
+            6.1
+          ]
+        ],
+        "height": 88,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -5.7,
+            25.5
+          ],
+          [
+            -33.3,
+            6.6
+          ],
+          [
+            -14.9,
+            -21
+          ],
+          [
+            13.2,
+            -2.1
+          ]
+        ],
+        "height": 77,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            18.1,
+            -3.6
+          ],
+          [
+            -4.7,
+            30.8
+          ],
+          [
+            -39.1,
+            7.6
+          ],
+          [
+            -16.4,
+            -26.3
+          ]
+        ],
+        "height": 66,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/356586/1397456"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.325
+}

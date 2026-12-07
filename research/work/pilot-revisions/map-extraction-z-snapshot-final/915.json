@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 915,
+    "geonames_id": "901344",
+    "destination": "Ndola",
+    "country": "ZM",
+    "form": "Museum",
+    "landmark": "Copperbelt Museum",
+    "landmark_lat": -12.96963,
+    "landmark_lon": 28.65137,
+    "map_id": "",
+    "source": "https://nmb.co.zm/copperbelt-museum/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 3,
+    "usableParts": 16,
+    "minimumHeight": 6,
+    "nearPinParts": 3
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.456
+}

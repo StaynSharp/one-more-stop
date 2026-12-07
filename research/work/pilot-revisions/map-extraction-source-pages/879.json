@@ -1,0 +1,70 @@
+{
+  "city": {
+    "rank": 879,
+    "geonames_id": "2925533",
+    "destination": "Frankfurt am Main",
+    "country": "DE",
+    "form": "Needs classification",
+    "landmark": "Römer",
+    "landmark_lat": 50.11027778,
+    "landmark_lon": 8.68166667,
+    "map_id": "Q195146",
+    "source": "https://en.wikipedia.org/?curid=2280057",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Römer",
+    "parts": [
+      {
+        "ring": [
+          [
+            -3.4,
+            20.9
+          ],
+          [
+            -6.9,
+            4.1
+          ],
+          [
+            3.1,
+            2.2
+          ],
+          [
+            6.5,
+            17.8
+          ]
+        ],
+        "height": 15,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -3.4,
+            20.9
+          ],
+          [
+            6.5,
+            17.8
+          ],
+          [
+            11.5,
+            33.1
+          ],
+          [
+            1.9,
+            36.6
+          ]
+        ],
+        "height": 15,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/501103/86817"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.521
+}

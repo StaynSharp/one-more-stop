@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 390,
+    "geonames_id": "323777",
+    "destination": "Antalya",
+    "country": "TR",
+    "form": "Needs classification",
+    "landmark": "Hadrian's Gate",
+    "landmark_lat": 36.88523,
+    "landmark_lon": 30.70851,
+    "map_id": "Q1283114",
+    "source": "https://en.wikipedia.org/wiki/Hadrian%27s_Gate",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 19,
+    "usableParts": 33,
+    "minimumHeight": 6,
+    "nearPinParts": 5
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.803
+}

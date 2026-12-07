@@ -1,0 +1,87 @@
+{
+  "city": {
+    "rank": 137,
+    "geonames_id": "3435910",
+    "destination": "Buenos Aires",
+    "country": "AR",
+    "form": "Needs classification",
+    "landmark": "Casa Rosada",
+    "landmark_lat": -34.60805556,
+    "landmark_lon": -58.37027778,
+    "map_id": "Q478926",
+    "source": "https://en.wikipedia.org/wiki/Casa_Rosada",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Casa Rosada",
+    "parts": [
+      {
+        "ring": [
+          [
+            -21.9,
+            67.6
+          ],
+          [
+            -21.9,
+            65.1
+          ],
+          [
+            -37.6,
+            66.1
+          ],
+          [
+            -41,
+            -26.7
+          ],
+          [
+            -34.6,
+            -27.2
+          ],
+          [
+            -34.6,
+            -34.1
+          ],
+          [
+            -12.1,
+            -35.1
+          ],
+          [
+            -12.1,
+            -41.4
+          ],
+          [
+            8.1,
+            -41.9
+          ],
+          [
+            8.6,
+            -36
+          ],
+          [
+            31.1,
+            -37
+          ],
+          [
+            31.1,
+            -29.2
+          ],
+          [
+            39,
+            -29.7
+          ],
+          [
+            42.4,
+            65.1
+          ]
+        ],
+        "height": 25,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-346081/-583703"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.474
+}

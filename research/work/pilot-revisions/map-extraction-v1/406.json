@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 406,
+    "geonames_id": "1806408",
+    "destination": "Yangjiang",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Maritime Silk Road Museum of Guangdong",
+    "landmark_lat": 21.5749742894,
+    "landmark_lon": 111.8689860289,
+    "map_id": "Q32174988",
+    "source": "https://en.gdfao.gov.cn/2021-02/19/c_1037393.htm",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.424
+}

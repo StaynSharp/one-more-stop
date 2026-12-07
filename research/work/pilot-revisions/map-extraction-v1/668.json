@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 668,
+    "geonames_id": "1805987",
+    "destination": "Jiaozuo",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Xunfan Yuantong Temple",
+    "landmark_lat": 35.314654,
+    "landmark_lon": 113.23,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Jiaozuo#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.52
+}

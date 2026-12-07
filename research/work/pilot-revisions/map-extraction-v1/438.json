@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 438,
+    "geonames_id": "10942283",
+    "destination": "Jinzhong",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Jinzhong City Museum",
+    "landmark_lat": 37.722465,
+    "landmark_lon": 112.728986,
+    "map_id": "",
+    "source": "https://zhuanti.mct.gov.cn/fymstslvxlzs/xl_detail/9672.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.19
+}

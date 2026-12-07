@@ -1,0 +1,143 @@
+{
+  "city": {
+    "rank": 27,
+    "geonames_id": "360630",
+    "destination": "Cairo",
+    "country": "EG",
+    "form": "Museum",
+    "landmark": "Egyptian Museum",
+    "landmark_lat": 30.047778,
+    "landmark_lon": 31.233333,
+    "map_id": "Q201219",
+    "source": "https://en.wikivoyage.org/wiki/Cairo#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Egyptian Museum",
+    "parts": [
+      {
+        "ring": [
+          [
+            -36.8,
+            24.3
+          ],
+          [
+            -13.6,
+            24.3
+          ],
+          [
+            -13.6,
+            -68.7
+          ],
+          [
+            -2.2,
+            -68.7
+          ],
+          [
+            -2.2,
+            -65.6
+          ],
+          [
+            12.3,
+            -65.6
+          ],
+          [
+            12.3,
+            -70.7
+          ],
+          [
+            19.5,
+            -70.7
+          ],
+          [
+            19.5,
+            -72.3
+          ],
+          [
+            33.9,
+            -72.3
+          ],
+          [
+            33.9,
+            -70.7
+          ],
+          [
+            40.7,
+            -70.7
+          ],
+          [
+            40.7,
+            -65.6
+          ],
+          [
+            56.1,
+            -65.6
+          ],
+          [
+            56.1,
+            -68.7
+          ],
+          [
+            67,
+            -68.7
+          ],
+          [
+            67,
+            23.7
+          ],
+          [
+            88.2,
+            23.7
+          ],
+          [
+            88.7,
+            56.3
+          ],
+          [
+            71.1,
+            56.3
+          ],
+          [
+            71.1,
+            52.1
+          ],
+          [
+            37.6,
+            52.1
+          ],
+          [
+            37.6,
+            53.2
+          ],
+          [
+            -18.7,
+            52.1
+          ],
+          [
+            -18.7,
+            57.3
+          ],
+          [
+            -34.7,
+            57.3
+          ],
+          [
+            -34.7,
+            47
+          ],
+          [
+            -36.8,
+            47
+          ]
+        ],
+        "height": 16,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/300478/312333"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.27
+}

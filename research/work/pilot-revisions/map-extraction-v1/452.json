@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 452,
+    "geonames_id": "1508291",
+    "destination": "Chelyabinsk",
+    "country": "RU",
+    "form": "Monument",
+    "landmark": "Monument to Kurchatov",
+    "landmark_lat": 55.1593,
+    "landmark_lon": 61.3626,
+    "map_id": "",
+    "source": "https://www.susu.ru/en/chelyabinsk-chelyabinsk-region/en",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.199
+}

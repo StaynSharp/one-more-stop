@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 128,
+    "geonames_id": "1269515",
+    "destination": "Jaipur",
+    "country": "IN",
+    "form": "Needs classification",
+    "landmark": "Hawa Mahal",
+    "landmark_lat": 26.9239,
+    "landmark_lon": 75.8267,
+    "map_id": "Q836531",
+    "source": "https://www.tourism.rajasthan.gov.in/hawa-mahal.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.433
+}

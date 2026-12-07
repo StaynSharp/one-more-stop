@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 286,
+    "geonames_id": "3390760",
+    "destination": "Recife",
+    "country": "BR",
+    "form": "Needs classification",
+    "landmark": "Kahal Zur Israel Synagogue",
+    "landmark_lat": -8.061819,
+    "landmark_lon": -34.871445,
+    "map_id": "Q600198",
+    "source": "https://en.wikivoyage.org/wiki/Recife#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.554
+}

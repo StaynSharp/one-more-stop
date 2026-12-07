@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 386,
+    "geonames_id": "3461786",
+    "destination": "Guarulhos",
+    "country": "BR",
+    "form": "Needs classification",
+    "landmark": "Padre Bento Theater",
+    "landmark_lat": -23.46856,
+    "landmark_lon": -46.54951,
+    "map_id": "",
+    "source": "https://antigo.turismo.gov.br/sites/default/turismo/DPROD/PDITS/GUARULHOS/PDITS_MUNICIPIO_DE_GUARULHOS.pdf",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 19,
+    "usableParts": 5,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.171
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 483,
+    "geonames_id": "616052",
+    "destination": "Yerevan",
+    "country": "AM",
+    "form": "Museum",
+    "landmark": "Cascades, Sculpture Park and Cafesjian Museum",
+    "landmark_lat": 40.191375,
+    "landmark_lon": 44.515522,
+    "map_id": "Q2940844",
+    "source": "https://www.cmf.am/en/visit-cca",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.808
+}

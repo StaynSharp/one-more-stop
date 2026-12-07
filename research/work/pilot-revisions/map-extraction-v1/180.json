@@ -1,0 +1,91 @@
+{
+  "city": {
+    "rank": 180,
+    "geonames_id": "587084",
+    "destination": "Baku",
+    "country": "AZ",
+    "form": "Tower",
+    "landmark": "Maiden's Tower",
+    "landmark_lat": 40.36625,
+    "landmark_lon": 49.83735,
+    "map_id": "Q842822",
+    "source": "https://en.wikivoyage.org/wiki/Baku#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Maiden's Tower",
+    "parts": [
+      {
+        "ring": [
+          [
+            -3.8,
+            14.8
+          ],
+          [
+            -6.5,
+            18.4
+          ],
+          [
+            -9.7,
+            19.8
+          ],
+          [
+            -13.4,
+            19.4
+          ],
+          [
+            -16.5,
+            18
+          ],
+          [
+            -18.8,
+            15.7
+          ],
+          [
+            -19.7,
+            12.1
+          ],
+          [
+            -19.3,
+            8.9
+          ],
+          [
+            -17.5,
+            5.7
+          ],
+          [
+            -14.7,
+            3.9
+          ],
+          [
+            -11.5,
+            3
+          ],
+          [
+            -7.9,
+            3.9
+          ],
+          [
+            -5.2,
+            5.7
+          ],
+          [
+            -3.4,
+            8.9
+          ],
+          [
+            -3.4,
+            12.5
+          ]
+        ],
+        "height": 30,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/403663/498374"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.374
+}

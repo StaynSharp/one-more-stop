@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 276,
+    "geonames_id": "1627896",
+    "destination": "Semarang",
+    "country": "ID",
+    "form": "Religious building",
+    "landmark": "Sam Poo Kong Temple",
+    "landmark_lat": -6.9957,
+    "landmark_lon": 110.3984,
+    "map_id": "Q2128689",
+    "source": "https://en.wikivoyage.org/wiki/Semarang#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 12,
+    "usableParts": 12,
+    "minimumHeight": 6,
+    "nearPinParts": 3
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.34
+}

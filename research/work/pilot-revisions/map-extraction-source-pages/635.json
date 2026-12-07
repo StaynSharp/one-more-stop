@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 635,
+    "geonames_id": "2362344",
+    "destination": "Bobo-Dioulasso",
+    "country": "BF",
+    "form": "Religious building",
+    "landmark": "Grand Mosque of Bobo-Dioulasso",
+    "landmark_lat": 11.1778,
+    "landmark_lon": -4.2959,
+    "map_id": "Q105708736",
+    "source": "https://en.wikipedia.org/?curid=68586885",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.032
+}

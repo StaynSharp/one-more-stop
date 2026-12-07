@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 507,
+    "geonames_id": "2111149",
+    "destination": "Sendai",
+    "country": "JP",
+    "form": "Religious building",
+    "landmark": "Ōsaki Hachiman Shrine",
+    "landmark_lat": 38.2722,
+    "landmark_lon": 140.845,
+    "map_id": "Q874428",
+    "source": "https://www.osakihachimangu.com/visit/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 56,
+    "usableParts": 10,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 5.066
+}

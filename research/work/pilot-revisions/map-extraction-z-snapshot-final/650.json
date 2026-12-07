@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 650,
+    "geonames_id": "1275817",
+    "destination": "Bhubaneswar",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "Lingaraja Temple",
+    "landmark_lat": 20.238333,
+    "landmark_lon": 85.833611,
+    "map_id": "Q2365530",
+    "source": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 3,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.802
+}

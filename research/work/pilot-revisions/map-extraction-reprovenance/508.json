@@ -1,0 +1,64 @@
+{
+  "city": {
+    "rank": 508,
+    "geonames_id": "1502026",
+    "destination": "Krasnoyarsk",
+    "country": "RU",
+    "form": "Needs classification",
+    "landmark": "Paraskeva Pyatnitsa Chapel",
+    "landmark_lat": 56.02361111,
+    "landmark_lon": 92.85944444,
+    "map_id": "Q4507615",
+    "source": "https://en.wikipedia.org/?curid=21215836",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Paraskeva Pyatnitsa Chapel",
+    "parts": [
+      {
+        "ring": [
+          [
+            12.3,
+            0.7
+          ],
+          [
+            11,
+            -1.9
+          ],
+          [
+            11.6,
+            -4.6
+          ],
+          [
+            14,
+            -5.9
+          ],
+          [
+            16.6,
+            -5.3
+          ],
+          [
+            18.3,
+            -2.9
+          ],
+          [
+            17.6,
+            -0.3
+          ],
+          [
+            15.3,
+            1.4
+          ]
+        ],
+        "height": 22,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/560236/928594"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.212
+}

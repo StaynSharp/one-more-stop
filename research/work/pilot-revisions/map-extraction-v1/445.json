@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 445,
+    "geonames_id": "1792892",
+    "destination": "Tianshui",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Fuxi Temple",
+    "landmark_lat": 34.5803,
+    "landmark_lon": 105.7031,
+    "map_id": "Q10885321",
+    "source": "https://en.wikivoyage.org/wiki/Tianshui#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.191
+}

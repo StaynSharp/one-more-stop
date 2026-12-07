@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 353,
+    "geonames_id": "1793771",
+    "destination": "Suqian",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Suqian Museum",
+    "landmark_lat": 33.938362,
+    "landmark_lon": 118.297731,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Suqian#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 3,
+    "usableParts": 11,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.553
+}

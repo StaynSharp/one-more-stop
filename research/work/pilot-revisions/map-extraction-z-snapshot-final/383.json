@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 383,
+    "geonames_id": "1786764",
+    "destination": "Yichang",
+    "country": "CN",
+    "form": "Bridge",
+    "landmark": "Yiling Yangtze River Bridge",
+    "landmark_lat": 30.684131,
+    "landmark_lon": 111.289515,
+    "map_id": "Q8053608",
+    "source": "https://en.wikipedia.org/wiki/Yiling_Yangtze_River_Bridge",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.778
+}

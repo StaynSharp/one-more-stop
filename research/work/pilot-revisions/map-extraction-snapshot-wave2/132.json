@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 132,
+    "geonames_id": "1809078",
+    "destination": "Haikou",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Wugong Temple",
+    "landmark_lat": 20.00943,
+    "landmark_lon": 110.35556,
+    "map_id": "Q826816",
+    "source": "https://en.wikivoyage.org/wiki/Haikou#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.408
+}

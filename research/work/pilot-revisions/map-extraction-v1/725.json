@@ -1,0 +1,157 @@
+{
+  "city": {
+    "rank": 725,
+    "geonames_id": "6955677",
+    "destination": "Çankaya",
+    "country": "TR",
+    "form": "Needs classification",
+    "landmark": "Anıtkabir",
+    "landmark_lat": 39.92555556,
+    "landmark_lon": 32.83777778,
+    "map_id": "Q615404",
+    "source": "https://en.wikipedia.org/?curid=1421099",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Anıtkabir",
+    "parts": [
+      {
+        "ring": [
+          [
+            -19.9,
+            -10.1
+          ],
+          [
+            29.1,
+            -48.1
+          ],
+          [
+            60.2,
+            -7.8
+          ],
+          [
+            11.2,
+            30.2
+          ]
+        ],
+        "height": 25,
+        "minHeight": 22
+      },
+      {
+        "ring": [
+          [
+            -19.9,
+            -10.1
+          ],
+          [
+            29.1,
+            -48.1
+          ],
+          [
+            60.2,
+            -7.8
+          ],
+          [
+            11.2,
+            30.2
+          ]
+        ],
+        "height": 12,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -19.9,
+            -10.1
+          ],
+          [
+            -16.7,
+            -12.8
+          ],
+          [
+            -13.9,
+            -9.2
+          ],
+          [
+            -17.1,
+            -6.9
+          ]
+        ],
+        "height": 22,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            8.5,
+            26.5
+          ],
+          [
+            11.7,
+            23.8
+          ],
+          [
+            14.4,
+            27.9
+          ],
+          [
+            11.2,
+            30.2
+          ]
+        ],
+        "height": 22,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            25.4,
+            -44.9
+          ],
+          [
+            29.1,
+            -48.1
+          ],
+          [
+            31.8,
+            -44.4
+          ],
+          [
+            28.2,
+            -41.2
+          ]
+        ],
+        "height": 22,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            53.3,
+            -8.3
+          ],
+          [
+            57.4,
+            -11.5
+          ],
+          [
+            60.2,
+            -7.8
+          ],
+          [
+            56.5,
+            -4.6
+          ]
+        ],
+        "height": 22,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/399256/328378"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.226
+}

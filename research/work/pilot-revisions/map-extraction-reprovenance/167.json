@@ -1,0 +1,64 @@
+{
+  "city": {
+    "rank": 167,
+    "geonames_id": "1650357",
+    "destination": "Bandung",
+    "country": "ID",
+    "form": "Needs classification",
+    "landmark": "Gedung Sate",
+    "landmark_lat": -6.902459,
+    "landmark_lon": 107.61873,
+    "map_id": "Q2147972",
+    "source": "https://en.wikipedia.org/wiki/Gedung_Sate",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Gedung Sate",
+    "parts": [
+      {
+        "ring": [
+          [
+            -50.5,
+            -14.4
+          ],
+          [
+            59.6,
+            -16.8
+          ],
+          [
+            60.8,
+            23.5
+          ],
+          [
+            24.7,
+            24.1
+          ],
+          [
+            25.3,
+            57.8
+          ],
+          [
+            -13.8,
+            58.4
+          ],
+          [
+            -14.4,
+            23.5
+          ],
+          [
+            -49.9,
+            24.1
+          ]
+        ],
+        "height": 11,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-69025/1076187"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.338
+}

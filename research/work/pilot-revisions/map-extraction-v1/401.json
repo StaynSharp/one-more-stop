@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 401,
+    "geonames_id": "2220957",
+    "destination": "Yaoundé",
+    "country": "CM",
+    "form": "Museum",
+    "landmark": "National Museum",
+    "landmark_lat": 3.860714,
+    "landmark_lon": 11.515937,
+    "map_id": "",
+    "source": "https://cameroon-nationalmuseum.cm/historique-du-musee-national-du-cameroun/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.544
+}

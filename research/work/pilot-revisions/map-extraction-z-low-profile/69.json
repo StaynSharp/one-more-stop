@@ -1,0 +1,80 @@
+{
+  "city": {
+    "rank": 69,
+    "geonames_id": "1609350",
+    "destination": "Bangkok",
+    "country": "TH",
+    "form": "Palace",
+    "landmark": "Grand Palace",
+    "landmark_lat": 13.7501,
+    "landmark_lon": 100.492,
+    "map_id": "Q873769",
+    "source": "https://en.wikipedia.org/wiki/Grand_Palace",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Grand Palace",
+    "parts": [
+      {
+        "ring": [
+          [
+            -6.7,
+            7.1
+          ],
+          [
+            -15.4,
+            7.1
+          ],
+          [
+            -16,
+            -17.8
+          ],
+          [
+            20,
+            -18.4
+          ],
+          [
+            20.5,
+            7.1
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            11.3,
+            7.1
+          ],
+          [
+            11.3,
+            19.3
+          ],
+          [
+            -6.7,
+            19.9
+          ],
+          [
+            -6.7,
+            7.1
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/137501/1004920"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 20,
+    "usableParts": 17,
+    "minimumHeight": 2,
+    "nearPinParts": 2
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.615
+}

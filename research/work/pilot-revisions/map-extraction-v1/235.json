@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 235,
+    "geonames_id": "1797121",
+    "destination": "Jieyang",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Jinxian Gate",
+    "landmark_lat": 23.535024,
+    "landmark_lon": 116.357944,
+    "map_id": "Q17066281",
+    "source": "https://en.wikivoyage.org/wiki/Jieyang#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.76
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 102,
+    "geonames_id": "1179400",
+    "destination": "Faisalabad",
+    "country": "PK",
+    "form": "Tower",
+    "landmark": "Clock Tower, Faisalabad",
+    "landmark_lat": 31.41867222,
+    "landmark_lon": 73.07913889,
+    "map_id": "Q32395",
+    "source": "https://en.wikipedia.org/wiki/Clock_Tower%2C_Faisalabad",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.496
+}

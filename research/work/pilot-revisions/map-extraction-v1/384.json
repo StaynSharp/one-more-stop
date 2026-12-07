@@ -1,0 +1,145 @@
+{
+  "city": {
+    "rank": 384,
+    "geonames_id": "1070940",
+    "destination": "Antananarivo",
+    "country": "MG",
+    "form": "Needs classification",
+    "landmark": "Rova of Antananarivo",
+    "landmark_lat": -18.92365,
+    "landmark_lon": 47.53202,
+    "map_id": "Q1290337",
+    "source": "https://en.wikipedia.org/wiki/Rova_of_Antananarivo",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Rova of Antananarivo",
+    "parts": [
+      {
+        "ring": [
+          [
+            6.4,
+            -14.4
+          ],
+          [
+            22.2,
+            -7.1
+          ],
+          [
+            9.7,
+            20
+          ],
+          [
+            -6.1,
+            12.7
+          ]
+        ],
+        "height": 25,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            0.1,
+            -16.7
+          ],
+          [
+            5.8,
+            -14.4
+          ],
+          [
+            8,
+            -18.9
+          ],
+          [
+            24.4,
+            -11.6
+          ],
+          [
+            22.2,
+            -6
+          ],
+          [
+            26.7,
+            -4.3
+          ],
+          [
+            14.3,
+            22.8
+          ],
+          [
+            9.7,
+            20.6
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            -8.9,
+            16.1
+          ],
+          [
+            -7.2,
+            12.1
+          ],
+          [
+            -11.7,
+            9.8
+          ]
+        ],
+        "height": 15,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            1.8,
+            -24.6
+          ],
+          [
+            8.6,
+            -21.2
+          ],
+          [
+            5.8,
+            -14.4
+          ],
+          [
+            -1.5,
+            -17.8
+          ]
+        ],
+        "height": 20,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            25.5,
+            -13.3
+          ],
+          [
+            31.7,
+            -9.9
+          ],
+          [
+            28.9,
+            -3.1
+          ],
+          [
+            22.2,
+            -6
+          ]
+        ],
+        "height": 20,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-189236/475320"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.318
+}

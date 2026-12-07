@@ -1,0 +1,92 @@
+{
+  "city": {
+    "rank": 610,
+    "geonames_id": "1633419",
+    "destination": "Padang",
+    "country": "ID",
+    "form": "Religious building",
+    "landmark": "Grand Mosque of West Sumatra",
+    "landmark_lat": -0.924285,
+    "landmark_lon": 100.362591,
+    "map_id": "Q12497335",
+    "source": "https://en.wikipedia.org/wiki/Grand_Mosque_of_West_Sumatra",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Grand Mosque of West Sumatra",
+    "parts": [
+      {
+        "ring": [
+          [
+            -20.9,
+            -64.2
+          ],
+          [
+            -8.9,
+            -49.9
+          ],
+          [
+            9,
+            -39.2
+          ],
+          [
+            33.4,
+            -32
+          ],
+          [
+            74,
+            -24.3
+          ],
+          [
+            51.3,
+            -8.2
+          ],
+          [
+            37,
+            10.9
+          ],
+          [
+            30.4,
+            26.4
+          ],
+          [
+            38.8,
+            52.1
+          ],
+          [
+            2.4,
+            33.6
+          ],
+          [
+            -38.2,
+            19.3
+          ],
+          [
+            -67.4,
+            16.3
+          ],
+          [
+            -47.1,
+            -7
+          ],
+          [
+            -36.4,
+            -23.1
+          ],
+          [
+            -31.6,
+            -42.2
+          ]
+        ],
+        "height": 11,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-9243/1003626"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.291
+}

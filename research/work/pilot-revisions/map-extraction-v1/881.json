@@ -1,0 +1,123 @@
+{
+  "city": {
+    "rank": 881,
+    "geonames_id": "2523920",
+    "destination": "Palermo",
+    "country": "IT",
+    "form": "Religious building",
+    "landmark": "Palermo Cathedral",
+    "landmark_lat": 38.114444,
+    "landmark_lon": 13.356111,
+    "map_id": "Q1478407",
+    "source": "https://whc.unesco.org/en/list/1487/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Palermo Cathedral",
+    "parts": [
+      {
+        "ring": [
+          [
+            -62.7,
+            20.7
+          ],
+          [
+            3.5,
+            -24.4
+          ],
+          [
+            6.3,
+            -20.6
+          ],
+          [
+            15.7,
+            -26.3
+          ],
+          [
+            20.9,
+            -18.3
+          ],
+          [
+            25.1,
+            -21.1
+          ],
+          [
+            28.8,
+            -21.1
+          ],
+          [
+            31.7,
+            -18.8
+          ],
+          [
+            33.1,
+            -15.9
+          ],
+          [
+            32.6,
+            -12.2
+          ],
+          [
+            28.4,
+            -9.4
+          ],
+          [
+            34,
+            -0.5
+          ],
+          [
+            44.3,
+            -7.5
+          ],
+          [
+            49,
+            -0.9
+          ],
+          [
+            -12.5,
+            39
+          ],
+          [
+            -10.6,
+            41.8
+          ],
+          [
+            -26.1,
+            51.6
+          ],
+          [
+            -27.9,
+            49.3
+          ],
+          [
+            -36.9,
+            54.9
+          ],
+          [
+            -44.8,
+            42.7
+          ],
+          [
+            -50,
+            46
+          ],
+          [
+            -59.9,
+            31
+          ],
+          [
+            -57,
+            29.1
+          ]
+        ],
+        "height": 98,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/381144/133561"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.538
+}

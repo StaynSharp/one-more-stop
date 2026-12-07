@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 269,
+    "geonames_id": "1797945",
+    "destination": "Qingyuan",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Feilai Temple",
+    "landmark_lat": 23.70398,
+    "landmark_lon": 113.16049,
+    "map_id": "",
+    "source": "https://en.wikipedia.org/wiki/Feilai_Temple_%28Qingyuan%29",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.121
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 47,
+    "geonames_id": "1797929",
+    "destination": "Qingdao",
+    "country": "CN",
+    "form": "Bridge",
+    "landmark": "Qingdao Jiaozhou Bay Bridge",
+    "landmark_lat": 36.169913,
+    "landmark_lon": 120.298305,
+    "map_id": "Q497367",
+    "source": "https://en.wikivoyage.org/wiki/Qingdao#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.414
+}

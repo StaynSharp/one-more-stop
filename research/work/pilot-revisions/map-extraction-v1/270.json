@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 270,
+    "geonames_id": "1793724",
+    "destination": "Tai’an",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Dai Temple",
+    "landmark_lat": 36.25583333,
+    "landmark_lon": 117.1075,
+    "map_id": "Q569025",
+    "source": "https://tsgw.taian.gov.cn/art/2026/3/25/art_366040_10321189.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.499
+}

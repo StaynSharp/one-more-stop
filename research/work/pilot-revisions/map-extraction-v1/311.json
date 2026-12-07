@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 311,
+    "geonames_id": "2326016",
+    "destination": "Onitsha",
+    "country": "NG",
+    "form": "Religious building",
+    "landmark": "All Saints' Cathedral Onitsha",
+    "landmark_lat": 6.154702,
+    "landmark_lon": 6.789541,
+    "map_id": "Q13358355",
+    "source": "https://en.wikivoyage.org/wiki/Onitsha#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.428
+}

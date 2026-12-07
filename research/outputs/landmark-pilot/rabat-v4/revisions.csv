@@ -1,0 +1,2 @@
+geonames_id,destination,landmark,map_id,source,phone_still,phone_clip,prior_still,revision,terra_landmark,terra_city,terra_confidence,main_issue,status
+2538475,Rabat,Hassan Tower,Q579331,https://www.archnet.org/sites/2557?media_content_id=132148,285.png,285.mp4,../rabat-v3/285.png,Tested stepped arch relief and horizontal bands on the presentation face,,,,Phone inspection: omitted bands create a visible break and the relief reads as disconnected blocks. The columns still remain partly obscured.,Rejected experiment

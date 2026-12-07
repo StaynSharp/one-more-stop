@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 209,
+    "geonames_id": "170063",
+    "destination": "Aleppo",
+    "country": "SY",
+    "form": "Religious building",
+    "landmark": "Great Mosque of Aleppo",
+    "landmark_lat": 36.199492,
+    "landmark_lon": 37.156911,
+    "map_id": "Q1481968",
+    "source": "https://en.wikivoyage.org/wiki/Aleppo#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 6,
+    "usableParts": 11,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.207
+}

@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+San Francisco,Golden Gate Bridge,Q44440,https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/,../bridge-v3/701.png,Added blue surface and reflective ripple bands,701.png,701.mp4,Golden Gate Bridge,San Francisco,Low,Water now reads as an open channel; tower portals remain too small to establish a distinctive silhouette,Hold for human calibration and tower detail

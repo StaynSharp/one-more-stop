@@ -1,0 +1,48 @@
+{
+  "city": {
+    "rank": 225,
+    "geonames_id": "2128295",
+    "destination": "Sapporo",
+    "country": "JP",
+    "form": "Tower",
+    "landmark": "Sapporo TV Tower",
+    "landmark_lat": 43.06111111,
+    "landmark_lon": 141.35638889,
+    "map_id": "Q1063319",
+    "source": "https://en.wikipedia.org/wiki/Sapporo_TV_Tower",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Sapporo TV Tower",
+    "parts": [
+      {
+        "ring": [
+          [
+            -12.1,
+            -11.9
+          ],
+          [
+            17.1,
+            -17.1
+          ],
+          [
+            21.9,
+            11.6
+          ],
+          [
+            -7.3,
+            16.4
+          ]
+        ],
+        "height": 148,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/430611/1413564"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.291
+}

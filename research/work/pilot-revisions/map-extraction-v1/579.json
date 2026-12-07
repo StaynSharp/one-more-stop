@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 579,
+    "geonames_id": "1804591",
+    "destination": "Laiwu",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Laiwu Campaign Memorial Museum",
+    "landmark_lat": 36.21692,
+    "landmark_lon": 117.68696,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Laiwu#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 1.019
+}

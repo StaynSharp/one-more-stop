@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 482,
+    "geonames_id": "1785294",
+    "destination": "Anyang",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "National Museum of Chinese Writing",
+    "landmark_lat": 36.112378,
+    "landmark_lon": 114.393833,
+    "map_id": "Q4306360",
+    "source": "https://english.henan.gov.cn/2022/11-18/2642288.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.367
+}

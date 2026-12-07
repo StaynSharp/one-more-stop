@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 26,
+    "geonames_id": "1812545",
+    "destination": "Dongguan",
+    "country": "CN",
+    "form": "Arena",
+    "landmark": "Dongguan Arena",
+    "landmark_lat": 23.0244,
+    "landmark_lon": 113.7481,
+    "map_id": "Q5295899",
+    "source": "https://en.wikipedia.org/wiki/Dongguan_Arena",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.199
+}

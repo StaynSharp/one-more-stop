@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 558,
+    "geonames_id": "472757",
+    "destination": "Volgograd",
+    "country": "RU",
+    "form": "Needs classification",
+    "landmark": "The Motherland Calls",
+    "landmark_lat": 48.7425,
+    "landmark_lon": 44.53694444,
+    "map_id": "Q1601986",
+    "source": "https://en.wikipedia.org/?curid=12237710",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 11,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.238
+}

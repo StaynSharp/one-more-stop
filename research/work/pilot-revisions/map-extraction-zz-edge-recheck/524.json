@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 524,
+    "geonames_id": "1270583",
+    "destination": "Gwalior",
+    "country": "IN",
+    "form": "Fortification",
+    "landmark": "Gwalior Fort",
+    "landmark_lat": 26.2303,
+    "landmark_lon": 78.1689,
+    "map_id": "Q2487545",
+    "source": "https://en.wikivoyage.org/wiki/Gwalior#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 2,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.49
+}

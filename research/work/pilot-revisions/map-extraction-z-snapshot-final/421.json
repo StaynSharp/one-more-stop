@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 421,
+    "geonames_id": "1642548",
+    "destination": "Jepara",
+    "country": "ID",
+    "form": "Arena",
+    "landmark": "Gelora Bumi Kartini Stadium",
+    "landmark_lat": -6.583517,
+    "landmark_lon": 110.66369,
+    "map_id": "Q5530493",
+    "source": "https://berita.jepara.go.id/pemkab-jepara-terapkan-e-parkir-di-stadion-gelora-bumi-kartini/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 6,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.285
+}

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 162,
+    "geonames_id": "1581298",
+    "destination": "Haiphong",
+    "country": "VN",
+    "form": "Museum",
+    "landmark": "Hai Phong City Museum",
+    "landmark_lat": 20.861966,
+    "landmark_lon": 106.682707,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Haiphong#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 13,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.479
+}

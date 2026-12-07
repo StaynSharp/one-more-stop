@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 506,
+    "geonames_id": "1833747",
+    "destination": "Ulsan",
+    "country": "KR",
+    "form": "Museum",
+    "landmark": "Jangsaengpo Whale Museum",
+    "landmark_lat": 35.502775,
+    "landmark_lon": 129.376641,
+    "map_id": "Q15229327",
+    "source": "https://www.ulsannamgu.go.kr/eng/contents/visiting/whale_tourism.do",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.637
+}

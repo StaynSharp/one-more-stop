@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 859,
+    "geonames_id": "1804153",
+    "destination": "Leshan",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Leshan Giant Buddha",
+    "landmark_lat": 29.54472222,
+    "landmark_lon": 103.77333333,
+    "map_id": "Q205131",
+    "source": "https://en.wikipedia.org/?curid=802991",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.951
+}

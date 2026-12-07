@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 459,
+    "geonames_id": "1039854",
+    "destination": "Matola",
+    "country": "MZ",
+    "form": "Needs classification",
+    "landmark": "Estádio da Machava",
+    "landmark_lat": -25.917425,
+    "landmark_lon": 32.52628889,
+    "map_id": "Q4115504",
+    "source": "https://cmcmatola.gov.mz/wp-content/uploads/2026/01/PLANO-DE-ADAPTACAO-MATOLA.pdf",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.478
+}

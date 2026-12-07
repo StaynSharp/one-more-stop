@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 262,
+    "geonames_id": "6077243",
+    "destination": "Montréal",
+    "country": "CA",
+    "form": "Religious building",
+    "landmark": "Notre-Dame Basilica",
+    "landmark_lat": 45.504444,
+    "landmark_lon": -73.556111,
+    "map_id": "Q887686",
+    "source": "https://en.wikivoyage.org/wiki/Montreal/Old_Montreal#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.317
+}

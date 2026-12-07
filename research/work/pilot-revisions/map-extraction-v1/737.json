@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 737,
+    "geonames_id": "169577",
+    "destination": "Homs",
+    "country": "SY",
+    "form": "Religious building",
+    "landmark": "Khalid ibn al-Walid Mosque",
+    "landmark_lat": 34.73678,
+    "landmark_lon": 36.71559,
+    "map_id": "Q4022343",
+    "source": "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid_Mosque",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.471
+}

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 340,
+    "geonames_id": "1797353",
+    "destination": "Quanzhou",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Kaiyuan Temple",
+    "landmark_lat": 24.9168,
+    "landmark_lon": 118.581,
+    "map_id": "Q1721819",
+    "source": "https://en.wikivoyage.org/wiki/Quanzhou#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 4,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.928
+}

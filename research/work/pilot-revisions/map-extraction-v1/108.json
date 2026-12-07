@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 108,
+    "geonames_id": "2339354",
+    "destination": "Ibadan",
+    "country": "NG",
+    "form": "Needs classification",
+    "landmark": "Cocoa House",
+    "landmark_lat": 7.38786,
+    "landmark_lon": 3.87926,
+    "map_id": "Q5139763",
+    "source": "https://en.wikipedia.org/wiki/Cocoa_House",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.948
+}

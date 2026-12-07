@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 882,
+    "geonames_id": "554840",
+    "destination": "Izhevsk",
+    "country": "RU",
+    "form": "Monument",
+    "landmark": "The People's Friendship Monument",
+    "landmark_lat": 56.851944,
+    "landmark_lon": 53.196944,
+    "map_id": "Q4168756",
+    "source": "https://en.wikivoyage.org/wiki/Izhevsk#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.218
+}

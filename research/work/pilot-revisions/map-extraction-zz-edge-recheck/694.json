@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 694,
+    "geonames_id": "1788508",
+    "destination": "Xinyu",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "West Jiangxi Museum of the War of Resistance Against Japan",
+    "landmark_lat": 27.805319,
+    "landmark_lon": 114.924518,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Xinyu#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.585
+}

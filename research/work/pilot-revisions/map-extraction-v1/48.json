@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 48,
+    "geonames_id": "112931",
+    "destination": "Tehran",
+    "country": "IR",
+    "form": "Palace",
+    "landmark": "Golestan Palace",
+    "landmark_lat": 35.67992,
+    "landmark_lon": 51.41984,
+    "map_id": "Q210610",
+    "source": "https://en.wikivoyage.org/wiki/Tehran#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.471
+}

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 600,
+    "geonames_id": "1271476",
+    "destination": "Guwahati",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "Kamakhya Temple",
+    "landmark_lat": 26.166426,
+    "landmark_lon": 91.705509,
+    "map_id": "Q3629418",
+    "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.927
+}

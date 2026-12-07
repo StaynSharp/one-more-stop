@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 673,
+    "geonames_id": "1732752",
+    "destination": "Johor Bahru",
+    "country": "MY",
+    "form": "Religious building",
+    "landmark": "Sultan Abu Bakar State Mosque",
+    "landmark_lat": 1.456935,
+    "landmark_lon": 103.751177,
+    "map_id": "Q2478866",
+    "source": "https://en.wikipedia.org/wiki/Sultan_Abu_Bakar_State_Mosque",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 30,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 5.535
+}

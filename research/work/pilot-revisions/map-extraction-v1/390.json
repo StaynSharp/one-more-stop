@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 390,
+    "geonames_id": "323777",
+    "destination": "Antalya",
+    "country": "TR",
+    "form": "Needs classification",
+    "landmark": "Hadrian's Gate",
+    "landmark_lat": 36.88523,
+    "landmark_lon": 30.70851,
+    "map_id": "Q1283114",
+    "source": "https://en.wikipedia.org/wiki/Hadrian%27s_Gate",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.514
+}

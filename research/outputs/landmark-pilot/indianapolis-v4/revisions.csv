@@ -1,0 +1,2 @@
+geonames_id,destination,landmark,map_id,source,phone_still,phone_clip,prior_still,revision,terra_landmark,terra_city,terra_confidence,main_issue,status
+4259418,Indianapolis,Soldiers and Sailors Monument,Q1748884,https://www.in.gov/iwm/soldiers-and-sailors-monument/?a=417483,648.png,648.mp4,../indianapolis-v3/648.png,Replaced rectangular side plinths with simplified sculptural groups at the base,Unknown,Unknown,Low,"Terra saw the obelisk, stepped pedestal and figure. Side sculptures still disappear into the base at phone scale.",Hold after blind geometry screening

@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 87,
+    "geonames_id": "1790923",
+    "destination": "Wuxi",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Wuxi Museum",
+    "landmark_lat": 31.55164,
+    "landmark_lon": 120.301378,
+    "map_id": "Q8039396",
+    "source": "https://en.wikivoyage.org/wiki/Wuxi#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.417
+}

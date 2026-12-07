@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 410,
+    "geonames_id": "250441",
+    "destination": "Amman",
+    "country": "JO",
+    "form": "Needs classification",
+    "landmark": "Roman Theater",
+    "landmark_lat": 31.951693,
+    "landmark_lon": 35.939305,
+    "map_id": "Q2634316",
+    "source": "https://en.wikivoyage.org/wiki/Amman#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.233
+}

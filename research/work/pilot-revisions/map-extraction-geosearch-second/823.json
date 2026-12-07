@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 823,
+    "geonames_id": "107968",
+    "destination": "Ta’if",
+    "country": "SA",
+    "form": "Palace",
+    "landmark": "Shubra Palace",
+    "landmark_lat": 21.28635833,
+    "landmark_lon": 40.41504167,
+    "map_id": "Q106462652",
+    "source": "https://en.wikipedia.org/?curid=67192841",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.516
+}

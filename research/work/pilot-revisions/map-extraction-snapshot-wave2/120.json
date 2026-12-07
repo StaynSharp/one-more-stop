@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 120,
+    "geonames_id": "1838524",
+    "destination": "Busan",
+    "country": "KR",
+    "form": "Bridge",
+    "landmark": "Gwangan Grand Bridge",
+    "landmark_lat": 35.146333,
+    "landmark_lon": 129.128639,
+    "map_id": "Q485443",
+    "source": "https://en.wikivoyage.org/wiki/Busan/Suyeong#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.464
+}

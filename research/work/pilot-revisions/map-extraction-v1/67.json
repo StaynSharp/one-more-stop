@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 67,
+    "geonames_id": "1793511",
+    "destination": "Taiyuan",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Jinci Temple",
+    "landmark_lat": 37.7048,
+    "landmark_lon": 112.4435,
+    "map_id": "Q1413164",
+    "source": "https://en.wikivoyage.org/wiki/Taiyuan#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.66
+}

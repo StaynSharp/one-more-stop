@@ -1,0 +1,64 @@
+{
+  "city": {
+    "rank": 246,
+    "geonames_id": "1715348",
+    "destination": "Davao",
+    "country": "PH",
+    "form": "Religious building",
+    "landmark": "San Pedro Cathedral",
+    "landmark_lat": 7.064,
+    "landmark_lon": 125.609,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Davao#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "San Pedro Cathedral",
+    "parts": [
+      {
+        "ring": [
+          [
+            -61.4,
+            24.8
+          ],
+          [
+            -28.2,
+            -39.2
+          ],
+          [
+            -6.3,
+            -22.6
+          ],
+          [
+            -2.2,
+            -28.5
+          ],
+          [
+            15.6,
+            -14.9
+          ],
+          [
+            11.4,
+            -9.6
+          ],
+          [
+            15.6,
+            -6
+          ],
+          [
+            -23.5,
+            47.8
+          ]
+        ],
+        "height": 11,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/70640/1256090"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.278
+}

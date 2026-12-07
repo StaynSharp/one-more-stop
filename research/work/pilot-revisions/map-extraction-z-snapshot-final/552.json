@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 552,
+    "geonames_id": "1786217",
+    "destination": "Yongzhou",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Liuzi Temple",
+    "landmark_lat": 26.221115,
+    "landmark_lon": 111.603131,
+    "map_id": "",
+    "source": "https://www.yzcity.gov.cn/wlgtj/0204/202102/9fc1a823f7844096a24d20487b283d7f.shtml",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 62,
+    "minimumHeight": 6,
+    "nearPinParts": 4
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.592
+}

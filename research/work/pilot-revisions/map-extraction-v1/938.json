@@ -1,0 +1,153 @@
+{
+  "city": {
+    "rank": 938,
+    "geonames_id": "1787816",
+    "destination": "Ya'an",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Ya'an Museum",
+    "landmark_lat": 29.99279,
+    "landmark_lon": 102.99234,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Ya%27an#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Ya'an Museum",
+    "parts": [
+      {
+        "ring": [
+          [
+            40.4,
+            27.5
+          ],
+          [
+            -36,
+            13.6
+          ],
+          [
+            -31.9,
+            -9.1
+          ],
+          [
+            44.6,
+            4.8
+          ]
+        ],
+        "height": 8,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -5,
+            -4.5
+          ],
+          [
+            -4,
+            -9.1
+          ],
+          [
+            18.2,
+            -5
+          ],
+          [
+            17.7,
+            -0.4
+          ]
+        ],
+        "height": 8,
+        "minHeight": 3
+      },
+      {
+        "ring": [
+          [
+            -30.9,
+            -30.3
+          ],
+          [
+            -30.9,
+            -12.8
+          ],
+          [
+            -36,
+            13.6
+          ],
+          [
+            -39.1,
+            24.4
+          ],
+          [
+            -43.8,
+            23.9
+          ],
+          [
+            -44.8,
+            8.9
+          ],
+          [
+            -51,
+            7.4
+          ],
+          [
+            -50.5,
+            -0.4
+          ],
+          [
+            -44.8,
+            -31.9
+          ]
+        ],
+        "height": 4,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            63.7,
+            -20
+          ],
+          [
+            66.8,
+            -16.9
+          ],
+          [
+            64.2,
+            -13.8
+          ],
+          [
+            69.4,
+            -9.7
+          ],
+          [
+            72,
+            -12.2
+          ],
+          [
+            73.5,
+            -11.2
+          ],
+          [
+            41,
+            25
+          ],
+          [
+            44.6,
+            4.8
+          ],
+          [
+            42,
+            4.3
+          ]
+        ],
+        "height": 4,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/299928/1029923"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.519
+}

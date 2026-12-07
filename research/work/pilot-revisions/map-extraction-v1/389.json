@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 389,
+    "geonames_id": "2232593",
+    "destination": "Douala",
+    "country": "CM",
+    "form": "Religious building",
+    "landmark": "Cathedral of St Peter and Paul Bonadibong",
+    "landmark_lat": 4.0441,
+    "landmark_lon": 9.6926,
+    "map_id": "",
+    "source": "https://tourismincameroon.com/fr/region/littoral/cathedrale-saints-pierre-et-paul",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.543
+}

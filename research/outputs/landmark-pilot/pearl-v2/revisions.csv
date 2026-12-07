@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+Shanghai,Oriental Pearl Tower,Q223207,https://english.shanghai.gov.cn/en-ScenicSpots/20231205/19a5f5184eca45728fd57a4d4c8efc61.html,../pearl-v1/1.png,Smooth pink ellipsoid pods in place of stacked slices,1.png,1.mp4,Oriental Pearl Tower,Shanghai,Low to moderate,Needle and pink pods identifiable but partially obscured by smoke and roofs,Hold for human calibration and framing

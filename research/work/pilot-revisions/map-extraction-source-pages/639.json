@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 639,
+    "geonames_id": "709717",
+    "destination": "Donetsk",
+    "country": "UA",
+    "form": "Arena",
+    "landmark": "Donbas Arena",
+    "landmark_lat": 48.02083333,
+    "landmark_lon": 37.80972222,
+    "map_id": "Q180479",
+    "source": "https://en.wikipedia.org/?curid=3802163",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.467
+}

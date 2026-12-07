@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 494,
+    "geonames_id": "2244322",
+    "destination": "Touba",
+    "country": "SN",
+    "form": "Religious building",
+    "landmark": "Great Mosque of Touba",
+    "landmark_lat": 14.86305556,
+    "landmark_lon": -15.87555556,
+    "map_id": "Q3114987",
+    "source": "https://en.wikipedia.org/wiki/Great_Mosque_of_Touba",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.524
+}

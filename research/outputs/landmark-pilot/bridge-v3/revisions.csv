@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+San Francisco,Golden Gate Bridge,Q44440,https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/,../bridge-v2/701.png,Added a stylized water channel beneath the suspension span,701.png,701.mp4,Unknown,Unknown,Low,Terra saw snowy ground or a dark valley beneath the span; tower portals remain small,Hold for clearer water and tower cues

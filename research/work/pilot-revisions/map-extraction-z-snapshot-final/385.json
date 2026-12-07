@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 385,
+    "geonames_id": "1808198",
+    "destination": "Heze",
+    "country": "CN",
+    "form": "Monument",
+    "landmark": "Hebei-Shandong-Henan Border Region Revolutionary Memorial Hall",
+    "landmark_lat": 35.2437,
+    "landmark_lon": 115.4751,
+    "map_id": "",
+    "source": "https://shandong-chorography.org/database/bh/section/23/article/117/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.745
+}

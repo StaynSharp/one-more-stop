@@ -1,0 +1,48 @@
+{
+  "city": {
+    "rank": 900,
+    "geonames_id": "3658666",
+    "destination": "Cuenca",
+    "country": "EC",
+    "form": "Religious building",
+    "landmark": "New Cathedral of Cuenca",
+    "landmark_lat": -2.8975,
+    "landmark_lon": -79.005,
+    "map_id": "Q15072543",
+    "source": "https://en.wikipedia.org/?curid=19974461",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "New Cathedral of Cuenca",
+    "parts": [
+      {
+        "ring": [
+          [
+            -99.8,
+            0.9
+          ],
+          [
+            -89.7,
+            -46.8
+          ],
+          [
+            8.6,
+            -26.5
+          ],
+          [
+            -0.9,
+            20.5
+          ]
+        ],
+        "height": 57,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-28975/-790050"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.07
+}

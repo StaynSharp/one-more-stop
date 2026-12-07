@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 846,
+    "geonames_id": "1270668",
+    "destination": "Guntur",
+    "country": "IN",
+    "form": "Tower",
+    "landmark": "Jinnah Tower",
+    "landmark_lat": 16.2935,
+    "landmark_lon": 80.4475,
+    "map_id": "Q6202674",
+    "source": "https://en.wikipedia.org/wiki/Jinnah_Tower_(Guntur)",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 6,
+    "usableParts": 13,
+    "minimumHeight": 19,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.62
+}

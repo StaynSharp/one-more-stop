@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 989,
+    "geonames_id": "128234",
+    "destination": "Kerman",
+    "country": "IR",
+    "form": "Needs classification",
+    "landmark": "Ganjali Khan Complex",
+    "landmark_lat": 30.29,
+    "landmark_lon": 57.07805556,
+    "map_id": "Q5521368",
+    "source": "https://en.wikipedia.org/?curid=29553505",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.459
+}

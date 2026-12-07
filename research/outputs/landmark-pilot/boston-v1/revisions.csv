@@ -1,0 +1,2 @@
+geonames_id,destination,landmark,map_id,source,phone_still,phone_clip,prior_still,revision,terra_landmark,terra_city,terra_confidence,main_issue,status
+4930956,Boston,Old State House,Q1320533,https://revolutionaryspaces.org/explore/old-state-house/,874.png,874.mp4,../map-extraction-qualified-pages/874.png,"Procedural brick walls, gable, balcony and white steeple",Unknown,Unknown,High,Foreground roof and smoke mask the front and steeple connection. Distinctive facade ornaments are missing.,Hold for silhouette and framing revision

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 368,
+    "geonames_id": "1841811",
+    "destination": "Gwangju",
+    "country": "KR",
+    "form": "Arena",
+    "landmark": "Gwangju World Cup Stadium",
+    "landmark_lat": 35.13366667,
+    "landmark_lon": 126.87486111,
+    "map_id": "Q494758",
+    "source": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.425
+}

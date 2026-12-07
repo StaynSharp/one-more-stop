@@ -1,3 +1,6 @@
 dist/
 .wrangler/
 node_modules/
+
+/research/node_modules/
+/research/package-lock.json

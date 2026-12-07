@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 372,
+    "geonames_id": "1801792",
+    "destination": "Luoyang",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Yingtian Gate",
+    "landmark_lat": 34.6771,
+    "landmark_lon": 112.4547,
+    "map_id": "Q11491257",
+    "source": "https://www.ly.gov.cn/public-jc/2024/06-13/6103.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 9,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.202
+}

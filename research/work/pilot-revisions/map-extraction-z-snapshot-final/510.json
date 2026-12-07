@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 510,
+    "geonames_id": "1809532",
+    "destination": "Guigang",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Nanshan Temple",
+    "landmark_lat": 23.0538081718,
+    "landmark_lon": 109.6136595965,
+    "map_id": "",
+    "source": "https://ditu.amap.com/place/B06DB00IEO",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 0,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.568
+}

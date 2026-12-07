@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,baseline,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+Xi’an,Giant Wild Goose Pagoda,Q1047061,https://en.xa.gov.cn/CultureTravel/Attractions/1691691504798126082.html,Live lookup returned empty,Seven tapered brick tiers with stepped cornices and arched openings,14.png,14.mp4,Giant Wild Goose Pagoda,Xi’an,Low to moderate,Stepped brick silhouette supports identification but may resemble other pagodas,Hold for human calibration and masonry detail

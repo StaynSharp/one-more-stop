@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 291,
+    "geonames_id": "1264728",
+    "destination": "Ludhiana",
+    "country": "IN",
+    "form": "Museum",
+    "landmark": "Museum of Rural History of Punjab",
+    "landmark_lat": 30.900001,
+    "landmark_lon": 75.804966,
+    "map_id": "",
+    "source": "https://www.incredibleindia.gov.in/en/punjab/ludhiana/rural-museum",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 4,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.968
+}

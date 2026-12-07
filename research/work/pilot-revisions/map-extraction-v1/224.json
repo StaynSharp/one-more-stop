@@ -1,0 +1,113 @@
+{
+  "city": {
+    "rank": 224,
+    "geonames_id": "2911298",
+    "destination": "Hamburg",
+    "country": "DE",
+    "form": "Religious building",
+    "landmark": "St. Michael's Church, Hamburg",
+    "landmark_lat": 53.548333,
+    "landmark_lon": 9.978889,
+    "map_id": "Q674472",
+    "source": "https://en.wikipedia.org/wiki/St._Michael%27s_Church%2C_Hamburg",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "St. Michael's Church, Hamburg",
+    "parts": [
+      {
+        "ring": [
+          [
+            16.8,
+            -21
+          ],
+          [
+            18.2,
+            3.5
+          ],
+          [
+            -6.6,
+            4.9
+          ],
+          [
+            -8.1,
+            -19.6
+          ]
+        ],
+        "height": 37,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            17.5,
+            -8.6
+          ],
+          [
+            18.9,
+            15.9
+          ],
+          [
+            -5.9,
+            16.9
+          ],
+          [
+            -7.3,
+            -7.2
+          ]
+        ],
+        "height": 37,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            10.7,
+            -34.4
+          ],
+          [
+            13.9,
+            17.3
+          ],
+          [
+            -1,
+            18.4
+          ],
+          [
+            -4.2,
+            -33.7
+          ]
+        ],
+        "height": 29,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -21.9,
+            -22.4
+          ],
+          [
+            21.4,
+            -24.9
+          ],
+          [
+            23.5,
+            7
+          ],
+          [
+            -20.1,
+            9.1
+          ]
+        ],
+        "height": 37,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/535483/99789"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.287
+}

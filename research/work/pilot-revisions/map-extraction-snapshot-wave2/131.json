@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 131,
+    "geonames_id": "1843564",
+    "destination": "Incheon",
+    "country": "KR",
+    "form": "Arena",
+    "landmark": "Incheon Munhak Stadium",
+    "landmark_lat": 37.435,
+    "landmark_lon": 126.69,
+    "map_id": "Q489490",
+    "source": "https://en.wikivoyage.org/wiki/Incheon#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.481
+}

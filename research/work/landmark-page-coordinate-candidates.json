@@ -1,0 +1,611 @@
+{
+  "3998655": {
+    "title": "Cathedral of León, Guanajuato",
+    "map_id": "Q5758358",
+    "lat": 21.1242,
+    "lon": -101.6819,
+    "source": "https://en.wikipedia.org/?curid=51211466"
+  },
+  "1798449": {
+    "title": "Guanghua Temple (Putian)",
+    "map_id": "Q1552743",
+    "lat": 25.42833333,
+    "lon": 118.98472222,
+    "source": "https://en.wikipedia.org/?curid=254994"
+  },
+  "2317765": {
+    "title": "Zaria",
+    "map_id": "Q147975",
+    "lat": 11.06666667,
+    "lon": 7.7,
+    "source": "https://en.wikipedia.org/?curid=2768647"
+  },
+  "3645528": {
+    "title": "Macagua Dam",
+    "map_id": "Q1328571",
+    "lat": 8.30388889,
+    "lon": -62.66805556,
+    "source": "https://en.wikipedia.org/?curid=30455266"
+  },
+  "709930": {
+    "title": "Transfiguration Cathedral, Dnipro",
+    "map_id": "Q2015425",
+    "lat": 48.45825278,
+    "lon": 35.06663611,
+    "source": "https://en.wikipedia.org/?curid=27870067"
+  },
+  "2537763": {
+    "title": "Great Mosque of Salé",
+    "map_id": "Q2415786",
+    "lat": 34.04,
+    "lon": -6.8275,
+    "source": "https://en.wikipedia.org/?curid=44491600"
+  },
+  "1717512": {
+    "title": "Magellan's Cross Pavilion",
+    "map_id": "Q107462441",
+    "lat": 10.293544,
+    "lon": 123.901953,
+    "source": "https://en.wikipedia.org/?curid=1834206"
+  },
+  "2343279": {
+    "title": "Nnamdi Azikiwe Stadium",
+    "map_id": "Q763975",
+    "lat": 6.4443,
+    "lon": 7.4965,
+    "source": "https://en.wikipedia.org/?curid=5927783"
+  },
+  "1269920": {
+    "title": "Chandramauleshwara Temple, Unkal",
+    "map_id": "Q5071410",
+    "lat": 15.37677778,
+    "lon": 75.11666667,
+    "source": "https://en.wikipedia.org/?curid=18861026"
+  },
+  "4014338": {
+    "title": "Cathedral of Chihuahua",
+    "map_id": "Q10663658",
+    "lat": 28.6358,
+    "lon": -106.0773,
+    "source": "https://en.wikipedia.org/?curid=4270688"
+  },
+  "6611854": {
+    "title": "Uppatasanti Pagoda",
+    "map_id": "Q608474",
+    "lat": 19.77115,
+    "lon": 96.18298889,
+    "source": "https://en.wikipedia.org/?curid=28323549"
+  },
+  "1262321": {
+    "title": "Mysore Palace",
+    "map_id": "Q456575",
+    "lat": 12.30388889,
+    "lon": 76.65444444,
+    "source": "https://en.wikipedia.org/?curid=1502289"
+  },
+  "2362344": {
+    "title": "Grand Mosque of Bobo-Dioulasso",
+    "map_id": "Q105708736",
+    "lat": 11.1778,
+    "lon": -4.2959,
+    "source": "https://en.wikipedia.org/?curid=68586885"
+  },
+  "1183880": {
+    "title": "Noor Mahal",
+    "map_id": "Q2512526",
+    "lat": 29.37944444,
+    "lon": 71.66805556,
+    "source": "https://en.wikipedia.org/?curid=5804612"
+  },
+  "931755": {
+    "title": "St Michael and All Angels Church, Blantyre",
+    "map_id": "Q7594852",
+    "lat": -15.78408611,
+    "lon": 35.02070556,
+    "source": "https://en.wikipedia.org/?curid=25904077"
+  },
+  "709717": {
+    "title": "Donbas Arena",
+    "map_id": "Q180479",
+    "lat": 48.02083333,
+    "lon": 37.80972222,
+    "source": "https://en.wikipedia.org/?curid=3802163"
+  },
+  "1528675": {
+    "title": "White House, Bishkek",
+    "map_id": "Q1066932",
+    "lat": 42.87729167,
+    "lon": 74.60015,
+    "source": "https://en.wikipedia.org/?curid=1643331"
+  },
+  "119208": {
+    "title": "Fatima Masumeh Shrine",
+    "map_id": "Q212110",
+    "lat": 34.6417,
+    "lon": 50.879,
+    "source": "https://en.wikipedia.org/?curid=4516535"
+  },
+  "3394023": {
+    "title": "Forte dos Reis Magos",
+    "map_id": "Q3304114",
+    "lat": -5.75638889,
+    "lon": -35.19472222,
+    "source": "https://en.wikipedia.org/?curid=23155482"
+  },
+  "2995469": {
+    "title": "Notre-Dame de la Garde",
+    "map_id": "Q975925",
+    "lat": 43.2841,
+    "lon": 5.371,
+    "source": "https://en.wikipedia.org/?curid=363536"
+  },
+  "2747891": {
+    "title": "Erasmusbrug",
+    "map_id": "Q1348188",
+    "lat": 51.90916667,
+    "lon": 4.48666667,
+    "source": "https://en.wikipedia.org/?curid=5245292"
+  },
+  "2038300": {
+    "title": "Benxi Water Caves",
+    "map_id": "Q384072",
+    "lat": 41.3,
+    "lon": 123.76666667,
+    "source": "https://en.wikipedia.org/?curid=9320821"
+  },
+  "12501153": {
+    "title": "Hill Palace, Kochi",
+    "map_id": "Q5762228",
+    "lat": 9.95263889,
+    "lon": 76.36416667,
+    "source": "https://en.wikipedia.org/?curid=14686322"
+  },
+  "1566166": {
+    "title": "Thanh Hóa Bridge",
+    "map_id": "Q4346741",
+    "lat": 19.83805556,
+    "lon": 105.79416667,
+    "source": "https://en.wikipedia.org/?curid=9170647"
+  },
+  "2399697": {
+    "title": "Libreville",
+    "map_id": "Q3825",
+    "lat": 0.40777778,
+    "lon": 9.44027778,
+    "source": "https://en.wikipedia.org/?curid=57028"
+  },
+  "2028462": {
+    "title": "Gandantegchinlen Monastery",
+    "map_id": "Q965633",
+    "lat": 47.92305556,
+    "lon": 106.895,
+    "source": "https://en.wikipedia.org/?curid=7743838"
+  },
+  "3919968": {
+    "title": "Cristo de la Concordia",
+    "map_id": "Q259633",
+    "lat": -17.38444444,
+    "lon": -66.13444444,
+    "source": "https://en.wikipedia.org/?curid=21586192"
+  },
+  "1651944": {
+    "title": "Pha That Luang",
+    "map_id": "Q1059720",
+    "lat": 17.97616667,
+    "lon": 102.63425,
+    "source": "https://en.wikipedia.org/?curid=1984000"
+  },
+  "3522790": {
+    "title": "Torres de Satélite",
+    "map_id": "Q3353239",
+    "lat": 19.49926389,
+    "lon": -99.23688611,
+    "source": "https://en.wikipedia.org/?curid=2998181"
+  },
+  "4004898": {
+    "title": "Hermosillo Cathedral",
+    "map_id": "Q5051804",
+    "lat": 29.0751,
+    "lon": -110.9597,
+    "source": "https://en.wikipedia.org/?curid=36553157"
+  },
+  "1276014": {
+    "title": "Uttan",
+    "map_id": "Q7903314",
+    "lat": 19.28,
+    "lon": 72.785,
+    "source": "https://en.wikipedia.org/?curid=19747128"
+  },
+  "4012176": {
+    "title": "Culiacán Cathedral",
+    "map_id": "Q5648854",
+    "lat": 24.8087,
+    "lon": -107.3939,
+    "source": "https://en.wikipedia.org/?curid=52603191"
+  },
+  "1817993": {
+    "title": "Zhenfeng Pagoda",
+    "map_id": "Q1049614",
+    "lat": 30.503596,
+    "lon": 117.04926,
+    "source": "https://en.wikipedia.org/?curid=19773692"
+  },
+  "3601782": {
+    "title": "St. Peter the Apostle Cathedral, San Pedro Sula",
+    "map_id": "Q16473176",
+    "lat": 15.5053,
+    "lon": -88.0241,
+    "source": "https://en.wikipedia.org/?curid=43272369"
+  },
+  "358619": {
+    "title": "Port Said Lighthouse",
+    "map_id": "Q3064168",
+    "lat": 31.26388889,
+    "lon": 32.31166667,
+    "source": "https://en.wikipedia.org/?curid=29930242"
+  },
+  "425378": {
+    "title": "Regina Mundi Cathedral, Bujumbura",
+    "map_id": "Q16964613",
+    "lat": -3.3919,
+    "lon": 29.3637,
+    "source": "https://en.wikipedia.org/?curid=50512980"
+  },
+  "315368": {
+    "title": "Çifte Minareli Medrese, Erzurum",
+    "map_id": "Q8077698",
+    "lat": 39.9056,
+    "lon": 41.2784,
+    "source": "https://en.wikipedia.org/?curid=4342542"
+  },
+  "160196": {
+    "title": "Gaddafi Mosque",
+    "map_id": "Q15221246",
+    "lat": -6.172689,
+    "lon": 35.745721,
+    "source": "https://en.wikipedia.org/?curid=39881728"
+  },
+  "1180281": {
+    "title": "Dera Ismail Khan",
+    "map_id": "Q1249888",
+    "lat": 31.83138889,
+    "lon": 70.90194444,
+    "source": "https://en.wikipedia.org/?curid=696749"
+  },
+  "1790840": {
+    "title": "Wuzhou",
+    "map_id": "Q571652",
+    "lat": 23.4767,
+    "lon": 111.279,
+    "source": "https://en.wikipedia.org/?curid=2099684"
+  },
+  "1734634": {
+    "title": "Ipoh railway station",
+    "map_id": "Q1101067",
+    "lat": 4.59722222,
+    "lon": 101.07333333,
+    "source": "https://en.wikipedia.org/?curid=24997345"
+  },
+  "1797595": {
+    "title": "Shanhai Pass",
+    "map_id": "Q1048381",
+    "lat": 40.00944444,
+    "lon": 119.75416667,
+    "source": "https://en.wikipedia.org/?curid=671621"
+  },
+  "8469289": {
+    "title": "Ikegami Honmon-ji",
+    "map_id": "Q1537312",
+    "lat": 35.578889,
+    "lon": 139.705167,
+    "source": "https://en.wikipedia.org/?curid=17438155"
+  },
+  "107304": {
+    "title": "Buraydah, Saudi Arabia",
+    "map_id": "Q259253",
+    "lat": 26.33333333,
+    "lon": 43.96666667,
+    "source": "https://en.wikipedia.org/?curid=1134389"
+  },
+  "3995402": {
+    "title": "Morelia Cathedral",
+    "map_id": "Q2329558",
+    "lat": 19.7028,
+    "lon": -101.192,
+    "source": "https://en.wikipedia.org/?curid=1525459"
+  },
+  "1732903": {
+    "title": "Sultan Salahuddin Abdul Aziz Mosque",
+    "map_id": "Q308510",
+    "lat": 3.078,
+    "lon": 101.521,
+    "source": "https://en.wikipedia.org/?curid=4282154"
+  },
+  "3981254": {
+    "title": "Cristo de las Noas",
+    "map_id": "Q252535",
+    "lat": 25.5253,
+    "lon": -103.4556,
+    "source": "https://en.wikipedia.org/?curid=13700272"
+  },
+  "1812961": {
+    "title": "Deyang",
+    "map_id": "Q425996",
+    "lat": 31.127,
+    "lon": 104.398,
+    "source": "https://en.wikipedia.org/?curid=1718347"
+  },
+  "2350841": {
+    "title": "Akure Kingdom",
+    "map_id": "Q4701969",
+    "lat": 7.25305556,
+    "lon": 5.19361111,
+    "source": "https://en.wikipedia.org/?curid=28812871"
+  },
+  "3448636": {
+    "title": "São José dos Campos",
+    "map_id": "Q191642",
+    "lat": -23.17888889,
+    "lon": -45.88694444,
+    "source": "https://en.wikipedia.org/?curid=773714"
+  },
+  "1169607": {
+    "title": "Red Fort, Muzaffarabad",
+    "map_id": "Q6944356",
+    "lat": 34.38239722,
+    "lon": 73.46477222,
+    "source": "https://en.wikipedia.org/?curid=15185082"
+  },
+  "6075357": {
+    "title": "Absolute World",
+    "map_id": "Q332518",
+    "lat": 43.59472222,
+    "lon": -79.63527778,
+    "source": "https://en.wikipedia.org/?curid=4560160"
+  },
+  "1513157": {
+    "title": "Namangan",
+    "map_id": "Q492552",
+    "lat": 41.00111111,
+    "lon": 71.66833333,
+    "source": "https://en.wikipedia.org/?curid=2191424"
+  },
+  "687700": {
+    "title": "Khortytsia",
+    "map_id": "Q914907",
+    "lat": 47.82,
+    "lon": 35.1,
+    "source": "https://en.wikipedia.org/?curid=3943888"
+  },
+  "148730": {
+    "title": "Old Fort of Zanzibar",
+    "map_id": "Q3748659",
+    "lat": -6.16138889,
+    "lon": 39.18916667,
+    "source": "https://en.wikipedia.org/?curid=26907407"
+  },
+  "1694781": {
+    "title": "Baclaran Church",
+    "map_id": "Q6978434",
+    "lat": 14.531417,
+    "lon": 120.995209,
+    "source": "https://en.wikipedia.org/?curid=6275862"
+  },
+  "1650527": {
+    "title": "Balikpapan",
+    "map_id": "Q14492",
+    "lat": -1.27680556,
+    "lon": 116.82772222,
+    "source": "https://en.wikipedia.org/?curid=523643"
+  },
+  "1851717": {
+    "title": "Sunpu Castle",
+    "map_id": "Q1038629",
+    "lat": 34.97944444,
+    "lon": 138.38361111,
+    "source": "https://en.wikipedia.org/?curid=17080062"
+  },
+  "2464470": {
+    "title": "Al-Zaytuna Mosque",
+    "map_id": "Q1291779",
+    "lat": 36.7972,
+    "lon": 10.1711,
+    "source": "https://en.wikipedia.org/?curid=21415599"
+  },
+  "1807234": {
+    "title": "Huangshi",
+    "map_id": "Q71204",
+    "lat": 30.2011,
+    "lon": 115.039,
+    "source": "https://en.wikipedia.org/?curid=4310311"
+  },
+  "1052373": {
+    "title": "Our Lady of the Rosary Cathedral, Beira",
+    "map_id": "Q17624339",
+    "lat": -19.8395,
+    "lon": 34.8421,
+    "source": "https://en.wikipedia.org/?curid=50410586"
+  },
+  "3104324": {
+    "title": "Cathedral-Basilica of Our Lady of the Pillar",
+    "map_id": "Q810684",
+    "lat": 41.65694444,
+    "lon": -0.87833333,
+    "source": "https://en.wikipedia.org/?curid=2123062"
+  },
+  "2510911": {
+    "title": "Giralda",
+    "map_id": "Q834479",
+    "lat": 37.38619444,
+    "lon": -5.99241667,
+    "source": "https://en.wikipedia.org/?curid=2860513"
+  },
+  "1630789": {
+    "title": "Equator Monument",
+    "map_id": "Q3268195",
+    "lat": 0.00105556,
+    "lon": 109.32222222,
+    "source": "https://en.wikipedia.org/?curid=20910442"
+  },
+  "5520993": {
+    "title": "Plaza Theatre (El Paso)",
+    "map_id": "Q573955",
+    "lat": 31.75861111,
+    "lon": -106.48638889,
+    "source": "https://en.wikipedia.org/?curid=8856975"
+  },
+  "4005492": {
+    "title": "Estadio BBVA",
+    "map_id": "Q3058827",
+    "lat": 25.66916667,
+    "lon": -100.24444444,
+    "source": "https://en.wikipedia.org/?curid=17130610"
+  },
+  "3081368": {
+    "title": "Wrocław Town Hall",
+    "map_id": "Q910225",
+    "lat": 51.10972222,
+    "lon": 17.03166667,
+    "source": "https://en.wikipedia.org/?curid=32107379"
+  },
+  "2334802": {
+    "title": "Gobarau Minaret",
+    "map_id": "Q5575409",
+    "lat": 12.998,
+    "lon": 7.5955,
+    "source": "https://en.wikipedia.org/?curid=19423113"
+  },
+  "101628": {
+    "title": "Tabuk Castle",
+    "map_id": "Q25454119",
+    "lat": 28.38277778,
+    "lon": 36.55666667,
+    "source": "https://en.wikipedia.org/?curid=60062703"
+  },
+  "894701": {
+    "title": "Bulawayo",
+    "map_id": "Q193250",
+    "lat": -20.17,
+    "lon": 28.58,
+    "source": "https://en.wikipedia.org/?curid=355237"
+  },
+  "3471872": {
+    "title": "Aracaju",
+    "map_id": "Q170578",
+    "lat": -10.91,
+    "lon": -37.07,
+    "source": "https://en.wikipedia.org/?curid=233438"
+  },
+  "8307452": {
+    "title": "Custom House, Shanghai",
+    "map_id": "Q5196503",
+    "lat": 31.23888889,
+    "lon": 121.48333333,
+    "source": "https://en.wikipedia.org/?curid=3149798"
+  },
+  "4930956": {
+    "title": "Old State House (Boston)",
+    "map_id": "Q1320533",
+    "lat": 42.35875,
+    "lon": -71.05747,
+    "source": "https://en.wikipedia.org/?curid=1418090"
+  },
+  "5746545": {
+    "title": "St. Johns Bridge",
+    "map_id": "Q4416302",
+    "lat": 45.58508,
+    "lon": -122.76477,
+    "source": "https://en.wikipedia.org/?curid=415981"
+  },
+  "3981461": {
+    "title": "Tlaquepaque",
+    "map_id": "Q155277",
+    "lat": 20.61666667,
+    "lon": -103.31666667,
+    "source": "https://en.wikipedia.org/?curid=1517697"
+  },
+  "2925533": {
+    "title": "Römer",
+    "map_id": "Q195146",
+    "lat": 50.11027778,
+    "lon": 8.68166667,
+    "source": "https://en.wikipedia.org/?curid=2280057"
+  },
+  "4990729": {
+    "title": "Renaissance Center",
+    "map_id": "Q1541365",
+    "lat": 42.3289,
+    "lon": -83.0397,
+    "source": "https://en.wikipedia.org/?curid=1158077"
+  },
+  "2165087": {
+    "title": "Q1 (building)",
+    "map_id": "Q125846",
+    "lat": -28.00611111,
+    "lon": 153.42944444,
+    "source": "https://en.wikipedia.org/?curid=545097"
+  },
+  "1180942": {
+    "title": "Changa Manga",
+    "map_id": "Q5071705",
+    "lat": 31.08333333,
+    "lon": 73.96666667,
+    "source": "https://en.wikipedia.org/?curid=9626139"
+  },
+  "1846918": {
+    "title": "Sihwa Lake Tidal Power Station",
+    "map_id": "Q562741",
+    "lat": 37.31305556,
+    "lon": 126.61277778,
+    "source": "https://en.wikipedia.org/?curid=22883689"
+  },
+  "1814934": {
+    "title": "Mount Jiuhua",
+    "map_id": "Q1154854",
+    "lat": 30.48222222,
+    "lon": 117.80444444,
+    "source": "https://en.wikipedia.org/?curid=2890429"
+  },
+  "1273780": {
+    "title": "Barabati fort",
+    "map_id": "Q3635691",
+    "lat": 20.48463056,
+    "lon": 85.864425,
+    "source": "https://en.wikipedia.org/?curid=12004170"
+  },
+  "3515001": {
+    "title": "Tuxtla Gutiérrez",
+    "map_id": "Q207429",
+    "lat": 16.75277778,
+    "lon": -93.11666667,
+    "source": "https://en.wikipedia.org/?curid=194173"
+  },
+  "1176615": {
+    "title": "Faisal Mosque",
+    "map_id": "Q500983",
+    "lat": 33.72972222,
+    "lon": 73.03722222,
+    "source": "https://en.wikipedia.org/?curid=404766"
+  },
+  "1860827": {
+    "title": "Sakurajima",
+    "map_id": "Q128841",
+    "lat": 31.58055556,
+    "lon": 130.65805556,
+    "source": "https://en.wikipedia.org/?curid=956560"
+  },
+  "360829": {
+    "title": "Ghazl El Mahalla Stadium",
+    "map_id": "Q3495951",
+    "lat": 30.96055556,
+    "lon": 31.17277778,
+    "source": "https://en.wikipedia.org/?curid=6621924"
+  },
+  "1572151": {
+    "title": "Po Nagar",
+    "map_id": "Q600269",
+    "lat": 12.26527778,
+    "lon": 109.19555556,
+    "source": "https://en.wikipedia.org/?curid=12805940"
+  }
+}

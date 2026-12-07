@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 123,
+    "geonames_id": "1259229",
+    "destination": "Pune",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "Dagadusheth Halwai Ganapati Temple",
+    "landmark_lat": 18.516389,
+    "landmark_lon": 73.855833,
+    "map_id": "Q5208445",
+    "source": "https://en.wikivoyage.org/wiki/Pune/Central#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.511
+}

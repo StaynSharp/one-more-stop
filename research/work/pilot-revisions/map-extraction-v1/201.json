@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 201,
+    "geonames_id": "8347664",
+    "destination": "Ordos",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Ordos Museum",
+    "landmark_lat": 39.6,
+    "landmark_lon": 109.7784,
+    "map_id": "Q17635460",
+    "source": "https://ordosbwg.org.cn/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.408
+}

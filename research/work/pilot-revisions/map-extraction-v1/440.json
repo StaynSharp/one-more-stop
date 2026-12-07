@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 440,
+    "geonames_id": "1263214",
+    "destination": "Meerut",
+    "country": "IN",
+    "form": "Fortification",
+    "landmark": "Mustafa Castle",
+    "landmark_lat": 28.99673,
+    "landmark_lon": 77.69593,
+    "map_id": "Q6943243",
+    "source": "https://en.wikivoyage.org/wiki/Meerut#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.204
+}

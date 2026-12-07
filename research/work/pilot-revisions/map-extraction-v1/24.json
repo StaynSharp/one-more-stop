@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 24,
+    "geonames_id": "2037013",
+    "destination": "Harbin",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "St. Sophia Cathedral",
+    "landmark_lat": 45.768094,
+    "landmark_lon": 126.621522,
+    "map_id": "Q1632027",
+    "source": "https://en.wikivoyage.org/wiki/Harbin#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.214
+}

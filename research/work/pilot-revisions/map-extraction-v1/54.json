@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 54,
+    "geonames_id": "1784658",
+    "destination": "Zhengzhou",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Henan Museum",
+    "landmark_lat": 34.788889,
+    "landmark_lon": 113.666111,
+    "map_id": "Q857752",
+    "source": "https://en.wikivoyage.org/wiki/Zhengzhou#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.206
+}

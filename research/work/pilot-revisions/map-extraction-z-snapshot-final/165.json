@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 165,
+    "geonames_id": "53654",
+    "destination": "Mogadishu",
+    "country": "SO",
+    "form": "Arena",
+    "landmark": "Mogadishu Stadium",
+    "landmark_lat": 2.06754444,
+    "landmark_lon": 45.33545833,
+    "map_id": "Q6890414",
+    "source": "https://en.wikipedia.org/wiki/Mogadishu_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 2,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.864
+}

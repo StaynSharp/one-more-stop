@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 119,
+    "geonames_id": "1815456",
+    "destination": "Changzhou",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Tianning Temple (Changzhou)",
+    "landmark_lat": 31.77694444,
+    "landmark_lon": 119.96527778,
+    "map_id": "Q2431174",
+    "source": "https://en.wikipedia.org/wiki/Tianning_Temple_%28Changzhou%29",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.472
+}

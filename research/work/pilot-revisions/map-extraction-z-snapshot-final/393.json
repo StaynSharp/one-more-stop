@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 393,
+    "geonames_id": "6940394",
+    "destination": "Saitama",
+    "country": "JP",
+    "form": "Religious building",
+    "landmark": "Hikawa Shrine",
+    "landmark_lat": 35.91675,
+    "landmark_lon": 139.629734,
+    "map_id": "Q703633",
+    "source": "https://en.wikivoyage.org/wiki/Saitama#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 27,
+    "usableParts": 23,
+    "minimumHeight": 6,
+    "nearPinParts": 8
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 3.027
+}

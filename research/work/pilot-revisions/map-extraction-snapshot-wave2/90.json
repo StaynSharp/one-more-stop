@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 90,
+    "geonames_id": "2460596",
+    "destination": "Bamako",
+    "country": "ML",
+    "form": "Tower",
+    "landmark": "BCEAO Tower",
+    "landmark_lat": 12.632476,
+    "landmark_lon": -7.998379,
+    "map_id": "Q39087",
+    "source": "https://en.wikivoyage.org/wiki/Bamako#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.468
+}

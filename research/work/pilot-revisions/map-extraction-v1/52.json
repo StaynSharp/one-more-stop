@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 52,
+    "geonames_id": "1886760",
+    "destination": "Suzhou",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Cold Mountain Temple",
+    "landmark_lat": 31.312408,
+    "landmark_lon": 120.564831,
+    "map_id": "Q1146619",
+    "source": "https://en.wikivoyage.org/wiki/Suzhou#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.204
+}

@@ -42,6 +42,7 @@ export function cleanPlace(place) {
       Number.isFinite(place.lon) && Math.abs(place.lon) <= 180) {
     result.lat = place.lat;
     result.lon = place.lon;
+    if (Number.isSafeInteger(place.id) && place.id > 0) result.id = place.id;
   }
   return result;
 }

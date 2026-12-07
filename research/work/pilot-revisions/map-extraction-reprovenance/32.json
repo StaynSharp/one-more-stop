@@ -1,0 +1,48 @@
+{
+  "city": {
+    "rank": 32,
+    "geonames_id": "2034937",
+    "destination": "Shenyang",
+    "country": "CN",
+    "form": "Palace",
+    "landmark": "Mukden Palace",
+    "landmark_lat": 41.796188,
+    "landmark_lon": 123.449449,
+    "map_id": "Q852429",
+    "source": "https://en.wikivoyage.org/wiki/Shenyang#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Mukden Palace",
+    "parts": [
+      {
+        "ring": [
+          [
+            5.2,
+            -28.5
+          ],
+          [
+            20.8,
+            -29.4
+          ],
+          [
+            22.1,
+            -12.9
+          ],
+          [
+            7,
+            -11.6
+          ]
+        ],
+        "height": 11,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/417962/1234494"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.203
+}

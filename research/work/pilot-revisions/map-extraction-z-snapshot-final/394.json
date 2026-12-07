@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 394,
+    "geonames_id": "2440485",
+    "destination": "Niamey",
+    "country": "NE",
+    "form": "Religious building",
+    "landmark": "Grand Mosque of Niamey",
+    "landmark_lat": 13.52222222,
+    "landmark_lon": 2.13277778,
+    "map_id": "Q279545",
+    "source": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Niamey",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 5,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.529
+}

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 436,
+    "geonames_id": "1835553",
+    "destination": "Suwon",
+    "country": "KR",
+    "form": "Fortification",
+    "landmark": "Hwaseong Fortress",
+    "landmark_lat": 37.288817,
+    "landmark_lon": 127.014173,
+    "map_id": "Q482423",
+    "source": "https://en.wikivoyage.org/wiki/Suwon#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 40,
+    "usableParts": 13,
+    "minimumHeight": 6,
+    "nearPinParts": 2
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.079
+}

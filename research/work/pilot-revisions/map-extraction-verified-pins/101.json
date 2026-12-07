@@ -1,0 +1,176 @@
+{
+  "city": {
+    "rank": 101,
+    "geonames_id": "5368361",
+    "destination": "Los Angeles",
+    "country": "US",
+    "form": "Needs classification",
+    "landmark": "Griffith Observatory",
+    "landmark_lat": 34.11856111,
+    "landmark_lon": -118.30036944,
+    "map_id": "Q575901",
+    "source": "https://www.wikidata.org/wiki/Q575901",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Griffith Observatory",
+    "parts": [
+      {
+        "ring": [
+          [
+            30.2,
+            15
+          ],
+          [
+            34.2,
+            16.9
+          ],
+          [
+            35.7,
+            21.4
+          ],
+          [
+            34.2,
+            25.3
+          ],
+          [
+            31.2,
+            26.8
+          ],
+          [
+            31.2,
+            27.3
+          ],
+          [
+            29.7,
+            27.8
+          ],
+          [
+            29.7,
+            42.1
+          ],
+          [
+            17.9,
+            41.6
+          ],
+          [
+            17.9,
+            51.5
+          ],
+          [
+            15.4,
+            51.5
+          ],
+          [
+            13.4,
+            57.4
+          ],
+          [
+            10,
+            61.9
+          ],
+          [
+            6,
+            64.4
+          ],
+          [
+            1.1,
+            65.3
+          ],
+          [
+            -5.8,
+            64.4
+          ],
+          [
+            -9.8,
+            61.9
+          ],
+          [
+            -14.2,
+            56
+          ],
+          [
+            -15.2,
+            51.5
+          ],
+          [
+            -17.7,
+            51.5
+          ],
+          [
+            -18.2,
+            41.6
+          ],
+          [
+            -15.7,
+            41.1
+          ],
+          [
+            -16.2,
+            27.3
+          ],
+          [
+            -32,
+            27.8
+          ],
+          [
+            -34.5,
+            25.3
+          ],
+          [
+            -35.9,
+            22.4
+          ],
+          [
+            -34.9,
+            17.4
+          ],
+          [
+            -32,
+            15.5
+          ],
+          [
+            -10.3,
+            15
+          ],
+          [
+            -10.3,
+            12
+          ],
+          [
+            -4.3,
+            12
+          ],
+          [
+            -4.3,
+            14
+          ],
+          [
+            5.1,
+            14
+          ],
+          [
+            5.1,
+            12
+          ],
+          [
+            10.5,
+            12
+          ],
+          [
+            10.5,
+            15
+          ]
+        ],
+        "height": 36,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/341186/-1183004"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.454
+}

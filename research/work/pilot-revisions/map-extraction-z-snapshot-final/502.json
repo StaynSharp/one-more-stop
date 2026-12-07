@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 502,
+    "geonames_id": "1787957",
+    "destination": "Xuhui",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Longhua Temple",
+    "landmark_lat": 31.172658,
+    "landmark_lon": 121.451261,
+    "map_id": "Q41912",
+    "source": "https://www.meet-in-shanghai.net/en/xuhui-district/longhua-temple-744469/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 5,
+    "usableParts": 6,
+    "minimumHeight": 6,
+    "nearPinParts": 2
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 4.951
+}

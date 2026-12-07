@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status,next_review_action
+Giza,Great Pyramid of Giza,Q37200,https://giza.fas.harvard.edu/photos/80/full/,../material-v4/88.png,Increased the plateau model scale by 60 percent while preserving geometry and layout,88.png,88.mp4,Unknown,Unknown,Low,Terra saw two pyramids and considered Giza but could not identify the landmark or city reliably.,Hold after blind geometry screening,Make the third pyramid and plateau arrangement visible together.

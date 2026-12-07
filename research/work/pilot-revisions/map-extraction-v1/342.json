@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 342,
+    "geonames_id": "1805528",
+    "destination": "Jinhua",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Tianning Temple Main Hall",
+    "landmark_lat": 29.103,
+    "landmark_lon": 119.654,
+    "map_id": "Q10939361",
+    "source": "https://open.data.jinhua.gov.cn/jdop_front/detail/api.do?iid=15616&searchString=",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.211
+}

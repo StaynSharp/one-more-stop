@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 152,
+    "geonames_id": "3470127",
+    "destination": "Belo Horizonte",
+    "country": "BR",
+    "form": "Needs classification",
+    "landmark": "Mineirão",
+    "landmark_lat": -19.86583333,
+    "landmark_lon": -43.97083333,
+    "map_id": "Q910370",
+    "source": "https://en.wikipedia.org/wiki/Mineir%C3%A3o",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 7,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.504
+}

@@ -60,7 +60,7 @@ function makeSky(scene) {
   return sky;
 }
 
-function makeTerrain(scene) {
+function makeTerrain(scene,waterCrossing=false) {
   const geometry=new T.PlaneGeometry(234,292,95,132);
   geometry.rotateX(-Math.PI/2);
   geometry.translate(0,0,-106);
@@ -70,13 +70,32 @@ function makeTerrain(scene) {
   const shade = new T.Color(0x41587d);
   for(let i=0;i<positions.count;i++){
     const x=positions.getX(i), z=positions.getZ(i);
-    positions.setY(i,height(x,z));
+    const channel=waterCrossing ? 1-smoothstep(Math.abs(x+5),8,11) : 0;
+    const reach=waterCrossing ? smoothstep(-z,126,132)*(1-smoothstep(-z,150,159)) : 0;
+    const water=channel*reach;
+    positions.setY(i,lerp(height(x,z),-1.15,water));
     const color=shade.clone().lerp(snow,.65+.23*Math.sin(x*.1+z*.15));
+    if(water>0) color.lerp(new T.Color(0x193c59),water*.94);
     colors.push(color.r,color.g,color.b);
   }
   geometry.setAttribute('color',new T.Float32BufferAttribute(colors,3));
   geometry.computeVertexNormals();
   scene.add(new T.Mesh(geometry,material(0xffffff,{vertexColors:true,flatShading:true})));
+  if(waterCrossing){
+    const surface=new T.PlaneGeometry(16,18,10,16);
+    surface.rotateX(-Math.PI/2);
+    const positions=surface.attributes.position;
+    const colors=[];
+    const deep=new T.Color(0x254764), reflection=new T.Color(0x7396b2);
+    for(let index=0;index<positions.count;index++){
+      const x=positions.getX(index), z=positions.getZ(index);
+      const ripple=.5+.5*Math.sin(z*4.1+Math.sin(x*.8)*1.2);
+      const color=deep.clone().lerp(reflection,ripple**3*.72);
+      colors.push(color.r,color.g,color.b);
+    }
+    surface.setAttribute('color',new T.Float32BufferAttribute(colors,3));
+    mesh(scene,surface,material(0xffffff,{vertexColors:true,roughness:.24,metalness:.18}),-5,-.96,-141);
+  }
 }
 
 function seedRandom(seed) {
@@ -122,7 +141,7 @@ function firShape() {
   return geometry;
 }
 
-function makeForest(scene,random) {
+function forestTrees(random) {
   const trees=[];
   for(let i=0;i<520;i++){
     const x=(random()-.5)*150, z=-random()*219+8;
@@ -130,6 +149,10 @@ function makeForest(scene,random) {
     trees.push([x,z,.8+random()*2.2,random()*6]);
   }
   trees.push([-5,-13,2.9,.4],[5,-27,2.7,1.5],[-5,-42,2.8,.3],[4.9,-8,2.1,1.2]);
+  return trees;
+}
+
+function makeForest(scene,trees) {
   const branches=firShape();
   const boughs=new T.InstancedMesh(branches,material(0x15323a,{side:T.DoubleSide,flatShading:true}),trees.length*5);
   const caps=new T.InstancedMesh(branches,material(0x829ab6,{side:T.DoubleSide,flatShading:true}),trees.length*5);
@@ -174,6 +197,20 @@ function makeVillage(scene,random) {
   shape.moveTo(-.5,0); shape.lineTo(.5,0); shape.lineTo(0,.44); shape.closePath();
   const roofShape=new T.ExtrudeGeometry(shape,{depth:1,bevelEnabled:false});
   roofShape.translate(0,0,-.5);
+  const snowShape=new T.Shape();
+  snowShape.moveTo(-1.96,2.38);
+  snowShape.quadraticCurveTo(-2.02,2.53,-1.78,2.65);
+  snowShape.lineTo(-.38,3.90);
+  snowShape.quadraticCurveTo(0,4.23,.38,3.90);
+  snowShape.lineTo(1.78,2.65);
+  snowShape.quadraticCurveTo(2.02,2.53,1.96,2.38);
+  snowShape.quadraticCurveTo(1.85,2.30,1.68,2.40);
+  snowShape.lineTo(0,3.85);
+  snowShape.lineTo(-1.68,2.40);
+  snowShape.quadraticCurveTo(-1.85,2.30,-1.96,2.38);
+  const snowCover=new T.ExtrudeGeometry(snowShape,{depth:3.52,bevelEnabled:true,bevelThickness:.13,bevelSize:.10,bevelSegments:3,curveSegments:8});
+  snowCover.translate(0,0,-1.76);
+  const roofSnow=material(0xe5e9f2,{roughness:.94});
   const houses=[[-6,-91,1.35],[4,-98,1.5],[-8,-103,1.1],[10,-107,1.15]];
   for(let i=0;i<21;i++){
     const x=(random()-.5)*49, z=-106-random()*21;
@@ -193,6 +230,7 @@ function makeVillage(scene,random) {
       home.add(windowLight);
     }
     mesh(home,roofShape,roof,0,2.39,0,3.65,3.45,3.45);
+    mesh(home,snowCover,roofSnow,0,0,0);
     mesh(home,box,chimney,.95,3.1,-.7,.39,1.12,.46);
     mesh(home,box,soot,.95,3.665,-.7,.38,.025,.40);
     for(const side of [-1,1]){
@@ -337,6 +375,168 @@ function makeLandmark(scene,landmark) {
   const stone=material(0xa49691,{roughness:.8});
   const winterRoof=material(0xc4cbd2,{roughness:.83});
   for(const part of parts){
+    const partPaint=Number.isInteger(part.color) && part.color>=0 && part.color<=0xffffff
+      ? material(part.color) : null;
+    const bottom=Number.isFinite(part.minHeight)?Math.max(0,Math.min(part.minHeight,part.height)):0;
+    if(part.height-bottom<.03) continue;
+    if(part.form==='facadeArch' && part.ring.length===4){
+      const [[left,front],,[right,back]]=part.ring;
+      const width=(right-left)*scale, depth=(back-front)*scale;
+      if(width<=0 || depth<=0) continue;
+      const rise=(part.height-bottom)*scale;
+      const shoulder=rise*.60;
+      const outline=new T.Shape();
+      outline.moveTo(0,0);
+      outline.lineTo(width,0);
+      outline.lineTo(width,shoulder);
+      outline.bezierCurveTo(width,rise,width*.70,rise,width*.50,rise);
+      outline.bezierCurveTo(width*.30,rise,0,rise,0,shoulder);
+      outline.closePath();
+      const relief=new T.ExtrudeGeometry(outline,{depth,bevelEnabled:false,curveSegments:6});
+      mesh(stage,relief,partPaint || stone,(left-centerX)*scale,bottom*scale,(front-centerZ)*scale);
+      continue;
+    }
+    if(part.form==='radialRibs' && part.ring.length===4){
+      const [first,,opposite]=part.ring;
+      const radius=Math.abs(first[0]-opposite[0])*scale*.5;
+      const depth=Math.abs(first[1]-opposite[1])*scale*.5;
+      const rise=(part.height-bottom)*scale;
+      if(!radius || !depth) continue;
+      const profile=[[1,0],[.69,.20],[.44,.49],[.51,.73],[.70,1]];
+      const ribs=new T.Group();
+      ribs.position.set(((first[0]+opposite[0])*.5-centerX)*scale,bottom*scale,
+        ((first[1]+opposite[1])*.5-centerZ)*scale);
+      const paint=partPaint || stone;
+      const glazing=new T.LatheGeometry(profile.map(([r,y])=>new T.Vector2(r*radius*.91,y*rise)),48);
+      mesh(ribs,glazing,material(0x5289ab,{side:T.DoubleSide,roughness:.38}),0,0,0,1,1,depth/radius);
+      const count=16;
+      for(let i=0;i<count;i++){
+        const angle=i/count*2*Math.PI;
+        const path=new T.CatmullRomCurve3(profile.map(([r,y])=>new T.Vector3(
+          Math.cos(angle)*radius*r,y*rise,Math.sin(angle)*depth*r)));
+        mesh(ribs,new T.TubeGeometry(path,16,radius*.045,5,false),paint,0,0,0);
+      }
+      stage.add(ribs);
+      continue;
+    }
+    if(part.form==='sail' && part.ring.length===4){
+      const [first,,opposite]=part.ring;
+      const width=Math.abs(first[0]-opposite[0])*scale;
+      const depth=Math.abs(first[1]-opposite[1])*scale;
+      const rise=(part.height-bottom)*scale;
+      const sail=new T.Shape();
+      sail.moveTo(-width*.5,0);
+      sail.quadraticCurveTo(-width*.22,rise*.82,width*.43,rise);
+      sail.quadraticCurveTo(width*.19,rise*.44,width*.5,0);
+      sail.closePath();
+      const geometry=new T.ExtrudeGeometry(sail,{depth:depth*.76,bevelEnabled:true,bevelSize:depth*.12,bevelThickness:depth*.12,bevelSegments:3});
+      mesh(stage,geometry,partPaint || winterRoof,
+        ((first[0]+opposite[0])*.5-centerX)*scale,bottom*scale,
+        ((first[1]+opposite[1])*.5-centerZ)*scale-depth*.38);
+      continue;
+    }
+    if(part.form==='pointedArch' && part.ring.length===4){
+      const [first,,opposite]=part.ring;
+      const radius=Math.abs(first[0]-opposite[0])*scale*.5;
+      const rise=(part.height-bottom)*scale;
+      if(!radius) continue;
+      const arch=new T.Shape();
+      arch.moveTo(-radius,0);
+      arch.lineTo(radius,0);
+      arch.lineTo(radius,rise*.58);
+      arch.quadraticCurveTo(radius,rise*.8,0,rise);
+      arch.quadraticCurveTo(-radius,rise*.8,-radius,rise*.58);
+      arch.closePath();
+      mesh(stage,new T.ShapeGeometry(arch),partPaint || stone,
+        ((first[0]+opposite[0])*.5-centerX)*scale,bottom*scale,
+        ((first[1]+opposite[1])*.5-centerZ)*scale);
+      continue;
+    }
+    if((part.form==='onionDome' || part.form==='roundDome') && part.ring.length===4){
+      const [first,,opposite]=part.ring;
+      const radius=Math.abs(first[0]-opposite[0])*scale*.5;
+      const depth=Math.abs(first[1]-opposite[1])*scale*.5;
+      if(!radius || !depth) continue;
+      const profile=part.form==='roundDome'
+        ? Array.from({length:13},(_,i)=>[Math.cos(i*Math.PI/24),Math.sin(i*Math.PI/24)])
+        : [[0,0],[.75,0],[.96,.24],[1,.43],[.83,.64],[.46,.83],[.15,.95],[0,1]];
+      const geometry=new T.LatheGeometry(profile.map(([r,y])=>new T.Vector2(r*radius,y*(part.height-bottom)*scale)),32);
+      mesh(stage,geometry,partPaint || winterRoof,
+        ((first[0]+opposite[0])*.5-centerX)*scale,bottom*scale,
+        ((first[1]+opposite[1])*.5-centerZ)*scale,1,1,depth/radius);
+      continue;
+    }
+    if(part.form==='upturnedRoof' && part.ring.length===4){
+      const rise=part.height-bottom;
+      const midX=part.ring.reduce((sum,point)=>sum+point[0],0)/4;
+      const midZ=part.ring.reduce((sum,point)=>sum+point[1],0)/4;
+      const edge=part.ring.flatMap(([x,z],index)=>{
+        const next=part.ring[(index+1)%4];
+        return [[x,z,rise*.23],[(x+next[0])*.5,(z+next[1])*.5,0]];
+      });
+      const bands=[[1,0,1],[.7,.21,.25],[.38,.64,0],[.13,1,0]];
+      const rings=bands.map(([inset,y,tip])=>edge.map(([x,z,lift])=>[
+        (lerp(midX,x,inset)-centerX)*scale,(bottom+y*rise+tip*lift)*scale,(lerp(midZ,z,inset)-centerZ)*scale
+      ]));
+      const vertices=[];
+      for(let tier=1;tier<rings.length;tier++){
+        const lower=rings[tier-1], upper=rings[tier];
+        for(let index=0;index<8;index++){
+          const next=(index+1)%8;
+          vertices.push(...lower[index],...upper[index],...lower[next],...lower[next],...upper[index],...upper[next]);
+        }
+      }
+      const peak=rings.at(-1);
+      for(let index=1;index<7;index++) vertices.push(...peak[0],...peak[index+1],...peak[index]);
+      const geometry=new T.BufferGeometry();
+      geometry.setAttribute('position',new T.Float32BufferAttribute(vertices,3));
+      geometry.computeVertexNormals();
+      mesh(stage,geometry,material(0x996529,{side:T.DoubleSide}),0,0,0);
+      continue;
+    }
+    if(part.form==='ellipsoid' && part.ring.length===4){
+      const [first,,opposite]=part.ring;
+      const width=Math.abs(first[0]-opposite[0]);
+      const depth=Math.abs(first[1]-opposite[1]);
+      if(width===0 || depth===0) continue;
+      const paint=Number.isInteger(part.color) && part.color>=0 && part.color<=0xffffff
+        ? material(part.color,{roughness:.52,emissive:part.color,emissiveIntensity:.22}) : stone;
+      mesh(stage,new T.SphereGeometry(.5,24,16),paint,
+        ((first[0]+opposite[0])*.5-centerX)*scale,(bottom+part.height)*scale*.5,
+        ((first[1]+opposite[1])*.5-centerZ)*scale,width*scale,(part.height-bottom)*scale,depth*scale);
+      continue;
+    }
+    if(part.form==='gable' && part.ring.length===4){
+      const [a,b,c,d]=part.ring.map(([x,z])=>[(x-centerX)*scale,bottom*scale,(z-centerZ)*scale]);
+      const ridge=(p,q)=>[(p[0]+q[0])*.5,part.height*scale,(p[2]+q[2])*.5];
+      const front=ridge(a,b), back=ridge(d,c);
+      const roof=new T.BufferGeometry();
+      roof.setAttribute('position',new T.Float32BufferAttribute([
+        ...a,...front,...d,...d,...front,...back,
+        ...front,...b,...back,...back,...b,...c,
+      ],3));
+      roof.computeVertexNormals();
+      mesh(stage,roof,material(part.color ?? 0x61676d,{side:T.DoubleSide}),0,0,0);
+      const ends=new T.BufferGeometry();
+      ends.setAttribute('position',new T.Float32BufferAttribute([...a,...b,...front,...c,...d,...back],3));
+      ends.computeVertexNormals();
+      mesh(stage,ends,material(part.wallColor ?? 0xa49691,{side:T.DoubleSide}),0,0,0);
+      continue;
+    }
+    if(part.form==='pyramid' && part.ring.length===4){
+      const base=part.ring.map(([x,z])=>new T.Vector3((x-centerX)*scale,bottom*scale,(z-centerZ)*scale));
+      const apex=base.reduce((sum,vertex)=>sum.add(vertex),new T.Vector3()).multiplyScalar(.25);
+      apex.y=part.height*scale;
+      if(new T.Triangle(base[0],base[1],base[2]).getNormal(new T.Vector3()).y>0) base.reverse();
+      const vertices=base.flatMap((vertex,index)=>[...base[(index+1)%4],...vertex,...apex]);
+      const geometry=new T.BufferGeometry();
+      geometry.setAttribute('position',new T.Float32BufferAttribute(vertices,3));
+      geometry.computeVertexNormals();
+      const paint=Number.isInteger(part.color) && part.color>=0 && part.color<=0xffffff
+        ? material(part.color,{roughness:.95}) : stone;
+      mesh(stage,geometry,paint,0,0,0);
+      continue;
+    }
     const shape=new T.Shape();
     part.ring.forEach(([x,z],i)=>{
       const px=(x-centerX)*scale, py=(centerZ-z)*scale;
@@ -344,19 +544,56 @@ function makeLandmark(scene,landmark) {
       else shape.lineTo(px,py);
     });
     shape.closePath();
-    const bottom=Number.isFinite(part.minHeight)?Math.max(0,Math.min(part.minHeight,part.height)):0;
-    if(part.height-bottom<.03) continue;
     const geometry=new T.ExtrudeGeometry(shape,{
       depth:(part.height-bottom)*scale,bevelEnabled:false,steps:1
     });
     geometry.rotateX(-Math.PI/2);
-    mesh(stage,geometry,[winterRoof,stone],0,bottom*scale,0);
+    mesh(stage,geometry,partPaint || [winterRoof,stone],0,bottom*scale,0);
   }
   if(!stage.children.length){
     stage.removeFromParent();
     winterRoof.dispose();
     stone.dispose();
     return null;
+  }
+  if(Array.isArray(landmark.braces)){
+    const braceGeometry=new T.CylinderGeometry(1,1,1,5);
+    const braceColor=Number.isInteger(landmark.braceColor) && landmark.braceColor>=0 && landmark.braceColor<=0xffffff
+      ? landmark.braceColor : 0xc7dbea;
+    const bracePaint=new T.MeshBasicMaterial({color:braceColor});
+    for(const brace of landmark.braces.slice(0,120)){
+      if(!Array.isArray(brace) || brace.length!==7 || !brace.every(Number.isFinite) || brace[6]<=0) continue;
+      const [x1,y1,z1,x2,y2,z2,radius]=brace;
+      const start=v((x1-centerX)*scale,y1*scale,(z1-centerZ)*scale);
+      const end=v((x2-centerX)*scale,y2*scale,(z2-centerZ)*scale);
+      const direction=end.clone().sub(start);
+      if(direction.lengthSq()===0) continue;
+      const center=start.clone().lerp(end,.5);
+      const beam=mesh(stage,braceGeometry,bracePaint,...center,radius*scale,direction.length(),radius*scale);
+      beam.quaternion.setFromUnitVectors(v(0,1,0),direction.normalize());
+    }
+  }
+  const clock=landmark.clock;
+  if(Number.isFinite(clock?.height) && Number.isFinite(clock?.diameter) && clock.diameter>0){
+    const radius=clock.diameter*scale/2;
+    const bezel=new T.CircleGeometry(radius*1.12,32);
+    const dial=new T.CircleGeometry(radius,32);
+    const brass=new T.MeshBasicMaterial({color:0x62411e});
+    const glass=new T.MeshBasicMaterial({color:0xffe1a4});
+    for(let side=0;side<4;side++){
+      const angle=side*Math.PI/2;
+      const face=new T.Group();
+      face.rotation.y=angle;
+      const faceOffset=Number.isFinite(clock.faceOffset)?clock.faceOffset*scale:undefined;
+      face.position.set(Math.sin(angle)*(faceOffset??width*.5),clock.height*scale,Math.cos(angle)*(faceOffset??depth*.5));
+      stage.add(face);
+      mesh(face,bezel,brass,0,0,.02);
+      mesh(face,dial,glass,0,0,.03);
+      const minuteHand=mesh(face,box,brass,radius*.31,radius*.3,.04,radius*.08,radius*.86,.015);
+      minuteHand.rotation.z=-Math.PI/4;
+      const hourHand=mesh(face,box,brass,-radius*.23,radius*.12,.04,radius*.1,radius*.52,.015);
+      hourHand.rotation.z=Math.PI/3;
+    }
   }
   const light=new T.PointLight(0xffbd80,190,44,1.70);
   light.position.set(-Math.max(4,width*.38),Math.max(3,elevation*.3),Math.max(5,depth*.7));
@@ -381,17 +618,28 @@ export function createFlight(host,signature,landmark) {
   moonlight.position.set(-28,55,-15);
   scene.add(moonlight);
   const random=seedRandom(92813);
-  makeTerrain(scene);
+  makeTerrain(scene,landmark?.setting==='water-crossing');
   mountainRidge(scene,-224,255,53,0x415775);
   mountainRidge(scene,-187,210,27,0x304969);
-  makeForest(scene,random);
+  const trees=forestTrees(random);
   const [roofX,roofY,roofZ]=makeVillage(scene,random);
   const landmarkShot=makeLandmark(scene,landmark);
+  const skylineShot=Boolean(landmarkShot && ['skyline','site-plan'].includes(landmark?.framing));
+  const towerShot=Boolean(landmarkShot && landmark?.framing==='tower');
+  const facadeShot=Boolean(landmarkShot && landmark?.framing==='facade');
+  const wideShot=skylineShot || Boolean(landmarkShot && landmark?.framing==='wide');
   if(landmarkShot){
-    const x=roofX-5, z=roofZ-24;
-    landmarkShot.position.set(x,height(x,z),z);
-    landmarkShot.scale.setScalar(.73);
+    const offset = Number.isFinite(landmark.offsetX) ? T.MathUtils.clamp(landmark.offsetX,-10,10) : 0;
+    const x=roofX+(facadeShot?-12:towerShot?1:-5)+offset, z=roofZ-(skylineShot?31:24)+(Number.isFinite(landmark.offsetZ)?T.MathUtils.clamp(landmark.offsetZ,-12,12):0);
+    landmarkShot.position.set(x,height(x,z)+(skylineShot?3:0),z);
+    const emphasis=Number.isFinite(landmark.sceneScale) ? T.MathUtils.clamp(landmark.sceneScale,.75,1.6) : 1;
+    landmarkShot.scale.setScalar((skylineShot?1:.73)*emphasis);
   }
+  if(landmarkShot && landmark.framing==='site-plan'){
+    const bounds=new T.Box3().setFromObject(landmarkShot);
+    makeForest(scene,trees.filter(([x,z,size]) =>
+      x+size<bounds.min.x || x-size>bounds.max.x || z+size<bounds.min.z || z-size>bounds.max.z));
+  } else makeForest(scene,trees);
   const {root:sleigh,deer}=makeSleigh(scene);
   const parcel=makeParcel(scene,signature);
   const snow=snowField(scene,random);
@@ -446,7 +694,8 @@ export function createFlight(host,signature,landmark) {
     });
     puffs.forEach((puff,i)=>{
       const age=(elapsed*.23+i/puffs.length)%1;
-      puff.position.set(roofX+age*2.25,roofY+age*5.5,roofZ+Math.sin(i*9+age*4)*age*.60);
+      const drift=towerShot && state.village ? -4 : facadeShot && state.village ? 4 : 2.25;
+      puff.position.set(roofX+age*drift,roofY+age*5.5,roofZ+Math.sin(i*9+age*4)*age*.60);
       puff.scale.setScalar(.25+age*2.45);
       puff.material.opacity=Math.sin(Math.PI*age)*.42;
     });
@@ -454,14 +703,18 @@ export function createFlight(host,signature,landmark) {
       const angle=landmarkShot ? .17+elapsed*.39 : (state.signal!==undefined ? (elapsed%13)*.44-1.65 : elapsed*.44-1.65);
       const progress=elapsed/6;
       const x=roofX+(landmarkShot?lerp(-9,6,progress):Math.cos(angle)*10);
-      const z=roofZ+(landmarkShot?lerp(1,-4,progress):Math.sin(angle)*12);
-      const heightAbove=roofY+2.3+Math.sin(angle*1.5)*.7;
+      const z=roofZ+(towerShot?lerp(6,3,progress):landmarkShot?lerp(1,-4,progress):Math.sin(angle)*12);
+      const heightAbove=roofY+(wideShot?1.3:2.3)+Math.sin(angle*1.5)*.7;
       sleigh.scale.setScalar(1);
       sleigh.position.set(x,heightAbove,z);
       sleigh.rotation.set(.045,landmarkShot?-1.25:Math.atan2(Math.sin(angle)*10,-Math.cos(angle)*12),-.24);
       const camAngle=landmarkShot ? 1.05+elapsed*.075 : angle-.39;
-      camera.position.set(roofX+Math.cos(camAngle)*19,roofY+3.75,roofZ+Math.sin(camAngle)*21);
-      if(landmarkShot) camera.lookAt(roofX+1,roofY+1.4,roofZ-7);
+      camera.position.set(roofX+Math.cos(camAngle)*19,roofY+(landmark?.framing==='site-plan'?24:wideShot?9:3.75),roofZ+Math.sin(camAngle)*21);
+      if(facadeShot){
+        camera.position.set(roofX+lerp(-5,2,Math.min(1,progress)),roofY+10,roofZ+24);
+        camera.lookAt(roofX-7,roofY+1.4,roofZ-12);
+      } else if(wideShot) camera.lookAt(roofX-1,roofY+1.4,roofZ-13);
+      else if(landmarkShot) camera.lookAt(roofX+1,roofY+1.4,roofZ-7);
       else camera.lookAt(x-Math.sin(angle)*2.2,heightAbove-1.6,z+Math.cos(angle)*2.2);
       parcel.visible=false;
     } else if(state.roof){

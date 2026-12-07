@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 33,
+    "geonames_id": "1811103",
+    "destination": "Foshan",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Zumiao Temple",
+    "landmark_lat": 23.03,
+    "landmark_lon": 113.11,
+    "map_id": "Q3081382",
+    "source": "https://en.wikivoyage.org/wiki/Foshan#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.21
+}

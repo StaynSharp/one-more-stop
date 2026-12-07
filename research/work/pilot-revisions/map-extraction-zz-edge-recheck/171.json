@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 171,
+    "geonames_id": "1788852",
+    "destination": "Xining",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Dongguan Mosque",
+    "landmark_lat": 36.615444,
+    "landmark_lon": 101.795381,
+    "map_id": "Q3091905",
+    "source": "https://en.wikivoyage.org/wiki/Xining#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 5,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.28
+}

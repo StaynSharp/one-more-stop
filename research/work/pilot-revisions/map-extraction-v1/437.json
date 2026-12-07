@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 437,
+    "geonames_id": "1803834",
+    "destination": "Liaocheng",
+    "country": "CN",
+    "form": "Tower",
+    "landmark": "Guangyue Tower",
+    "landmark_lat": 36.461,
+    "landmark_lon": 115.982,
+    "map_id": "Q10890316",
+    "source": "https://en.wikivoyage.org/wiki/Liaocheng#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.615
+}

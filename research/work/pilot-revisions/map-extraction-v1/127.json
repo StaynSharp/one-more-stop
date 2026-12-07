@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 127,
+    "geonames_id": "1692192",
+    "destination": "Quezon City",
+    "country": "PH",
+    "form": "Religious building",
+    "landmark": "Santo Domingo Church",
+    "landmark_lat": 14.6268,
+    "landmark_lon": 121.0101,
+    "map_id": "Q17198574",
+    "source": "https://en.wikivoyage.org/wiki/Quezon_City/West#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.302
+}

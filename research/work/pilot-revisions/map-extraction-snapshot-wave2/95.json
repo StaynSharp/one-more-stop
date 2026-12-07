@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 95,
+    "geonames_id": "12747063",
+    "destination": "New Territories",
+    "country": "HK",
+    "form": "Needs classification",
+    "landmark": "Yuen Yuen Institute",
+    "landmark_lat": 22.38333333,
+    "landmark_lon": 114.12277778,
+    "map_id": "Q2439778",
+    "source": "https://en.wikipedia.org/wiki/Yuen_Yuen_Institute",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.269
+}

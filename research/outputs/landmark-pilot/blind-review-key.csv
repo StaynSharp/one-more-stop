@@ -1,0 +1,11 @@
+scene,capture,destination,selected landmark,returned landmark,lookup status
+1,8.png,Istanbul,Sultanahmet Mosque,Süleymaniye Mosque,incorrect landmark returned
+2,35.png,New York City,Empire State Building,Empire State Building,candidate identity matches; geometry unverified
+3,202.png,Paris,Eiffel Tower,Notre-Dame de Paris,incorrect landmark returned
+4,182.png,Rome,Colosseum,"San Clemente, Rome",incorrect landmark returned
+5,44.png,Hong Kong,Bank of China Tower,Bank of China Tower,candidate identity matches; geometry unverified
+6,25.png,Tokyo,Tokyo Tower,Akasaka Palace,incorrect landmark returned
+7,701.png,San Francisco,Golden Gate Bridge,Asian Art Museum (San Francisco),incorrect landmark returned
+8,62.png,Sydney,Sydney Opera House,4th Floor Bridge and Opera House View,incorrect landmark returned
+9,21.png,Moscow,Saint Basil’s Cathedral,Terem Palace,incorrect landmark returned
+10,141.png,Toronto,CN Tower,Toronto City Hall,incorrect landmark returned

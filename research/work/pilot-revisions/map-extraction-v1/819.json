@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 819,
+    "geonames_id": "2033196",
+    "destination": "Zhangjiakou",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Dajing Gate",
+    "landmark_lat": 40.843126,
+    "landmark_lon": 114.887257,
+    "map_id": "",
+    "source": "https://en.wikipedia.org/wiki/Dajingmen",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.199
+}

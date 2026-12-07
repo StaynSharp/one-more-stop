@@ -1,0 +1,169 @@
+{
+  "city": {
+    "rank": 68,
+    "geonames_id": "361058",
+    "destination": "Alexandria",
+    "country": "EG",
+    "form": "Needs classification",
+    "landmark": "Bibliotheca Alexandrina",
+    "landmark_lat": 31.20888889,
+    "landmark_lon": 29.90916667,
+    "map_id": "Q501851",
+    "source": "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Bibliotheca Alexandrina",
+    "parts": [
+      {
+        "ring": [
+          [
+            36.8,
+            82.8
+          ],
+          [
+            -66.2,
+            -7
+          ],
+          [
+            -60.6,
+            -23.9
+          ],
+          [
+            -52.4,
+            -38.2
+          ],
+          [
+            -43.8,
+            -47.8
+          ],
+          [
+            -34.6,
+            -55.5
+          ],
+          [
+            -25.9,
+            -60.6
+          ],
+          [
+            -17.7,
+            -64.2
+          ],
+          [
+            -6.5,
+            -68.3
+          ],
+          [
+            7.3,
+            -69.8
+          ],
+          [
+            15.4,
+            -69.8
+          ],
+          [
+            25.1,
+            -68.8
+          ],
+          [
+            38.9,
+            -64.7
+          ],
+          [
+            52.7,
+            -58
+          ],
+          [
+            64.4,
+            -48.9
+          ],
+          [
+            72.1,
+            -40.7
+          ],
+          [
+            79.2,
+            -29.5
+          ],
+          [
+            84.3,
+            -19.3
+          ],
+          [
+            86.8,
+            -10.6
+          ],
+          [
+            89.4,
+            3.7
+          ],
+          [
+            88.9,
+            18
+          ],
+          [
+            86.3,
+            29.7
+          ],
+          [
+            81.7,
+            42.5
+          ],
+          [
+            73.1,
+            56.2
+          ],
+          [
+            66.4,
+            63.9
+          ],
+          [
+            58.8,
+            70.5
+          ],
+          [
+            49.1,
+            77.1
+          ]
+        ],
+        "height": 41,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            36.8,
+            82.8
+          ],
+          [
+            25.6,
+            84.3
+          ],
+          [
+            11.3,
+            84.3
+          ],
+          [
+            -2.9,
+            82.8
+          ],
+          [
+            -14.7,
+            78.7
+          ],
+          [
+            4.7,
+            54.7
+          ]
+        ],
+        "height": 41,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/312089/299092"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 1.078
+}

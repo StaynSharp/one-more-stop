@@ -1,0 +1,2 @@
+geonames_id,destination,landmark,map_id,source,phone_still,phone_clip,prior_still,revision,terra_landmark,terra_city,terra_confidence,main_issue,status
+2538475,Rabat,Hassan Tower,Q579331,https://www.archnet.org/sites/2557?media_content_id=132148,285.png,285.mp4,../map-extraction-reprovenance/285.png,"Recreated the square 44 m minaret, stylized facade panels and a sample of the ruined column field",Unknown,Unknown,Low,Terra saw a generic rectangular tower. The facade ornament reads as slots and the columns are largely hidden behind roofs.,Hold after blind geometry screening

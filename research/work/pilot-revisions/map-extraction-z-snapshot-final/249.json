@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 249,
+    "geonames_id": "316541",
+    "destination": "Diyarbakır",
+    "country": "TR",
+    "form": "Religious building",
+    "landmark": "St. Giragos Armenian Church",
+    "landmark_lat": 37.91083333,
+    "landmark_lon": 40.23888889,
+    "map_id": "Q1532943",
+    "source": "https://en.wikipedia.org/wiki/St._Giragos_Armenian_Church",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 19,
+    "usableParts": 7,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.329
+}

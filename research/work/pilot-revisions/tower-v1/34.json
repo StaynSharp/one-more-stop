@@ -1,0 +1,12 @@
+{
+  "model": {
+    "label":"Elizabeth Tower (Big Ben)", "source":"procedural", "wikidata":"Q38106",
+    "reference":"https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/",
+    "clock":{"height":55,"diameter":7},
+    "parts":[
+      {"ring":[[-6,-6],[6,-6],[6,6],[-6,6]],"height":64},
+      {"ring":[[-5,-5],[5,-5],[5,5],[-5,5]],"minHeight":64,"height":75},
+      {"form":"pyramid","ring":[[-5.8,-5.8],[5.8,-5.8],[5.8,5.8],[-5.8,5.8]],"minHeight":75,"height":96,"color":4474952}
+    ]
+  }
+}

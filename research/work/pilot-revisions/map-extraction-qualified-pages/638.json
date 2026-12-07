@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 638,
+    "geonames_id": "931755",
+    "destination": "Blantyre",
+    "country": "MW",
+    "form": "Religious building",
+    "landmark": "St Michael and All Angels Church",
+    "landmark_lat": -15.78408611,
+    "landmark_lon": 35.02070556,
+    "map_id": "Q7594852",
+    "source": "https://en.wikipedia.org/?curid=25904077",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.503
+}

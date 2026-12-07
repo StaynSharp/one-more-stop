@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 742,
+    "geonames_id": "425378",
+    "destination": "Bujumbura",
+    "country": "BI",
+    "form": "Religious building",
+    "landmark": "Regina Mundi Cathedral",
+    "landmark_lat": -3.3919,
+    "landmark_lon": 29.3637,
+    "map_id": "Q16964613",
+    "source": "https://en.wikipedia.org/?curid=50512980",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.624
+}

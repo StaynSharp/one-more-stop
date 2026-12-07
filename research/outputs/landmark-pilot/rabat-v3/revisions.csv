@@ -1,0 +1,2 @@
+geonames_id,destination,landmark,map_id,source,phone_still,phone_clip,prior_still,revision,terra_landmark,terra_city,terra_confidence,main_issue,status
+2538475,Rabat,Hassan Tower,Q579331,https://www.archnet.org/sites/2557?media_content_id=132148,285.png,285.mp4,../rabat-v1/285.png,Moved the simplified courtyard column sample closer and compressed the layout to fit the clearing,Unknown,Unknown,Low,"A few more columns are visible, but Terra still saw a plain tower with narrow openings. The courtyard pattern and facade ornament do not read.",Hold after blind geometry screening

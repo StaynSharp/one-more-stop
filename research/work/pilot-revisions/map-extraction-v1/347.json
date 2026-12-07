@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 347,
+    "geonames_id": "308464",
+    "destination": "Kayseri",
+    "country": "TR",
+    "form": "Arena",
+    "landmark": "Kadir Has Stadium",
+    "landmark_lat": 38.73722222,
+    "landmark_lon": 35.42305556,
+    "map_id": "Q1493501",
+    "source": "https://en.wikipedia.org/wiki/Kadir_Has_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.435
+}

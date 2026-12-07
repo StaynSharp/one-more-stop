@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 546,
+    "geonames_id": "1258980",
+    "destination": "Raipur",
+    "country": "IN",
+    "form": "Museum",
+    "landmark": "Mahant Ghasi Memorial Museum",
+    "landmark_lat": 21.244113,
+    "landmark_lon": 81.644262,
+    "map_id": "",
+    "source": "https://raipur.gov.in/en/places-to-visit/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 5,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.148
+}

@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 652,
+    "geonames_id": "2035265",
+    "destination": "Qiqihar",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Qiqihar Railway Station",
+    "landmark_lat": 47.33722222,
+    "landmark_lon": 123.98833333,
+    "map_id": "Q6648055",
+    "source": "https://en.wikipedia.org/?curid=45068140",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.312
+}

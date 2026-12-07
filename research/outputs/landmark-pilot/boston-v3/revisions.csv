@@ -1,0 +1,2 @@
+geonames_id,destination,landmark,map_id,source,phone_still,phone_clip,prior_still,revision,terra_landmark,terra_city,terra_confidence,main_issue,status
+4930956,Boston,Old State House,Q1320533,https://revolutionaryspaces.org/explore/old-state-house/,874.png,874.mp4,../boston-v2/874.png,Added simplified facade ornament shapes and a steeple cornice,Unknown,Unknown,High,Terra read the simplified ornaments as rendering artifacts.,Hold after blind geometry screening

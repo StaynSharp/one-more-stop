@@ -1,0 +1,147 @@
+{
+  "city": {
+    "rank": 91,
+    "geonames_id": "108410",
+    "destination": "Riyadh",
+    "country": "SA",
+    "form": "Needs classification",
+    "landmark": "Kingdom Centre",
+    "landmark_lat": 24.7113,
+    "landmark_lon": 46.6744,
+    "map_id": "Q656743",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_Centre",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Kingdom Centre",
+    "parts": [
+      {
+        "ring": [
+          [
+            -22.1,
+            20.5
+          ],
+          [
+            -30.8,
+            18.8
+          ],
+          [
+            -37.8,
+            5.8
+          ],
+          [
+            -35.6,
+            -0.7
+          ],
+          [
+            -31.3,
+            -7.2
+          ],
+          [
+            -25.4,
+            -14.2
+          ],
+          [
+            -15.1,
+            -21.8
+          ],
+          [
+            -1,
+            -28.9
+          ],
+          [
+            14.7,
+            -31.6
+          ],
+          [
+            29.4,
+            -30.5
+          ],
+          [
+            33.2,
+            -29.4
+          ],
+          [
+            39.7,
+            -16.4
+          ],
+          [
+            37,
+            -8.8
+          ],
+          [
+            27.2,
+            3.7
+          ],
+          [
+            16.9,
+            11.2
+          ],
+          [
+            9.3,
+            15.6
+          ],
+          [
+            -0.4,
+            18.8
+          ],
+          [
+            -12.3,
+            21
+          ]
+        ],
+        "height": 205,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -37.8,
+            5.8
+          ],
+          [
+            -36.2,
+            2
+          ],
+          [
+            -27,
+            19.4
+          ],
+          [
+            -30.8,
+            18.8
+          ]
+        ],
+        "height": 302,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            39.7,
+            -16.4
+          ],
+          [
+            38.6,
+            -12.6
+          ],
+          [
+            29.4,
+            -30.5
+          ],
+          [
+            33.2,
+            -29.4
+          ]
+        ],
+        "height": 302,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/247113/466744"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.503
+}

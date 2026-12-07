@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 768,
+    "geonames_id": "1721080",
+    "destination": "Cagayan de Oro",
+    "country": "PH",
+    "form": "Religious building",
+    "landmark": "Saint Augustine Metropolitan Cathedral",
+    "landmark_lat": 8.474795,
+    "landmark_lon": 124.641475,
+    "map_id": "Q19894354",
+    "source": "https://en.wikipedia.org/wiki/Saint_Augustine_Metropolitan_Cathedral_(Cagayan_de_Oro)",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 20,
+    "usableParts": 13,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.16
+}

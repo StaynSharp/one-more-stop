@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 566,
+    "geonames_id": "7576887",
+    "destination": "Hezhou",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Hezhou Museum",
+    "landmark_lat": 24.41337,
+    "landmark_lon": 111.54484,
+    "map_id": "",
+    "source": "https://www.ccgp.gov.cn/cggg/dfgg/gzgg/202606/t20260612_26742169.htm",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.497
+}

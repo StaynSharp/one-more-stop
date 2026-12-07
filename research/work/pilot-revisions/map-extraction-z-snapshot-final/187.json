@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 187,
+    "geonames_id": "1799722",
+    "destination": "Nantong",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Nantong Museum",
+    "landmark_lat": 32.013218,
+    "landmark_lon": 120.864809,
+    "map_id": "Q3329740",
+    "source": "https://en.wikipedia.org/wiki/Nantong_Museum",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 8,
+    "usableParts": 6,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.042
+}

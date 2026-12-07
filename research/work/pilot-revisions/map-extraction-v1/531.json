@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 531,
+    "geonames_id": "2322911",
+    "destination": "Sokoto",
+    "country": "NG",
+    "form": "Palace",
+    "landmark": "Palace of Sultan of Sokoto",
+    "landmark_lat": 13.0669,
+    "landmark_lon": 5.2485,
+    "map_id": "",
+    "source": "https://www.nigerianheritage.ng/tour-detail.php?id=297",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.56
+}

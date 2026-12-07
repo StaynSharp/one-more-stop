@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 273,
+    "geonames_id": "1720151",
+    "destination": "Caloocan",
+    "country": "PH",
+    "form": "Religious building",
+    "landmark": "San Roque Cathedral",
+    "landmark_lat": 14.65132,
+    "landmark_lon": 120.97281,
+    "map_id": "",
+    "source": "https://caloocancity.gov.ph/tourist-destination-and-social-venues/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.311
+}

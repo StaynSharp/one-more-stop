@@ -1,0 +1,146 @@
+{
+  "city": {
+    "rank": 325,
+    "geonames_id": "2673730",
+    "destination": "Stockholm",
+    "country": "SE",
+    "form": "Palace",
+    "landmark": "Royal Palace",
+    "landmark_lat": 59.32688,
+    "landmark_lon": 18.07028,
+    "map_id": "Q750444",
+    "source": "https://en.wikivoyage.org/wiki/Stockholm/Gamla_stan#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Royal Palace",
+    "parts": [
+      {
+        "ring": [
+          [
+            -8.6,
+            10.7
+          ],
+          [
+            -33,
+            25.9
+          ],
+          [
+            -41.2,
+            12.5
+          ],
+          [
+            -0.4,
+            -12.4
+          ],
+          [
+            10.5,
+            5.2
+          ],
+          [
+            0.8,
+            10.7
+          ],
+          [
+            -1.6,
+            6.5
+          ]
+        ],
+        "height": 23,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            10.5,
+            5.2
+          ],
+          [
+            -1.3,
+            -13.6
+          ],
+          [
+            47.4,
+            -43.1
+          ],
+          [
+            96.7,
+            -74.2
+          ],
+          [
+            160.6,
+            30.2
+          ],
+          [
+            62.3,
+            90.1
+          ],
+          [
+            50.1,
+            69.7
+          ]
+        ],
+        "height": 39,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -15,
+            -20
+          ],
+          [
+            -7.7,
+            -8.2
+          ],
+          [
+            -41.2,
+            12.5
+          ],
+          [
+            -48.5,
+            0.7
+          ]
+        ],
+        "height": 8,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -2.2,
+            -34.3
+          ],
+          [
+            7.2,
+            -18.8
+          ],
+          [
+            -1.3,
+            -13.6
+          ],
+          [
+            -0.4,
+            -12.4
+          ],
+          [
+            -7.7,
+            -8.2
+          ],
+          [
+            -18.1,
+            -24.6
+          ]
+        ],
+        "height": 8,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/593269/180703"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.241
+}

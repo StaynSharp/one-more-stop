@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 70,
+    "geonames_id": "2335204",
+    "destination": "Kano",
+    "country": "NG",
+    "form": "Palace",
+    "landmark": "Emir's Palace",
+    "landmark_lat": 11.99008,
+    "landmark_lon": 8.52075,
+    "map_id": "Q16736187",
+    "source": "https://en.wikivoyage.org/wiki/Kano#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 1.05
+}

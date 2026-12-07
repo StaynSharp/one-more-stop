@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 138,
+    "geonames_id": "1786657",
+    "destination": "Yinchuan",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Chengtian Temple Pagoda",
+    "landmark_lat": 38.463056,
+    "landmark_lon": 106.265278,
+    "map_id": "Q2046238",
+    "source": "https://en.wikivoyage.org/wiki/Yinchuan#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 10,
+    "minimumHeight": 6,
+    "nearPinParts": 2
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.527
+}

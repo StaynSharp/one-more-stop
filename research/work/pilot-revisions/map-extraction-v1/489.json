@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 489,
+    "geonames_id": "202061",
+    "destination": "Kigali",
+    "country": "RW",
+    "form": "Arena",
+    "landmark": "Amahoro Stadium",
+    "landmark_lat": -1.95502778,
+    "landmark_lon": 30.11422222,
+    "map_id": "Q2749637",
+    "source": "https://www.minisports.gov.rw/sports-infrastructure",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.962
+}

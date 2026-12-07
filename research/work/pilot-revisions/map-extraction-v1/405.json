@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 405,
+    "geonames_id": "1790587",
+    "destination": "Xiangyang",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Guangde Temple",
+    "landmark_lat": 32.010556,
+    "landmark_lon": 112.035556,
+    "map_id": "Q476545",
+    "source": "https://wlt.hubei.gov.cn/bmdt/mtjj/202411/t20241111_5408533.shtml",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.491
+}

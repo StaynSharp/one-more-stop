@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 417,
+    "geonames_id": "1788046",
+    "destination": "Xuchang",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Wenfeng Pagoda",
+    "landmark_lat": 34.01845641074394,
+    "landmark_lon": 113.83189507795906,
+    "map_id": "",
+    "source": "https://www.xuchang.gov.cn/zjxc/005010/20220513/17ee311f-c964-47f3-be10-95c9075c8e33.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.196
+}

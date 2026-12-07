@@ -1,0 +1,130 @@
+{
+  "city": {
+    "rank": 596,
+    "geonames_id": "1717512",
+    "destination": "Cebu City",
+    "country": "PH",
+    "form": "Needs classification",
+    "landmark": "Magellan’s Cross Pavilion",
+    "landmark_lat": 10.293544,
+    "landmark_lon": 123.901953,
+    "map_id": "Q107462441",
+    "source": "https://en.wikipedia.org/?curid=1834206",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Magellan’s Cross Pavilion",
+    "parts": [
+      {
+        "ring": [
+          [
+            33.4,
+            -19.9
+          ],
+          [
+            28.7,
+            -5.8
+          ],
+          [
+            7.6,
+            -13.5
+          ],
+          [
+            12.9,
+            -27
+          ]
+        ],
+        "height": 8,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            7,
+            -2.9
+          ],
+          [
+            5.8,
+            1.2
+          ],
+          [
+            1.1,
+            3.5
+          ],
+          [
+            -4.2,
+            1.8
+          ],
+          [
+            -5.9,
+            -2.9
+          ],
+          [
+            -4.2,
+            -7
+          ],
+          [
+            0.5,
+            -9.4
+          ],
+          [
+            5.2,
+            -7.6
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            4.1,
+            -30.5
+          ],
+          [
+            12.9,
+            -27
+          ],
+          [
+            7.6,
+            -13.5
+          ],
+          [
+            -1.2,
+            -16.4
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            28.7,
+            -5.8
+          ],
+          [
+            33.4,
+            -19.9
+          ],
+          [
+            43.4,
+            -16.4
+          ],
+          [
+            38.7,
+            -2.3
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/102935/1239020"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.315
+}

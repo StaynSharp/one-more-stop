@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 397,
+    "geonames_id": "1801180",
+    "destination": "Maoming",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Maoming City Museum",
+    "landmark_lat": 21.6692815391,
+    "landmark_lon": 110.9141561073,
+    "map_id": "",
+    "source": "https://whly.gd.gov.cn/attachment/0/580/580061/4710888.pdf",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 5,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.957
+}

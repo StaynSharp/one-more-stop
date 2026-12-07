@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 105,
+    "geonames_id": "1799397",
+    "destination": "Ningbo",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Tianyi Ge",
+    "landmark_lat": 29.872643,
+    "landmark_lon": 121.535506,
+    "map_id": "Q2066117",
+    "source": "https://en.wikipedia.org/wiki/Tianyi_Ge",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.451
+}

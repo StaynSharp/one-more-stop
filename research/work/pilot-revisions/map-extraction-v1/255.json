@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 255,
+    "geonames_id": "1633070",
+    "destination": "Palembang",
+    "country": "ID",
+    "form": "Bridge",
+    "landmark": "Ampera Bridge",
+    "landmark_lat": -2.9917,
+    "landmark_lon": 104.7635,
+    "map_id": "Q643147",
+    "source": "https://en.wikipedia.org/wiki/Ampera_Bridge",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.242
+}

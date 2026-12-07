@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 992,
+    "geonames_id": "347497",
+    "destination": "Tanta",
+    "country": "EG",
+    "form": "Religious building",
+    "landmark": "Ahmad Al-Badawi Mosque",
+    "landmark_lat": 30.783611,
+    "landmark_lon": 30.998889,
+    "map_id": "Q4117456",
+    "source": "https://sis.gov.eg/en/egypt/tourism/religious-tourism/ahmad-al-badawi-mosque/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 9,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.498
+}

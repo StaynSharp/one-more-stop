@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 10,
+    "geonames_id": "1566083",
+    "destination": "Ho Chi Minh City",
+    "country": "VN",
+    "form": "Palace",
+    "landmark": "Independence Palace",
+    "landmark_lat": 10.7771,
+    "landmark_lon": 106.69551,
+    "map_id": "Q933384",
+    "source": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.597
+}

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 193,
+    "geonames_id": "909137",
+    "destination": "Lusaka",
+    "country": "ZM",
+    "form": "Museum",
+    "landmark": "Lusaka National Museum",
+    "landmark_lat": -15.422,
+    "landmark_lon": 28.2913,
+    "map_id": "Q3267774",
+    "source": "https://en.wikipedia.org/wiki/Lusaka_National_Museum",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 19,
+    "usableParts": 4,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.904
+}

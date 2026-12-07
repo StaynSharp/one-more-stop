@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 159,
+    "geonames_id": "1791388",
+    "destination": "Wenzhou",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Wenzhou World Trade Center",
+    "landmark_lat": 28.006896,
+    "landmark_lon": 120.664993,
+    "map_id": "Q713832",
+    "source": "https://en.wikipedia.org/wiki/Wenzhou_World_Trade_Center",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 14,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.496
+}

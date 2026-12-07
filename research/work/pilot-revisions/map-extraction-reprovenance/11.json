@@ -1,0 +1,108 @@
+{
+  "city": {
+    "rank": 11,
+    "geonames_id": "1792947",
+    "destination": "Tianjin",
+    "country": "CN",
+    "form": "Tower",
+    "landmark": "Tianjin Radio and Television Tower",
+    "landmark_lat": 39.09194444,
+    "landmark_lon": 117.175,
+    "map_id": "Q1353260",
+    "source": "https://en.wikipedia.org/?curid=549078",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Tianjin Radio and Television Tower",
+    "parts": [
+      {
+        "ring": [
+          [
+            14.7,
+            6.9
+          ],
+          [
+            14.3,
+            1.8
+          ],
+          [
+            15.2,
+            -3.3
+          ],
+          [
+            18,
+            -7.5
+          ],
+          [
+            22.1,
+            -10.3
+          ],
+          [
+            26.8,
+            -12.1
+          ],
+          [
+            31.9,
+            -12.1
+          ],
+          [
+            36.5,
+            -10.3
+          ],
+          [
+            40.2,
+            -7.5
+          ],
+          [
+            43,
+            -3.3
+          ],
+          [
+            44.4,
+            1.8
+          ],
+          [
+            43.9,
+            6.4
+          ],
+          [
+            42.1,
+            11
+          ],
+          [
+            38.8,
+            14.7
+          ],
+          [
+            34.2,
+            17
+          ],
+          [
+            29.6,
+            18
+          ],
+          [
+            24.5,
+            17
+          ],
+          [
+            19.8,
+            14.7
+          ],
+          [
+            16.6,
+            11.5
+          ]
+        ],
+        "height": 415,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/390919/1171750"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.235
+}

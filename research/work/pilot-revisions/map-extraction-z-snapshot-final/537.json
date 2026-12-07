@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 537,
+    "geonames_id": "2255414",
+    "destination": "Pointe-Noire",
+    "country": "CG",
+    "form": "Religious building",
+    "landmark": "St. Peter the Apostle Cathedral, Pointe-Noire",
+    "landmark_lat": -4.8025,
+    "landmark_lon": 11.8733,
+    "map_id": "Q21484147",
+    "source": "https://www.vaticannews.va/fr/eglise/news/2024-06/congo-brazzaville-des-etats-generaux-pour-la-redynamisation-de.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 7,
+    "usableParts": 58,
+    "minimumHeight": 6,
+    "nearPinParts": 5
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 3.286
+}

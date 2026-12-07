@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 38,
+    "geonames_id": "1805753",
+    "destination": "Jinan",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Shandong Museum",
+    "landmark_lat": 36.657744,
+    "landmark_lon": 117.089675,
+    "map_id": "Q4132844",
+    "source": "https://en.wikivoyage.org/wiki/Jinan#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 1.738
+}

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 611,
+    "geonames_id": "1859307",
+    "destination": "Kitakyushu",
+    "country": "JP",
+    "form": "Fortification",
+    "landmark": "Kokura Castle",
+    "landmark_lat": 33.883,
+    "landmark_lon": 130.883,
+    "map_id": "Q581644",
+    "source": "https://en.wikipedia.org/wiki/Kokura_Castle",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 25,
+    "usableParts": 41,
+    "minimumHeight": 6,
+    "nearPinParts": 3
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 3.157
+}

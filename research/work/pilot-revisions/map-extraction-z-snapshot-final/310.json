@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 310,
+    "geonames_id": "1784853",
+    "destination": "Zhaoqing",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Mei'an Temple",
+    "landmark_lat": 23.05306,
+    "landmark_lon": 112.44222,
+    "map_id": "Q1917645",
+    "source": "https://en.wikivoyage.org/wiki/Zhaoqing#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 7,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.049
+}

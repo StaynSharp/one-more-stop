@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 112,
+    "geonames_id": "2036892",
+    "destination": "Hohhot",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Da Zhao Temple",
+    "landmark_lat": 40.798769,
+    "landmark_lon": 111.647916,
+    "map_id": "Q1179294",
+    "source": "https://en.wikivoyage.org/wiki/Hohhot#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.41
+}

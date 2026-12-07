@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 161,
+    "geonames_id": "2253354",
+    "destination": "Dakar",
+    "country": "SN",
+    "form": "Monument",
+    "landmark": "African Renaissance Monument",
+    "landmark_lat": 14.722155,
+    "landmark_lon": -17.494938,
+    "map_id": "Q470763",
+    "source": "https://en.wikivoyage.org/wiki/Dakar#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 17,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.777
+}

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 335,
+    "geonames_id": "3439389",
+    "destination": "Asunción",
+    "country": "PY",
+    "form": "Arena",
+    "landmark": "Estadio Osvaldo Domínguez Dibb",
+    "landmark_lat": -25.29138889,
+    "landmark_lon": -57.60861111,
+    "map_id": "Q1369355",
+    "source": "https://en.wikipedia.org/wiki/Estadio_Osvaldo_Dom%C3%ADnguez_Dibb",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 12,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.124
+}

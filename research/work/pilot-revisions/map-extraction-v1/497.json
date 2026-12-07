@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 497,
+    "geonames_id": "1783633",
+    "destination": "Zoucheng",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Temple and Mansion of Mencius",
+    "landmark_lat": 35.389367,
+    "landmark_lon": 116.968433,
+    "map_id": "",
+    "source": "https://whlyj.jining.gov.cn/art/2025/6/12/art_70690_2706008.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.22
+}

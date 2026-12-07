@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 122,
+    "geonames_id": "1871859",
+    "destination": "Pyongyang",
+    "country": "KP",
+    "form": "Arena",
+    "landmark": "Rungrado 1st of May Stadium",
+    "landmark_lat": 39.049575,
+    "landmark_lon": 125.775219,
+    "map_id": "Q211618",
+    "source": "https://en.wikivoyage.org/wiki/Pyongyang#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.428
+}

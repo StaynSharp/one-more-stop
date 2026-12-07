@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 707,
+    "geonames_id": "217831",
+    "destination": "Bukavu",
+    "country": "CD",
+    "form": "Religious building",
+    "landmark": "Our Lady of Peace Cathedral",
+    "landmark_lat": -2.501924,
+    "landmark_lon": 28.859511,
+    "map_id": "Q2560377",
+    "source": "https://en.wikipedia.org/wiki/Our_Lady_of_Peace_Cathedral,_Bukavu",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 7,
+    "usableParts": 6,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.173
+}

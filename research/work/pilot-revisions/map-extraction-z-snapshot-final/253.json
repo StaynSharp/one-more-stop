@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 253,
+    "geonames_id": "1799629",
+    "destination": "Nanyang",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Nanyang Museum",
+    "landmark_lat": 32.994951,
+    "landmark_lon": 112.595627,
+    "map_id": "Q124310673",
+    "source": "https://en.wikivoyage.org/wiki/Nanyang#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.666
+}

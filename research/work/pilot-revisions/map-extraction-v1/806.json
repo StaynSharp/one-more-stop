@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 806,
+    "geonames_id": "482283",
+    "destination": "Tolyatti",
+    "country": "RU",
+    "form": "Religious building",
+    "landmark": "Transfiguration Cathedral",
+    "landmark_lat": 53.521011,
+    "landmark_lon": 49.278014,
+    "map_id": "Q1336613",
+    "source": "https://en.wikipedia.org/wiki/Transfiguration_Cathedral,_Tolyatti",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.206
+}

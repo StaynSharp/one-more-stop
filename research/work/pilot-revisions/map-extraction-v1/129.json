@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 129,
+    "geonames_id": "1807681",
+    "destination": "Huainan",
+    "country": "CN",
+    "form": "Arena",
+    "landmark": "Huainan Sports Stadium",
+    "landmark_lat": 32.56861111,
+    "landmark_lon": 117.00916667,
+    "map_id": "Q5925141",
+    "source": "https://en.wikipedia.org/wiki/Huainan_Sports_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.279
+}

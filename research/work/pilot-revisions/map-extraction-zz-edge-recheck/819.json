@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 819,
+    "geonames_id": "2033196",
+    "destination": "Zhangjiakou",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Dajing Gate",
+    "landmark_lat": 40.843126,
+    "landmark_lon": 114.887257,
+    "map_id": "",
+    "source": "https://en.wikipedia.org/wiki/Dajingmen",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 3,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.354
+}

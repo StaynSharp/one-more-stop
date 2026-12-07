@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 299,
+    "geonames_id": "1701668",
+    "destination": "Manila",
+    "country": "PH",
+    "form": "Palace",
+    "landmark": "Malacañang Palace",
+    "landmark_lat": 14.593857,
+    "landmark_lon": 120.994524,
+    "map_id": "Q942688",
+    "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/malacanang-palace-declaration-marker/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 108,
+    "usableParts": 3,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 4.344
+}

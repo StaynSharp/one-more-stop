@@ -1,0 +1,47 @@
+{
+  "city": {
+    "rank": 794,
+    "geonames_id": "1713022",
+    "destination": "General Santos",
+    "country": "PH",
+    "form": "Museum",
+    "landmark": "Gen. Paulino Santos Museum",
+    "landmark_lat": 6.1166,
+    "landmark_lon": 125.17136,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/General_Santos#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Gen. Paulino Santos Museum",
+    "parts": [
+      {
+        "ring": [
+          [
+            -59.1,
+            -14.9
+          ],
+          [
+            -0.4,
+            -14.9
+          ],
+          [
+            -0.4,
+            13.5
+          ],
+          [
+            -59.7,
+            13.5
+          ]
+        ],
+        "height": 15,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/61166/1251714"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.237
+}

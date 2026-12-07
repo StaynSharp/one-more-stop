@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 691,
+    "geonames_id": "1651944",
+    "destination": "Vientiane",
+    "country": "LA",
+    "form": "Needs classification",
+    "landmark": "Pha That Luang",
+    "landmark_lat": 17.97616667,
+    "landmark_lon": 102.63425,
+    "map_id": "Q1059720",
+    "source": "https://en.wikipedia.org/?curid=1984000",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.272
+}

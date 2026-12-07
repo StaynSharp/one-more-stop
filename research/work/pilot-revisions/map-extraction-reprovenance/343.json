@@ -1,0 +1,210 @@
+{
+  "city": {
+    "rank": 343,
+    "geonames_id": "1857910",
+    "destination": "Kyoto",
+    "country": "JP",
+    "form": "Religious building",
+    "landmark": "Kinkaku-ji Temple",
+    "landmark_lat": 35.0395,
+    "landmark_lon": 135.7285,
+    "map_id": "Q270983",
+    "source": "https://en.wikivoyage.org/wiki/Kyoto/North#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Kinkaku-ji Temple",
+    "parts": [
+      {
+        "ring": [
+          [
+            -8.9,
+            3.7
+          ],
+          [
+            -8.9,
+            -6
+          ],
+          [
+            1.3,
+            -6
+          ],
+          [
+            0.9,
+            4.2
+          ]
+        ],
+        "height": 12,
+        "minHeight": 10
+      },
+      {
+        "ring": [
+          [
+            -8.9,
+            3.7
+          ],
+          [
+            -8.4,
+            -6
+          ],
+          [
+            0.9,
+            -5.5
+          ],
+          [
+            0.4,
+            3.7
+          ]
+        ],
+        "height": 10,
+        "minHeight": 9
+      },
+      {
+        "ring": [
+          [
+            4.8,
+            -7.5
+          ],
+          [
+            3.3,
+            5.7
+          ],
+          [
+            -12.8,
+            5.2
+          ],
+          [
+            -11.8,
+            -8.5
+          ]
+        ],
+        "height": 8,
+        "minHeight": 6
+      },
+      {
+        "ring": [
+          [
+            4.3,
+            -7
+          ],
+          [
+            3.3,
+            5.7
+          ],
+          [
+            -12.3,
+            4.7
+          ],
+          [
+            -11.4,
+            -8
+          ]
+        ],
+        "height": 6,
+        "minHeight": 5
+      },
+      {
+        "ring": [
+          [
+            1.8,
+            -6.5
+          ],
+          [
+            1.3,
+            4.7
+          ],
+          [
+            -9.9,
+            4.2
+          ],
+          [
+            -9.4,
+            -7
+          ]
+        ],
+        "height": 4,
+        "minHeight": 3
+      },
+      {
+        "ring": [
+          [
+            -9.4,
+            -6.5
+          ],
+          [
+            1.3,
+            -6
+          ],
+          [
+            0.9,
+            4.2
+          ],
+          [
+            -9.9,
+            3.7
+          ]
+        ],
+        "height": 3,
+        "minHeight": 2
+      },
+      {
+        "ring": [
+          [
+            -8.9,
+            -6.5
+          ],
+          [
+            1.3,
+            -6
+          ],
+          [
+            0.9,
+            4.2
+          ],
+          [
+            -9.4,
+            3.7
+          ]
+        ],
+        "height": 3,
+        "minHeight": 2
+      },
+      {
+        "ring": [
+          [
+            -5,
+            -1.1
+          ],
+          [
+            -9.4,
+            -1.1
+          ],
+          [
+            -9.4,
+            -6.5
+          ],
+          [
+            1.3,
+            -6
+          ],
+          [
+            0.9,
+            4.7
+          ],
+          [
+            -5,
+            4.2
+          ]
+        ],
+        "height": 6,
+        "minHeight": 3
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/350395/1357285"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.311
+}

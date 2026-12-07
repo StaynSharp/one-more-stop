@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 485,
+    "geonames_id": "1253184",
+    "destination": "Vijayawada",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "Kanaka Durga Temple",
+    "landmark_lat": 16.5154,
+    "landmark_lon": 80.6059,
+    "map_id": "Q6360375",
+    "source": "https://en.wikivoyage.org/wiki/Vijayawada#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 9,
+    "usableParts": 4,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.295
+}

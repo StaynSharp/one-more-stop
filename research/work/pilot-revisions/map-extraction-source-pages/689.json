@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 689,
+    "geonames_id": "3919968",
+    "destination": "Cochabamba",
+    "country": "BO",
+    "form": "Needs classification",
+    "landmark": "Cristo de la Concordia",
+    "landmark_lat": -17.38444444,
+    "landmark_lon": -66.13444444,
+    "map_id": "Q259633",
+    "source": "https://en.wikipedia.org/?curid=21586192",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.472
+}

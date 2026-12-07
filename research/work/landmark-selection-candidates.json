@@ -1,0 +1,67 @@
+{
+  "1784055": {
+    "landmark": "Chengshan Mountain Fortress",
+    "source": "https://whly.ln.gov.cn/whly/wlzt/lnwhsczhzf/2026010815150146050/index.shtml",
+    "scope": "Provincial heritage site in Chengshan Town, Zhuanghe. Identify a surviving exterior with a recognizable silhouette and verify its map pin."
+  },
+  "751324": {
+    "landmark": "Çanakkale Victory Museum and Martyrs’ Park",
+    "source": "https://www.bagcilar.bel.tr/tesis/26/canakkale-zafer-muzesi-ve-sehitler-parki",
+    "scope": "Museum within Bağcılar at Cami Yolu Caddesi No. 75. Verify a distinctive exterior or permanent park feature and its map pin."
+  },
+  "1865689": {
+    "landmark": "Seisui-ji Kannon Hall",
+    "source": "https://www.city.machida.tokyo.jp/bunka/bunka_geijutsu/bunkazai/bunkazaimeguru/bunkazaimeguru/madamada/aiharaoyama.html",
+    "scope": "Municipal cultural property at 701 Aiharamachi, Machida. Match the exterior carving, roof and detached bell tower against reference views and verify the hall-specific map pin before modeling. Distinguish it from the similarly written temple name in Kyoto. The temple grounds have a published approximate pin (35.6062345, 139.3403542); the hall footprint is unresolved. Grounds pin source: https://en.japantravel.com/tokyo/seisui-temple-in-machida/13350."
+  },
+  "1261809": {
+    "landmark": "Kos Minar of Narela",
+    "source": "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700090112",
+    "scope": "Getty CONA records a Mughal distance marker in Narela. The historical survey locates it on the old Delhi–Karnal road (https://library.bjp.org/jspui/bitstream/123456789/1960/1/List-Of-Muhammadan-And-Hindu-Monuments-Vol-IV.pdf). Confirm survival, exterior and a monument-specific coordinate before modeling. Other Delhi-region Kos Minars are separate monuments. The 2023 parliamentary list of untraceable monuments names Kos Minars at Mujesar and Shahabad. Neither entry establishes the condition of the Narela marker (https://sansad.in/getFile/annex/259/AU808.pdf?source=pqars). Current survival remains unverified."
+  },
+  "101760": {
+    "landmark": "Al-Qiblatain Mosque",
+    "source": "https://www.spa.gov.sa/N2524713",
+    "scope": "Nearby candidate in western Madinah with access from Sultanah Road. Official Nusuk locates the mosque in Banu Salama (https://umrah.nusuk.sa/available-packages/88450000-56b2-0050-0944-08ddeb1ead1b). Confirm the intended relationship to the Sulţānah destination pin and use current exterior references because the mosque is undergoing expansion."
+  },
+  "1771023": {
+    "landmark": "Sri Maha Kottai Mathurai Veeran temple candidate",
+    "source": "https://dewan.selangor.gov.my/assets/pdf/sessions/2013/3rd_session_nov_incomplete/soalan_bertulis.pdf",
+    "scope": "The Selangor Assembly lists the worship association at No. 318, Jalan 2C, Kampung Baru Subang, Petaling. This is an association address. Verify the current temple building, exterior and feature pin before modeling. Kampung Melayu Subang is a separate locality."
+  },
+  "1978681": {
+    "landmark": "",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/new-solar-lit-road-improves-safety-economic-opportunity-for-sga-community/",
+    "scope": "Current BARMM records place Barangay Malingao in Kadayangan. Older PSA records use Midsayap (https://psa.gov.ph/content/third-quarter-2021-psgc-updates-inclusion-barmm-and-correction-names-37-barangays). The road project confirms locality but supplies no distinctive exterior landmark."
+  },
+  "1723510": {
+    "landmark": "",
+    "source": "https://www.geonames.org/1723510/budta.html",
+    "scope": "GeoNames pin 7.20417, 124.43972. Other indexed coordinate pages repeat the same pin without establishing the barangay or a landmark. The gazetteer cited in the audited catalog marks the locality unverified. Resolve the pin against an official barangay boundary before assigning a landmark."
+  },
+  "1183105": {
+    "landmark": "",
+    "source": "https://ndma.gov.pk/storage/publications/January2021/fZF7yvysnolDksLJ2sX7.pdf",
+    "scope": "The official Battagram district profile describes the Chor pastures in Allai Tehsil and mentions unnamed archaeological remains. It provides no named surviving structure at the Battagram town pin. Keep the entry unresolved until a town-specific exterior and location can be sourced."
+  },
+  "1258393": {
+    "landmark": "",
+    "source": "https://www.geonames.org/1258393/rasapudipalem.html",
+    "scope": "GeoNames identifies Rasapūdipalem in Visakhapatnam Rural. The municipal ward list names New Resapuvanipalem (https://www.gvmc.gov.in/wss/image_uploads/GVMC%20Corporators%20Ward%20wsie%20Area%20details.pdf), but a similar name does not establish that both records point to the same locality. Confirm the ward and pin before assigning a landmark."
+  },
+  "8307074": {
+    "landmark": "",
+    "source": "https://minea.gov.ao/media/uploads/Lei_14_24_de_5_de_Setembro_Luanda_b1ccaad22f.pdf",
+    "scope": "The 2024 gazette maps Mulenvos as a municipality of Luanda and also labels Mulenvos as a locality. Use the locality pin and the municipality boundary together when checking a candidate. The map establishes administrative context but does not identify a distinctive built landmark."
+  },
+  "2591953": {
+    "landmark": "",
+    "source": "https://minpermar.gov.ao/web/provincias-detalhes/11",
+    "scope": "The Angola government directory lists Golfe as a commune of Kilamba Kiaxi in Luanda. Verify a landmark within Golfe before modeling. The directory establishes the commune’s parent municipality but supplies no landmark exterior or exact feature pin."
+  },
+  "99071": {
+    "landmark": "Mar Yusuf Church",
+    "source": "https://commons.wikimedia.org/wiki/File:كنيسة_مار_يوسف_موصل_الجديدة.jpg",
+    "scope": "A dated exterior photograph identifies Mar Yusuf Church near the Abbo al-Yasi roundabout in Mosul al-Jadida. Reference photo by الدبوني, 19 February 2025, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Confirm the church footprint independently before extraction. This is a different site from the UNESCO restoration landmarks in Old Mosul. The photograph’s GPS is 36.331853, 43.101962 (camera position only). A separate Mar Yousuf Church is documented at 36.343694, 43.099716 (https://prisons.museum/en/isis/sites/prisons/mar-yousuf-church-prison). Do not reuse the other church coordinates or geometry."
+  }
+}

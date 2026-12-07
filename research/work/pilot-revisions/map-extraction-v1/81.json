@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 81,
+    "geonames_id": "1797873",
+    "destination": "Huai'an",
+    "country": "CN",
+    "form": "Monument",
+    "landmark": "Iris Chang Memorial Hall",
+    "landmark_lat": 33.610099,
+    "landmark_lon": 119.054958,
+    "map_id": "Q109347820",
+    "source": "https://en.wikivoyage.org/wiki/Huai%27an#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.411
+}

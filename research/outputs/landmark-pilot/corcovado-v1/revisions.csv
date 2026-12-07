@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,baseline,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+Rio de Janeiro,Christ the Redeemer,Q79961,https://mineralis.cetem.gov.br/bitstream/cetem/1507/4/cetem_35_anos-criatividade_e_inovacao.pdf,Live lookup returned no model,Procedural statue and pedestal with extended arms using documented proportions,51.png,51.mp4,Christ the Redeemer,Rio de Janeiro,Moderate,Recognizable pose; block joints and lack of Corcovado setting limit fidelity,Hold for human calibration and sculptural refinement

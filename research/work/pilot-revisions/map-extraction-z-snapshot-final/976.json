@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 976,
+    "geonames_id": "1785018",
+    "destination": "Zhangzhou",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Nanshan Temple",
+    "landmark_lat": 24.51333,
+    "landmark_lon": 117.65556,
+    "map_id": "Q6964235",
+    "source": "https://en.wikivoyage.org/wiki/Zhangzhou#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 6,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.773
+}

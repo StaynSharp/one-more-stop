@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 427,
+    "geonames_id": "115019",
+    "destination": "Shiraz",
+    "country": "IR",
+    "form": "Religious building",
+    "landmark": "Nasir al-Mulk Mosque",
+    "landmark_lat": 29.608538,
+    "landmark_lon": 52.548508,
+    "map_id": "Q1962312",
+    "source": "https://en.wikivoyage.org/wiki/Shiraz#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 8,
+    "usableParts": 95,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.477
+}

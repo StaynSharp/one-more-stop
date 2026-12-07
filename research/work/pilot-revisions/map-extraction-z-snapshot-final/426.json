@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 426,
+    "geonames_id": "1799491",
+    "destination": "Neijiang",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Shengshui Temple",
+    "landmark_lat": 29.595081,
+    "landmark_lon": 105.037439,
+    "map_id": "",
+    "source": "https://www.sctyzx.gov.cn/gdtzgz/202011/54265822.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.505
+}

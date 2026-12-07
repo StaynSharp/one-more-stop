@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 362,
+    "geonames_id": "1788534",
+    "destination": "Xinyang",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Guishan Pavilion",
+    "landmark_lat": 32.09315259917242,
+    "landmark_lon": 114.08873436805457,
+    "map_id": "",
+    "source": "https://wanbao.xyxww.com.cn/html/2022-03/03/content_106514.htm",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.503
+}

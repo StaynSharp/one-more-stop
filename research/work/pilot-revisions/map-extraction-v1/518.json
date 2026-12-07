@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 518,
+    "geonames_id": "1278994",
+    "destination": "Prayagraj",
+    "country": "IN",
+    "form": "Fortification",
+    "landmark": "Allahabad Fort",
+    "landmark_lat": 25.43,
+    "landmark_lon": 81.876667,
+    "map_id": "Q771105",
+    "source": "https://prayagraj.nic.in/top-attractions/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.545
+}

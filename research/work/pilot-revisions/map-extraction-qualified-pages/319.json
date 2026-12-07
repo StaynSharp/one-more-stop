@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 319,
+    "geonames_id": "1798449",
+    "destination": "Putian",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Guanghua Temple",
+    "landmark_lat": 25.42833333,
+    "landmark_lon": 118.98472222,
+    "map_id": "Q1552743",
+    "source": "https://en.wikipedia.org/?curid=254994",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.684
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 173,
+    "geonames_id": "1262180",
+    "destination": "Nagpur",
+    "country": "IN",
+    "form": "Needs classification",
+    "landmark": "Vidarbha Cricket Association Ground",
+    "landmark_lat": 21.15727778,
+    "landmark_lon": 79.07652778,
+    "map_id": "Q7927722",
+    "source": "https://en.wikipedia.org/wiki/Vidarbha_Cricket_Association_Ground",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.451
+}

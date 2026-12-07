@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 890,
+    "geonames_id": "1275665",
+    "destination": "Bikaner",
+    "country": "IN",
+    "form": "Fortification",
+    "landmark": "Junagarh Fort",
+    "landmark_lat": 28.02201,
+    "landmark_lon": 73.31772,
+    "map_id": "Q6311597",
+    "source": "https://en.wikivoyage.org/wiki/Bikaner#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.517
+}

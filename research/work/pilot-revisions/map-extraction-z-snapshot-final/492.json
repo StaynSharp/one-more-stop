@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 492,
+    "geonames_id": "1797063",
+    "destination": "Rui’an",
+    "country": "CN",
+    "form": "Bridge",
+    "landmark": "Rui'an Bridge",
+    "landmark_lat": 27.73,
+    "landmark_lon": 120.66,
+    "map_id": "Q24837160",
+    "source": "https://en.wikipedia.org/wiki/Rui%27an_Bridge",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 0,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.517
+}

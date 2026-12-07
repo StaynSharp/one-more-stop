@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 39,
+    "geonames_id": "1581130",
+    "destination": "Hanoi",
+    "country": "VN",
+    "form": "Religious building",
+    "landmark": "Temple of Literature",
+    "landmark_lat": 21.0291,
+    "landmark_lon": 105.8361,
+    "map_id": "Q1202019",
+    "source": "https://en.wikivoyage.org/wiki/Hanoi#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.83
+}

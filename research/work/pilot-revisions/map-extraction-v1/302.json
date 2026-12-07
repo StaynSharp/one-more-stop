@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 302,
+    "geonames_id": "1813325",
+    "destination": "Dazhou",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Dazhou Museum",
+    "landmark_lat": 31.210823,
+    "landmark_lon": 107.460329,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Dazhou#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.19
+}

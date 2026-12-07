@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 147,
+    "geonames_id": "1803318",
+    "destination": "Linyi",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Yinqueshan Han Tombs Bamboo Slips Museum",
+    "landmark_lat": 35.056039,
+    "landmark_lon": 118.340961,
+    "map_id": "Q16925239",
+    "source": "https://en.wikivoyage.org/wiki/Linyi#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 44,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.022
+}

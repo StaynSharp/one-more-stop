@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 665,
+    "geonames_id": "1280737",
+    "destination": "Lhasa",
+    "country": "CN",
+    "form": "Palace",
+    "landmark": "Potala Palace",
+    "landmark_lat": 29.657778,
+    "landmark_lon": 91.116944,
+    "map_id": "Q71229",
+    "source": "https://whc.unesco.org/en/list/707/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.526
+}

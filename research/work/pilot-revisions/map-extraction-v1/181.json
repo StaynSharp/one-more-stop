@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 181,
+    "geonames_id": "1856057",
+    "destination": "Nagoya",
+    "country": "JP",
+    "form": "Fortification",
+    "landmark": "Nagoya Castle",
+    "landmark_lat": 35.185555,
+    "landmark_lon": 136.898611,
+    "map_id": "Q648629",
+    "source": "https://en.wikivoyage.org/wiki/Nagoya#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.602
+}

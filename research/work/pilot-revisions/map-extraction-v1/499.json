@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 499,
+    "geonames_id": "927967",
+    "destination": "Lilongwe",
+    "country": "MW",
+    "form": "Monument",
+    "landmark": "Kamuzu Mausoleum",
+    "landmark_lat": -13.954444,
+    "landmark_lon": 33.789167,
+    "map_id": "",
+    "source": "https://visitmalawi.mw/museums-and-monuments/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.51
+}

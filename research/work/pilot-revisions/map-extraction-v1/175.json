@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 175,
+    "geonames_id": "3687925",
+    "destination": "Cali",
+    "country": "CO",
+    "form": "Arena",
+    "landmark": "Estadio Olímpico Pascual Guerrero",
+    "landmark_lat": 3.42988889,
+    "landmark_lon": -76.54108333,
+    "map_id": "Q1369545",
+    "source": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Pascual_Guerrero",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.246
+}

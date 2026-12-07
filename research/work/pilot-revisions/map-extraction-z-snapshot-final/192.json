@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 192,
+    "geonames_id": "3663517",
+    "destination": "Manaus",
+    "country": "BR",
+    "form": "Needs classification",
+    "landmark": "Amazon Theatre",
+    "landmark_lat": -3.13027778,
+    "landmark_lon": -60.02333333,
+    "map_id": "Q1434444",
+    "source": "https://en.wikipedia.org/wiki/Amazon_Theatre",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 9,
+    "usableParts": 7,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.797
+}

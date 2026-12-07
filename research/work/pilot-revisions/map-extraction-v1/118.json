@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 118,
+    "geonames_id": "2038632",
+    "destination": "Anshan",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Jade Buddha Temple",
+    "landmark_lat": 41.099444,
+    "landmark_lon": 123.011944,
+    "map_id": "Q17040650",
+    "source": "https://en.wikivoyage.org/wiki/Anshan#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.194
+}

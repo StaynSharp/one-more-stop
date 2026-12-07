@@ -1,0 +1,2 @@
+geonames_id,destination,landmark,map_id,source,phone_still,phone_clip,prior_still,revision,terra_landmark,terra_city,terra_confidence,main_issue,status
+3658666,Cuenca,New Cathedral of Cuenca,Q15072543,https://web.archive.org/web/20081022232754/http://www.cuenca.com.ec/index.php/382/0/,900.png,900.mp4,../map-extraction-geosearch-final/900.png,Added three blue domes and a procedural cathedral body,Unknown,Unknown,High,Reviewer read the building as mosque-like.,Hold after blind geometry screening

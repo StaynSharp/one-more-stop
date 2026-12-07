@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 78,
+    "geonames_id": "1790645",
+    "destination": "Xiamen",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Nanputuo Temple",
+    "landmark_lat": 24.4431,
+    "landmark_lon": 118.09161,
+    "map_id": "Q2416831",
+    "source": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.278
+}

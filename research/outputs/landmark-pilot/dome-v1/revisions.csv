@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,baseline,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+Agra,Taj Mahal,Q9141,https://www.tajmahal.gov.in/the-taj-exteriors.aspx,Live lookup returned no model,Procedural mausoleum with onion domes and corner minarets,358.png,358.mp4,Taj Mahal,Agra,Low,Silhouette supports tentative identification; entrance arch and marble facade need detail,Hold for human calibration and facade revision

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 318,
+    "geonames_id": "2274895",
+    "destination": "Monrovia",
+    "country": "LR",
+    "form": "Museum",
+    "landmark": "National Museum of Liberia",
+    "landmark_lat": 6.3158,
+    "landmark_lon": -10.804,
+    "map_id": "Q1345859",
+    "source": "https://en.wikipedia.org/wiki/National_Museum_of_Liberia",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 16,
+    "usableParts": 54,
+    "minimumHeight": 6,
+    "nearPinParts": 4
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.993
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 432,
+    "geonames_id": "3648522",
+    "destination": "Barquisimeto",
+    "country": "VE",
+    "form": "Religious building",
+    "landmark": "Cathedral of Barquisimeto",
+    "landmark_lat": 10.07344,
+    "landmark_lon": -69.32145,
+    "map_id": "",
+    "source": "https://fundaayc.com/2019/09/15/1969-catedral-de-barquisimeto/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.418
+}

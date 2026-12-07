@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 775,
+    "geonames_id": "1627549",
+    "destination": "Serang",
+    "country": "ID",
+    "form": "Religious building",
+    "landmark": "Great Mosque of Banten",
+    "landmark_lat": -6.035999,
+    "landmark_lon": 106.154017,
+    "map_id": "Q3384157",
+    "source": "https://en.wikipedia.org/?curid=48610879",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.517
+}

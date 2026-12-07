@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 958,
+    "geonames_id": "1282898",
+    "destination": "Pokhara",
+    "country": "NP",
+    "form": "Religious building",
+    "landmark": "World Peace Pagoda (Shanti Stupa)",
+    "landmark_lat": 28.20125,
+    "landmark_lon": 83.94497,
+    "map_id": "Q13186128",
+    "source": "https://en.wikivoyage.org/wiki/Pokhara#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.435
+}

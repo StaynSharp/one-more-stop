@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 96,
+    "geonames_id": "1205733",
+    "destination": "Chattogram",
+    "country": "BD",
+    "form": "Arena",
+    "landmark": "Bir Shrestho Flight Lieutenant Matiur Rahman Cricket Stadium",
+    "landmark_lat": 22.35580278,
+    "landmark_lon": 91.76791944,
+    "map_id": "Q36440",
+    "source": "https://en.wikipedia.org/wiki/Bir_Shrestho_Flight_Lieutenant_Matiur_Rahman_Cricket_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.504
+}

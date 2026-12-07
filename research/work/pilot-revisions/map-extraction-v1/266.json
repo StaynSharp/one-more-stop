@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 266,
+    "geonames_id": "1815395",
+    "destination": "Chaozhou",
+    "country": "CN",
+    "form": "Bridge",
+    "landmark": "Guangji Bridge",
+    "landmark_lat": 23.665194,
+    "landmark_lon": 116.6515,
+    "map_id": "Q826705",
+    "source": "https://en.wikivoyage.org/wiki/Chaozhou#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.405
+}

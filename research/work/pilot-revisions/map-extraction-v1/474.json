@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 474,
+    "geonames_id": "1253405",
+    "destination": "Varanasi",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "Kashi Vishwanath Temple",
+    "landmark_lat": 25.310775,
+    "landmark_lon": 83.010614,
+    "map_id": "Q3675",
+    "source": "https://en.wikivoyage.org/wiki/Varanasi#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.203
+}

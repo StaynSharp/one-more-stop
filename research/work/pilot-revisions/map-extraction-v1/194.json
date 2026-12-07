@@ -1,0 +1,139 @@
+{
+  "city": {
+    "rank": 194,
+    "geonames_id": "3469058",
+    "destination": "Brasília",
+    "country": "BR",
+    "form": "Religious building",
+    "landmark": "Brasilia Cathedral",
+    "landmark_lat": -15.798333,
+    "landmark_lon": -47.875556,
+    "map_id": "Q201720",
+    "source": "https://en.wikivoyage.org/wiki/Brasilia#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Brasilia Cathedral",
+    "parts": [
+      {
+        "ring": [
+          [
+            -3.2,
+            -5
+          ],
+          [
+            19.8,
+            24.2
+          ],
+          [
+            19.2,
+            24.8
+          ],
+          [
+            -4.3,
+            -4.5
+          ]
+        ],
+        "height": 33,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -16.9,
+            -22.2
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            5.4,
+            7.6
+          ],
+          [
+            -18.1,
+            -21.7
+          ]
+        ],
+        "height": 33,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -7.2,
+            -26.8
+          ],
+          [
+            4.3,
+            -28
+          ],
+          [
+            15.2,
+            -24.5
+          ],
+          [
+            23.8,
+            -17.1
+          ],
+          [
+            29,
+            -6.7
+          ],
+          [
+            30.1,
+            4.7
+          ],
+          [
+            26.7,
+            15.6
+          ],
+          [
+            19.2,
+            24.2
+          ],
+          [
+            9.5,
+            29.4
+          ],
+          [
+            -2,
+            30.6
+          ],
+          [
+            -12.9,
+            27.1
+          ],
+          [
+            -22.1,
+            19.7
+          ],
+          [
+            -27.3,
+            9.3
+          ],
+          [
+            -27.8,
+            -2.2
+          ],
+          [
+            -24.4,
+            -13.1
+          ],
+          [
+            -17.5,
+            -21.7
+          ]
+        ],
+        "height": 20,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-157983/-478756"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.542
+}

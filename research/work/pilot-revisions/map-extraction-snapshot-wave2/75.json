@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 75,
+    "geonames_id": "105343",
+    "destination": "Jeddah",
+    "country": "SA",
+    "form": "Arena",
+    "landmark": "Prince Abdullah Al-Faisal Sports City Stadium",
+    "landmark_lat": 21.446608,
+    "landmark_lon": 39.251693,
+    "map_id": "Q3245092",
+    "source": "https://en.wikipedia.org/wiki/Prince_Abdullah_Al-Faisal_Sports_City_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.394
+}

@@ -1,0 +1,95 @@
+{
+  "city": {
+    "rank": 723,
+    "geonames_id": "287286",
+    "destination": "Muscat",
+    "country": "OM",
+    "form": "Religious building",
+    "landmark": "Sultan Qaboos Grand Mosque",
+    "landmark_lat": 23.583762,
+    "landmark_lon": 58.388588,
+    "map_id": "Q1548443",
+    "source": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Sultan Qaboos Grand Mosque",
+    "parts": [
+      {
+        "ring": [
+          [
+            111.1,
+            16.9
+          ],
+          [
+            93.1,
+            16.9
+          ],
+          [
+            92.6,
+            25.7
+          ],
+          [
+            51,
+            25.7
+          ],
+          [
+            51,
+            16.9
+          ],
+          [
+            27,
+            16.9
+          ],
+          [
+            27,
+            36.1
+          ],
+          [
+            -45.2,
+            35.5
+          ],
+          [
+            -44.7,
+            -36.1
+          ],
+          [
+            27,
+            -35.6
+          ],
+          [
+            27,
+            -16.4
+          ],
+          [
+            51,
+            -16.4
+          ],
+          [
+            51,
+            -24.1
+          ],
+          [
+            92.6,
+            -23.5
+          ],
+          [
+            93.1,
+            -15.3
+          ],
+          [
+            110.6,
+            -15.3
+          ]
+        ],
+        "height": 20,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/235838/583886"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 1.379
+}

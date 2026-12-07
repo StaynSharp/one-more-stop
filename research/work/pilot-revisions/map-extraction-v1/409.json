@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 409,
+    "geonames_id": "1583992",
+    "destination": "Da Nang",
+    "country": "VN",
+    "form": "Bridge",
+    "landmark": "Dragon Bridge",
+    "landmark_lat": 16.061111,
+    "landmark_lon": 108.226667,
+    "map_id": "Q5305270",
+    "source": "https://en.wikivoyage.org/wiki/Da_Nang#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.221
+}

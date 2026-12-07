@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 247,
+    "geonames_id": "1254661",
+    "destination": "Thāne",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "St. John the Baptist Church",
+    "landmark_lat": 19.19497,
+    "landmark_lon": 72.97572,
+    "map_id": "",
+    "source": "https://en.wikivoyage.org/wiki/Thane#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.439
+}

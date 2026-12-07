@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 535,
+    "geonames_id": "1790353",
+    "destination": "Xianyang",
+    "country": "CN",
+    "form": "Monument",
+    "landmark": "Maoling Mausoleum",
+    "landmark_lat": 34.3383,
+    "landmark_lon": 108.5697,
+    "map_id": "Q1892008",
+    "source": "https://www.gochinacompass.com/Shaanxi/Xianyang/54/Maoling_Mausoleum.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.193
+}

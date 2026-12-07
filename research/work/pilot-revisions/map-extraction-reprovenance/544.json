@@ -1,0 +1,64 @@
+{
+  "city": {
+    "rank": 544,
+    "geonames_id": "1795874",
+    "destination": "Shaoguan",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Tongtian Pagoda",
+    "landmark_lat": 24.794176,
+    "landmark_lon": 113.589942,
+    "map_id": "Q140066942",
+    "source": "https://www.sg.gov.cn/bmpdlm/whgdlvtyjj/xwzx/xwzx/content/post_2843093.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Tongtian Pagoda",
+    "parts": [
+      {
+        "ring": [
+          [
+            -3.2,
+            -5.4
+          ],
+          [
+            -0.5,
+            -2.2
+          ],
+          [
+            -1,
+            2.2
+          ],
+          [
+            -4.3,
+            4.9
+          ],
+          [
+            -8.6,
+            4.3
+          ],
+          [
+            -11.3,
+            1.1
+          ],
+          [
+            -10.8,
+            -3.3
+          ],
+          [
+            -7.5,
+            -6
+          ]
+        ],
+        "height": 39,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/247942/1135899"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.308
+}

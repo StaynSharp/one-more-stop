@@ -1,0 +1,9 @@
+scene,capture,destination,selected landmark,visible candidate,status
+1,62.png,Sydney,Sydney Opera House,4th Floor Bridge and Opera House View,incorrect landmark returned
+2,701.png,San Francisco,Golden Gate Bridge,Asian Art Museum (San Francisco),incorrect landmark returned
+3,tower-v2/34.png,London,Elizabeth Tower (Big Ben),Elizabeth Tower (Big Ben),Hold
+4,35.png,New York City,Empire State Building,Empire State Building,candidate identity matches; geometry unverified
+5,canton-v1/5.png,Guangzhou,Canton Tower,Canton Tower,Hold for stronger waist contrast and framing
+6,material-v4/88.png,Giza,Great Pyramid of Giza,Great Pyramid of Giza,Hold for closer destination framing and masonry detail
+7,pearl-v2/1.png,Shanghai,Oriental Pearl Tower,Oriental Pearl Tower,Hold for human calibration and framing
+8,braces-v1/44.png,Hong Kong,Bank of China Tower,Bank of China Tower,Hold for human calibration and framing

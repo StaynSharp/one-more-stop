@@ -1,0 +1,104 @@
+{
+  "city": {
+    "rank": 76,
+    "geonames_id": "1264527",
+    "destination": "Chennai",
+    "country": "IN",
+    "form": "Fortification",
+    "landmark": "Fort St. George",
+    "landmark_lat": 13.079722,
+    "landmark_lon": 80.286944,
+    "map_id": "Q1438739",
+    "source": "https://en.wikipedia.org/wiki/Fort_St._George",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Fort St. George",
+    "parts": [
+      {
+        "ring": [
+          [
+            38.3,
+            60.2
+          ],
+          [
+            11.5,
+            51.5
+          ],
+          [
+            9.2,
+            60.8
+          ],
+          [
+            -44.2,
+            45.1
+          ],
+          [
+            -41.9,
+            37.6
+          ],
+          [
+            -47.7,
+            35.8
+          ],
+          [
+            -13.4,
+            -81.6
+          ],
+          [
+            -4.7,
+            -78.6
+          ],
+          [
+            -6.5,
+            -72.3
+          ],
+          [
+            38.9,
+            -59.5
+          ],
+          [
+            40.6,
+            -66.4
+          ],
+          [
+            49.9,
+            -63
+          ],
+          [
+            40.6,
+            -26.4
+          ],
+          [
+            60.4,
+            -20.5
+          ],
+          [
+            51.6,
+            12
+          ],
+          [
+            59.8,
+            14.3
+          ],
+          [
+            55.7,
+            32.9
+          ],
+          [
+            46.4,
+            30
+          ]
+        ],
+        "height": 11,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/130797/802869"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.266
+}

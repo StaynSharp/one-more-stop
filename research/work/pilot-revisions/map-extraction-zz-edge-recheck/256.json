@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 256,
+    "geonames_id": "292672",
+    "destination": "Sharjah",
+    "country": "AE",
+    "form": "Arena",
+    "landmark": "Sharjah Cricket Stadium",
+    "landmark_lat": 25.33083333,
+    "landmark_lon": 55.42083333,
+    "map_id": "Q3056365",
+    "source": "https://en.wikipedia.org/wiki/Sharjah_Cricket_Stadium",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 8,
+    "usableParts": 2,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.587
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 144,
+    "geonames_id": "2240449",
+    "destination": "Luanda",
+    "country": "AO",
+    "form": "Fortification",
+    "landmark": "Fortress of São Miguel",
+    "landmark_lat": -8.808302,
+    "landmark_lon": 13.223428,
+    "map_id": "Q1408988",
+    "source": "https://en.wikivoyage.org/wiki/Luanda#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.424
+}

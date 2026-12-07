@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 352,
+    "geonames_id": "10942359",
+    "destination": "Baoji",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Baoji Bronzeware Museum",
+    "landmark_lat": 34.34758,
+    "landmark_lon": 107.19388,
+    "map_id": "Q48162947",
+    "source": "https://en.wikivoyage.org/wiki/Baoji#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.195
+}

@@ -1,4 +1,6 @@
 import { knownLandmark } from './landmark-profiles.js';
+import { approvedLandmark } from './approved-landmarks.js';
+import catalog from './landmark-catalog.json';
 
 // OpenFreeMap serves OpenMapTiles vector data. Read only the two layers needed
 // for this shot so none of the map data or decoding code ships to the browser.
@@ -175,7 +177,9 @@ async function loadLayers(pattern, tiles, layer, signal, requestTiles = new Map(
 
 async function fetchLayer(url,tile,layer,signal) {
     const response = await fetch(url,{signal,headers:userAgent});
-    if (!response.ok || !response.body) return [];
+    if (response.status === 204) return [];
+    if (!response.ok) throw new Error(`Map tile returned HTTP ${response.status}`);
+    if (!response.body) throw new Error("Map tile response has no body");
     const reader = response.body.getReader();
     const chunks = [];
     let size = 0;
@@ -185,7 +189,7 @@ async function fetchLayer(url,tile,layer,signal) {
       size += value.length;
       if (size > maxTileBytes) {
         await reader.cancel();
-        return [];
+        throw new Error("Map tile exceeds size limit");
       }
       chunks.push(value);
     }
@@ -249,7 +253,13 @@ function buildingParts(features, lat, lon) {
       const points = contour.map(([x,y]) =>
         [(tile.x+x/extent-anchorX)*meter,(tile.y+y/extent-anchorY)*meter]);
       // Keep polygons near the POI and avoid splitting overly large tile-edge shapes.
-      const closest = Math.min(...points.map(point => Math.hypot(...point)));
+      const closest = points.reduce((distance,[x,z],i) => {
+        const [px,pz] = points[(i + points.length - 1) % points.length];
+        const dx=x-px, dz=z-pz;
+        const lengthSquared=dx*dx+dz*dz;
+        const t=lengthSquared ? Math.max(0,Math.min(1,-(px*dx+pz*dz)/lengthSquared)) : 0;
+        return Math.min(distance,Math.hypot(px+t*dx,pz+t*dz));
+      },Infinity);
       const farthest = Math.max(...points.map(point => Math.hypot(...point)));
       const ringsEnclosePoi = points.reduce((inside,[x,z],i) => {
         const [px,pz] = points[(i + points.length - 1) % points.length];
@@ -308,12 +318,18 @@ async function wikipediaLandmarks(lat, lon, pinned) {
   return sites.sort((a,b)=>b.score-a.score);
 }
 
-async function modelAt(pattern, landmark, signal, pinnedId, requestTiles) {
+export async function modelAt(pattern, landmark, signal, pinnedId, requestTiles, diagnostics, minimumHeightOverride) {
   const buildingTiles = neighbors(tilePoint(landmark.lat,landmark.lon,14),14,1);
   const buildings = await loadLayers(pattern,buildingTiles,'building',signal,requestTiles);
   const usable = buildingParts(buildings,landmark.lat,landmark.lon);
-  const minHeight = /\btower\b/i.test(landmark.label) ? 19 : 6;
+  const minHeight = minimumHeightOverride ?? (/\btower\b/i.test(landmark.label) ? 19 : 6);
   const primary = usable.find(part => part.height >= minHeight && (part.ringsEnclosePoi || part.closest < 16));
+  if (diagnostics) Object.assign(diagnostics,{
+    buildingFeatures:buildings.length,
+    usableParts:usable.length,
+    minimumHeight:minHeight,
+    nearPinParts:usable.filter(part => part.ringsEnclosePoi || part.closest < 16).length
+  });
   if (!primary) return null;
   const bounds = ring => ring.reduce(([xmin,zmin,xmax,zmax],[x,z]) =>
     [Math.min(xmin,x),Math.min(zmin,z),Math.max(xmax,x),Math.max(zmax,z)],[Infinity,Infinity,-Infinity,-Infinity]);
@@ -359,14 +375,21 @@ export async function onRequestGet({request, waitUntil}) {
   if (!Number.isFinite(lat) || Math.abs(lat) > maxMercatorLat || !Number.isFinite(lon) || Math.abs(lon) > 180) {
     return new Response('null',{status:400,headers});
   }
+  if (params.get('rev') === '4') {
+    const destinationId = params.get('destinationId');
+    if (destinationId !== null && !/^[1-9]\d{0,14}$/.test(destinationId)) return new Response('null',{status:400,headers});
+    const model = approvedLandmark(lat,lon,id,destinationId);
+    return Response.json(model,{headers});
+  }
   const profile = knownLandmark(lat,lon,id);
   if (profile) return Response.json(profile,{headers:{'Cache-Control':'public, max-age=3600'}});
+  const selected = catalog.find(([cityLat,cityLon]) => range(cityLat,cityLon,lat,lon) < 1000);
   const pinned = id ? readId(id,lat,lon) : undefined;
   if (id && !pinned) return new Response('null',{status:400,headers});
   // Bucket adjacent requests so repeat greetings toward one city use one cached result.
   const centerLat = Number(lat.toFixed(3)), centerLon = Number(lon.toFixed(3));
   const cacheUrl = new URL(request.url);
-  cacheUrl.pathname = '/api/landmark-cache-v3';
+  cacheUrl.pathname = '/api/landmark-cache-v4';
   cacheUrl.search = new URLSearchParams({lat:centerLat,lon:centerLon,id:id || ''}).toString();
   const cache = globalThis.caches?.default;
   try {
@@ -375,12 +398,22 @@ export async function onRequestGet({request, waitUntil}) {
   } catch { /* The map is still usable without cache access. */ }
   try {
     // Derive search coordinates from the tile center so cache hits are deterministic.
-    const landmark = await discover(centerLat,centerLon,pinned,id) ||
-      (pinned ? await discover(centerLat,centerLon,undefined,null) : null);
+    let landmark;
+    if (selected && !pinned) {
+      const [, , label, landmarkLat, landmarkLon] = selected;
+      const pattern = await getTilePattern();
+      landmark = await modelAt(pattern,{label,lat:landmarkLat,lon:landmarkLon},AbortSignal.timeout(3500),null,new Map());
+      if (!landmark) console.warn(JSON.stringify({event:'landmark_unavailable',reason:'catalog_geometry_unavailable',cityLat:centerLat,cityLon:centerLon}));
+    } else {
+      landmark = await discover(centerLat,centerLon,pinned,id) ||
+        (pinned ? await discover(centerLat,centerLon,undefined,null) : null);
+      if (!landmark) console.warn(JSON.stringify({event:'landmark_unavailable',reason:'discovery_empty',cityLat:centerLat,cityLon:centerLon}));
+    }
     const response = Response.json(landmark,{headers:{'Cache-Control':landmark?'public, max-age=604800':'public, max-age=900'}});
     if (cache && waitUntil) waitUntil(cache.put(cacheUrl.href,response.clone()).catch(()=>{}));
     return response;
-  } catch {
+  } catch (error) {
+    console.error(JSON.stringify({event:'landmark_unavailable',reason:'lookup_error',name:error?.name || 'Error',cityLat:centerLat,cityLon:centerLon}));
     return new Response('null',{headers});
   }
 }

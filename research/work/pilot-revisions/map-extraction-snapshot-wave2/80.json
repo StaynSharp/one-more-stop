@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 80,
+    "geonames_id": "1787227",
+    "destination": "Yangzhou",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Yangzhou Museum",
+    "landmark_lat": 32.39277778,
+    "landmark_lon": 119.36638889,
+    "map_id": "Q12073312",
+    "source": "https://en.wikipedia.org/wiki/Yangzhou_Museum",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.404
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 542,
+    "geonames_id": "94787",
+    "destination": "Kirkuk",
+    "country": "IQ",
+    "form": "Religious building",
+    "landmark": "Mosque and Tomb of the Prophet Daniel",
+    "landmark_lat": 35.4689,
+    "landmark_lon": 44.39508,
+    "map_id": "Q42839071",
+    "source": "https://en.wikivoyage.org/wiki/Kirkuk#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.514
+}

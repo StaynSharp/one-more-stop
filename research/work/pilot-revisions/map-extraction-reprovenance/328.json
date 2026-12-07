@@ -1,0 +1,222 @@
+{
+  "city": {
+    "rank": 328,
+    "geonames_id": "2867714",
+    "destination": "Munich",
+    "country": "DE",
+    "form": "Needs classification",
+    "landmark": "Frauenkirche, Munich",
+    "landmark_lat": 48.13861111,
+    "landmark_lon": 11.57388889,
+    "map_id": "Q167193",
+    "source": "https://en.wikipedia.org/wiki/Frauenkirche%2C_Munich",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Frauenkirche, Munich",
+    "parts": [
+      {
+        "ring": [
+          [
+            12.6,
+            -16.2
+          ],
+          [
+            24.6,
+            -12.7
+          ],
+          [
+            32.5,
+            -3.1
+          ],
+          [
+            32.5,
+            10.4
+          ],
+          [
+            27,
+            19.6
+          ],
+          [
+            13.4,
+            23.2
+          ],
+          [
+            -59.8,
+            24.8
+          ],
+          [
+            -60.6,
+            -15
+          ]
+        ],
+        "height": 60,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            12.6,
+            -16.2
+          ],
+          [
+            -8.9,
+            -15.8
+          ],
+          [
+            -8.9,
+            -22.2
+          ],
+          [
+            13.8,
+            -22.6
+          ],
+          [
+            29,
+            -17.8
+          ],
+          [
+            33.7,
+            -12.7
+          ],
+          [
+            28.6,
+            -7.9
+          ],
+          [
+            24.6,
+            -12.7
+          ]
+        ],
+        "height": 22,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -76.9,
+            -9.5
+          ],
+          [
+            -71.4,
+            -14.6
+          ],
+          [
+            -66.2,
+            -14.6
+          ],
+          [
+            -60.6,
+            -9.9
+          ],
+          [
+            -60.2,
+            -4.7
+          ],
+          [
+            -65.8,
+            0.5
+          ],
+          [
+            -71,
+            0.5
+          ],
+          [
+            -76.9,
+            -4.3
+          ]
+        ],
+        "height": 99,
+        "minHeight": 60
+      },
+      {
+        "ring": [
+          [
+            -76.5,
+            14.8
+          ],
+          [
+            -71,
+            9.6
+          ],
+          [
+            -65.8,
+            9.6
+          ],
+          [
+            -59.8,
+            14.4
+          ],
+          [
+            -59.8,
+            19.6
+          ],
+          [
+            -65.4,
+            24.8
+          ],
+          [
+            -70.6,
+            24.8
+          ],
+          [
+            -76.1,
+            20
+          ]
+        ],
+        "height": 99,
+        "minHeight": 60
+      },
+      {
+        "ring": [
+          [
+            -76.9,
+            -14.6
+          ],
+          [
+            -60.6,
+            -15
+          ],
+          [
+            -60.2,
+            0.5
+          ],
+          [
+            -76.5,
+            0.9
+          ]
+        ],
+        "height": 66,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -76.5,
+            9.6
+          ],
+          [
+            -60.2,
+            9.2
+          ],
+          [
+            -59.8,
+            24.8
+          ],
+          [
+            -76.1,
+            24.8
+          ]
+        ],
+        "height": 66,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/481386/115739"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.3
+}

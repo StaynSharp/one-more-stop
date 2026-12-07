@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+Agra,Taj Mahal,Q9141,https://www.tajmahal.gov.in/the-taj-exteriors.aspx,../dome-v1/358.png,Added a pointed entrance arch with contrasting inset and smaller facade arches,358.png,358.mp4,Taj Mahal,Agra,High,Terra cited the pointed portal alongside the dome and minarets; blind human results pending,Hold for human calibration

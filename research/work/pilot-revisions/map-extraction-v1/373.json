@@ -1,0 +1,167 @@
+{
+  "city": {
+    "rank": 373,
+    "geonames_id": "4005539",
+    "destination": "Guadalajara",
+    "country": "MX",
+    "form": "Religious building",
+    "landmark": "Guadalajara Cathedral",
+    "landmark_lat": 20.677012,
+    "landmark_lon": -103.346984,
+    "map_id": "Q1706069",
+    "source": "https://tequiero.guadalajara.gob.mx/lugares/catedral-de-guadalajara",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Guadalajara Cathedral",
+    "parts": [
+      {
+        "ring": [
+          [
+            -37.3,
+            -27.9
+          ],
+          [
+            39.1,
+            -30.7
+          ],
+          [
+            40.8,
+            11.2
+          ],
+          [
+            26.3,
+            11.7
+          ],
+          [
+            26.3,
+            1.1
+          ],
+          [
+            -36.2,
+            3.4
+          ]
+        ],
+        "height": 11,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -8.3,
+            2.2
+          ],
+          [
+            26.3,
+            1.1
+          ],
+          [
+            26.3,
+            11.7
+          ],
+          [
+            21.8,
+            11.7
+          ],
+          [
+            23.5,
+            41.3
+          ],
+          [
+            12.9,
+            41.3
+          ],
+          [
+            11.8,
+            16.7
+          ],
+          [
+            -3.8,
+            17.3
+          ],
+          [
+            -3.8,
+            11.7
+          ],
+          [
+            -7.7,
+            11.7
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            40.8,
+            11.2
+          ],
+          [
+            42.5,
+            40.7
+          ],
+          [
+            23.5,
+            41.3
+          ],
+          [
+            21.8,
+            11.7
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -25,
+            2.8
+          ],
+          [
+            -24.5,
+            14
+          ],
+          [
+            -35.6,
+            14.5
+          ],
+          [
+            -36.2,
+            3.4
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -26.7,
+            -39.1
+          ],
+          [
+            -26.1,
+            -28.5
+          ],
+          [
+            -37.3,
+            -27.9
+          ],
+          [
+            -37.9,
+            -38.5
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/206770/-1033470"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.629
+}

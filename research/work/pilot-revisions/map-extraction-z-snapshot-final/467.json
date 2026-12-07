@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 467,
+    "geonames_id": "1278149",
+    "destination": "Aurangabad",
+    "country": "IN",
+    "form": "Needs classification",
+    "landmark": "Bibi Ka Maqbara",
+    "landmark_lat": 19.90151,
+    "landmark_lon": 75.320195,
+    "map_id": "Q856259",
+    "source": "https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 8,
+    "minimumHeight": 6,
+    "nearPinParts": 5
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.755
+}

@@ -1,0 +1,64 @@
+{
+  "city": {
+    "rank": 184,
+    "geonames_id": "4699066",
+    "destination": "Houston",
+    "country": "US",
+    "form": "Tower",
+    "landmark": "JPMorgan Chase Tower (Houston)",
+    "landmark_lat": 29.760556,
+    "landmark_lon": -95.363889,
+    "map_id": "Q935919",
+    "source": "https://en.wikipedia.org/wiki/JPMorgan_Chase_Tower_%28Houston%29",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "JPMorgan Chase Tower (Houston)",
+    "parts": [
+      {
+        "ring": [
+          [
+            -17.9,
+            -13.8
+          ],
+          [
+            16.8,
+            10
+          ],
+          [
+            17.8,
+            14.7
+          ],
+          [
+            -6,
+            48.9
+          ],
+          [
+            -10.7,
+            49.9
+          ],
+          [
+            -28.3,
+            38
+          ],
+          [
+            -34.5,
+            4.3
+          ],
+          [
+            -22.6,
+            -13.3
+          ]
+        ],
+        "height": 305,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/297606/-953639"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.236
+}

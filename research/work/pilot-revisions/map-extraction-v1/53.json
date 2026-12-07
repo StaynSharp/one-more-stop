@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 53,
+    "geonames_id": "11072148",
+    "destination": "Puxi",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Jade Buddha Temple",
+    "landmark_lat": 31.24319167,
+    "landmark_lon": 121.44052778,
+    "map_id": "Q967601",
+    "source": "https://www.shanghai.gov.cn/nw17239/20260928/b7e4fcd79c274fb7b95a88f2cfe662df.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.305
+}

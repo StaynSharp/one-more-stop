@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 49,
+    "geonames_id": "1787093",
+    "destination": "Yantai",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Yantai Shimao No.1 The Harbour",
+    "landmark_lat": 37.5401,
+    "landmark_lon": 121.4073,
+    "map_id": "Q5391505",
+    "source": "https://en.wikipedia.org/wiki/Yantai_Shimao_No.1_The_Harbour",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.472
+}

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 444,
+    "geonames_id": "1808956",
+    "destination": "Changzhi",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Shangdang Gate",
+    "landmark_lat": 36.187228,
+    "landmark_lon": 113.1002,
+    "map_id": "",
+    "source": "https://changzhi.gov.cn/zjzz/cyzz/tszz/201705/t20170526_364359.shtml",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 2,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.859
+}

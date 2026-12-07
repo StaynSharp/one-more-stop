@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 772,
+    "geonames_id": "12324556",
+    "destination": "Shizuishan",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Shizuishan Museum",
+    "landmark_lat": 39.0324,
+    "landmark_lon": 106.3799,
+    "map_id": "",
+    "source": "https://www.shizuishan.gov.cn/szsgk/szsjy/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.06
+}

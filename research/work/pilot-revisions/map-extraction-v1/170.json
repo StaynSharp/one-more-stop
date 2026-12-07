@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 170,
+    "geonames_id": "1264733",
+    "destination": "Lucknow",
+    "country": "IN",
+    "form": "Monument",
+    "landmark": "Ambedkar Memorial",
+    "landmark_lat": 26.84793,
+    "landmark_lon": 80.97597,
+    "map_id": "Q4741185",
+    "source": "https://en.wikivoyage.org/wiki/Lucknow#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.465
+}

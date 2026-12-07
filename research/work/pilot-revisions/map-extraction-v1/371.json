@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 371,
+    "geonames_id": "1258847",
+    "destination": "Rājkot",
+    "country": "IN",
+    "form": "Needs classification",
+    "landmark": "Kaba Gandhi No Delo",
+    "landmark_lat": 22.29706667,
+    "landmark_lon": 70.80499722,
+    "map_id": "Q6343704",
+    "source": "https://en.wikipedia.org/wiki/Kaba_Gandhi_No_Delo",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.416
+}

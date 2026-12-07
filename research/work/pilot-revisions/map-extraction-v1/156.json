@@ -1,0 +1,161 @@
+{
+  "city": {
+    "rank": 156,
+    "geonames_id": "2352778",
+    "destination": "Abuja",
+    "country": "NG",
+    "form": "Religious building",
+    "landmark": "National Mosque",
+    "landmark_lat": 9.060233,
+    "landmark_lon": 7.489615,
+    "map_id": "Q1430127",
+    "source": "https://en.wikivoyage.org/wiki/Abuja#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "National Mosque",
+    "parts": [
+      {
+        "ring": [
+          [
+            2.7,
+            -24.2
+          ],
+          [
+            39.2,
+            -23.6
+          ],
+          [
+            39.2,
+            -13.6
+          ],
+          [
+            48,
+            -13.6
+          ],
+          [
+            48,
+            23.5
+          ],
+          [
+            39.2,
+            23.5
+          ],
+          [
+            39.2,
+            33.6
+          ],
+          [
+            2.7,
+            33.6
+          ],
+          [
+            2.7,
+            23.5
+          ],
+          [
+            -6.1,
+            23.5
+          ],
+          [
+            -6.1,
+            -14.2
+          ],
+          [
+            2.7,
+            -14.2
+          ]
+        ],
+        "height": 30,
+        "minHeight": 25
+      },
+      {
+        "ring": [
+          [
+            32.1,
+            21.2
+          ],
+          [
+            26.3,
+            23.5
+          ],
+          [
+            20.4,
+            24.7
+          ],
+          [
+            13.9,
+            23.5
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            3.9,
+            14.7
+          ],
+          [
+            2.1,
+            8.2
+          ],
+          [
+            2.1,
+            1.8
+          ],
+          [
+            4.5,
+            -4.7
+          ],
+          [
+            8.6,
+            -9.4
+          ],
+          [
+            14.5,
+            -13
+          ],
+          [
+            21,
+            -13.6
+          ],
+          [
+            26.8,
+            -13
+          ],
+          [
+            32.1,
+            -10
+          ],
+          [
+            36.9,
+            -5.9
+          ],
+          [
+            39.2,
+            0
+          ],
+          [
+            39.8,
+            5.9
+          ],
+          [
+            39.2,
+            11.8
+          ],
+          [
+            36.3,
+            17.1
+          ]
+        ],
+        "height": 40,
+        "minHeight": 30
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/90602/74896"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.442
+}

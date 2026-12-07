@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 495,
+    "geonames_id": "479561",
+    "destination": "Ufa",
+    "country": "RU",
+    "form": "Monument",
+    "landmark": "Salavat Yulayev Monument",
+    "landmark_lat": 54.7184,
+    "landmark_lon": 55.9259,
+    "map_id": "Q4343335",
+    "source": "https://en.wikivoyage.org/wiki/Ufa#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 37,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.069
+}

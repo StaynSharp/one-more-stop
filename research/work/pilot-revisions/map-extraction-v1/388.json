@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 388,
+    "geonames_id": "1269300",
+    "destination": "Jamshedpur",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "Bhubaneshwari Temple",
+    "landmark_lat": 22.77778,
+    "landmark_lon": 86.25895,
+    "map_id": "",
+    "source": "https://www.incredibleindia.gov.in/en/jharkhand/jamshedpur/bhuvaneshwari-temple",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.476
+}

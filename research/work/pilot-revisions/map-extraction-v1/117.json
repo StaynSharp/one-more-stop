@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 117,
+    "geonames_id": "1007311",
+    "destination": "Durban",
+    "country": "ZA",
+    "form": "Needs classification",
+    "landmark": "UShaka Marine World",
+    "landmark_lat": -29.867443,
+    "landmark_lon": 31.045915,
+    "map_id": "Q288325",
+    "source": "https://en.wikipedia.org/wiki/UShaka_Marine_World",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.496
+}

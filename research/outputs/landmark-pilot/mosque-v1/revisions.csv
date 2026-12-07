@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+Istanbul,Sultanahmet Mosque,Q80541,https://goturkiye.com/istanbul/blue-mosque,../8.png,Replaced incorrect mosque with a six-minaret procedural model and cascading domes,8.png,8.mp4,Sultan Ahmed Mosque,Istanbul,Low,Minaret count and dome arrangement support tentative recognition; simplified proportions remain,Hold for human calibration and Ottoman roof refinement

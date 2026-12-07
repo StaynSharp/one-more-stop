@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 230,
+    "geonames_id": "2422465",
+    "destination": "Conakry",
+    "country": "GN",
+    "form": "Religious building",
+    "landmark": "Grand Mosque of Conakry",
+    "landmark_lat": 9.533175,
+    "landmark_lon": -13.684129,
+    "map_id": "Q254925",
+    "source": "https://en.wikivoyage.org/wiki/Conakry#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 3,
+    "usableParts": 1,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.718
+}

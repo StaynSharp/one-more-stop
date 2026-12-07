@@ -1,0 +1,64 @@
+{
+  "city": {
+    "rank": 716,
+    "geonames_id": "1817993",
+    "destination": "Anqing",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Zhenfeng Pagoda",
+    "landmark_lat": 30.503596,
+    "landmark_lon": 117.04926,
+    "map_id": "Q1049614",
+    "source": "https://en.wikipedia.org/?curid=19773692",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Zhenfeng Pagoda",
+    "parts": [
+      {
+        "ring": [
+          [
+            2.8,
+            -9.5
+          ],
+          [
+            12.1,
+            -6.9
+          ],
+          [
+            16.2,
+            -0.2
+          ],
+          [
+            13.6,
+            9
+          ],
+          [
+            6.4,
+            13.1
+          ],
+          [
+            -2.8,
+            11.1
+          ],
+          [
+            -7,
+            3.9
+          ],
+          [
+            -4.4,
+            -5.4
+          ]
+        ],
+        "height": 26,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/305036/1170493"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.434
+}

@@ -1,0 +1,242 @@
+{
+  "city": {
+    "rank": 884,
+    "geonames_id": "3778045",
+    "destination": "Maturín",
+    "country": "VE",
+    "form": "Religious building",
+    "landmark": "Cathedral of Our Lady of Mount Carmel",
+    "landmark_lat": 9.7451,
+    "landmark_lon": -63.1721,
+    "map_id": "Q5758396",
+    "source": "https://en.wikipedia.org/?curid=50891831",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Cathedral of Our Lady of Mount Carmel",
+    "parts": [
+      {
+        "ring": [
+          [
+            5.3,
+            12.3
+          ],
+          [
+            0,
+            9.3
+          ],
+          [
+            -1.8,
+            7
+          ],
+          [
+            -1.8,
+            2.3
+          ],
+          [
+            1.2,
+            -3
+          ],
+          [
+            7,
+            -4.8
+          ],
+          [
+            12.9,
+            -1.8
+          ],
+          [
+            14.1,
+            1.1
+          ],
+          [
+            14.7,
+            5.8
+          ],
+          [
+            11.1,
+            10.5
+          ]
+        ],
+        "height": 37,
+        "minHeight": 26
+      },
+      {
+        "ring": [
+          [
+            -1.8,
+            -5.4
+          ],
+          [
+            16.4,
+            -4.2
+          ],
+          [
+            14.7,
+            13.5
+          ],
+          [
+            -46.5,
+            8.8
+          ],
+          [
+            -44.7,
+            -8.9
+          ]
+        ],
+        "height": 24,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            5.3,
+            12.3
+          ],
+          [
+            2.3,
+            11.7
+          ],
+          [
+            -1.2,
+            8.2
+          ],
+          [
+            -1.8,
+            2.3
+          ],
+          [
+            1.2,
+            -3
+          ],
+          [
+            7,
+            -4.8
+          ],
+          [
+            12.9,
+            -1.8
+          ],
+          [
+            14.7,
+            2.3
+          ],
+          [
+            14.7,
+            5.8
+          ],
+          [
+            11.7,
+            10.5
+          ]
+        ],
+        "height": 27,
+        "minHeight": 19
+      },
+      {
+        "ring": [
+          [
+            5.3,
+            12.3
+          ],
+          [
+            2.3,
+            11.7
+          ],
+          [
+            -1.2,
+            8.2
+          ],
+          [
+            -1.8,
+            2.3
+          ],
+          [
+            1.2,
+            -3
+          ],
+          [
+            7,
+            -4.8
+          ],
+          [
+            12.9,
+            -1.8
+          ],
+          [
+            14.7,
+            2.3
+          ],
+          [
+            14.7,
+            5.8
+          ],
+          [
+            11.7,
+            10.5
+          ]
+        ],
+        "height": 26,
+        "minHeight": 19
+      },
+      {
+        "ring": [
+          [
+            -1.2,
+            -17.1
+          ],
+          [
+            17,
+            -15.9
+          ],
+          [
+            14.1,
+            25.2
+          ],
+          [
+            -4.1,
+            23.5
+          ]
+        ],
+        "height": 24,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            6.4,
+            5.8
+          ],
+          [
+            4.7,
+            4.6
+          ],
+          [
+            4.7,
+            3.5
+          ],
+          [
+            6.4,
+            2.3
+          ],
+          [
+            8.2,
+            2.9
+          ],
+          [
+            8.2,
+            4.1
+          ]
+        ],
+        "height": 42,
+        "minHeight": 35
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/97451/-631721"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.525
+}

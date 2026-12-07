@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 751,
+    "geonames_id": "1734634",
+    "destination": "Ipoh",
+    "country": "MY",
+    "form": "Needs classification",
+    "landmark": "Ipoh railway station",
+    "landmark_lat": 4.59722222,
+    "landmark_lon": 101.07333333,
+    "map_id": "Q1101067",
+    "source": "https://en.wikipedia.org/?curid=24997345",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.455
+}

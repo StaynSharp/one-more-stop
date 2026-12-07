@@ -1,0 +1,163 @@
+{
+  "city": {
+    "rank": 207,
+    "geonames_id": "3860259",
+    "destination": "Córdoba",
+    "country": "AR",
+    "form": "Religious building",
+    "landmark": "Córdoba Cathedral",
+    "landmark_lat": -31.4167,
+    "landmark_lon": -64.1848,
+    "map_id": "Q2942294",
+    "source": "https://turismo.cordoba.gob.ar/iglesia-catedral/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Córdoba Cathedral",
+    "parts": [
+      {
+        "ring": [
+          [
+            -28.5,
+            -12.5
+          ],
+          [
+            31.5,
+            9.3
+          ],
+          [
+            25.9,
+            23.6
+          ],
+          [
+            -33.6,
+            1.7
+          ]
+        ],
+        "height": 15,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -6.7,
+            10.9
+          ],
+          [
+            -10.2,
+            7.8
+          ],
+          [
+            -10.7,
+            5.3
+          ],
+          [
+            -9.7,
+            0.7
+          ],
+          [
+            -6.1,
+            -2.4
+          ],
+          [
+            -1.1,
+            -2.4
+          ],
+          [
+            2.5,
+            0.7
+          ],
+          [
+            3,
+            2.7
+          ],
+          [
+            2.5,
+            7.3
+          ],
+          [
+            1.5,
+            9.3
+          ],
+          [
+            -2.6,
+            11.4
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            25.9,
+            23.6
+          ],
+          [
+            31.5,
+            9.3
+          ],
+          [
+            39.2,
+            12.4
+          ],
+          [
+            34.1,
+            26.1
+          ]
+        ],
+        "height": 11,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            31.5,
+            9.3
+          ],
+          [
+            34.1,
+            2.2
+          ],
+          [
+            41.2,
+            4.8
+          ],
+          [
+            38.7,
+            11.9
+          ]
+        ],
+        "height": 15,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            25.9,
+            23.6
+          ],
+          [
+            34.1,
+            26.1
+          ],
+          [
+            31.5,
+            33.3
+          ],
+          [
+            23.4,
+            30.7
+          ]
+        ],
+        "height": 15,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-314167/-641848"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.227
+}

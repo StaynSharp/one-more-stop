@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 407,
+    "geonames_id": "1786760",
+    "destination": "Yixing",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Yixing Ceramics Museum",
+    "landmark_lat": 31.261774663929966,
+    "landmark_lon": 119.82515969214141,
+    "map_id": "",
+    "source": "https://en.wuxi.gov.cn/2025-10/14/c_1131992.htm",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.441
+}

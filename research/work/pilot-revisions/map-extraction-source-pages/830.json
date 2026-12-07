@@ -1,0 +1,212 @@
+{
+  "city": {
+    "rank": 830,
+    "geonames_id": "2510911",
+    "destination": "Sevilla",
+    "country": "ES",
+    "form": "Needs classification",
+    "landmark": "Giralda",
+    "landmark_lat": 37.38619444,
+    "landmark_lon": -5.99241667,
+    "map_id": "Q834479",
+    "source": "https://en.wikipedia.org/?curid=2860513",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Giralda",
+    "parts": [
+      {
+        "ring": [
+          [
+            -6,
+            -7
+          ],
+          [
+            -4.5,
+            6.7
+          ],
+          [
+            -18.3,
+            8.1
+          ],
+          [
+            -19.7,
+            -5.6
+          ]
+        ],
+        "height": 87,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -19.7,
+            -5.6
+          ],
+          [
+            -6,
+            -7
+          ],
+          [
+            -4.5,
+            6.7
+          ],
+          [
+            -18.3,
+            8.1
+          ]
+        ],
+        "height": 61,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -15.4,
+            -1.8
+          ],
+          [
+            -9.3,
+            -2.3
+          ],
+          [
+            -8.8,
+            3.4
+          ],
+          [
+            -15,
+            3.9
+          ]
+        ],
+        "height": 75,
+        "minHeight": 65
+      },
+      {
+        "ring": [
+          [
+            -15,
+            1
+          ],
+          [
+            -14,
+            -1.4
+          ],
+          [
+            -12.1,
+            -1.8
+          ],
+          [
+            -9.7,
+            -0.9
+          ],
+          [
+            -9.3,
+            1
+          ],
+          [
+            -10.7,
+            2.9
+          ],
+          [
+            -12.6,
+            3.4
+          ]
+        ],
+        "height": 81,
+        "minHeight": 74
+      },
+      {
+        "ring": [
+          [
+            -16.4,
+            -2.3
+          ],
+          [
+            -8.8,
+            -3.3
+          ],
+          [
+            -7.9,
+            4.3
+          ],
+          [
+            -15.4,
+            4.8
+          ]
+        ],
+        "height": 66,
+        "minHeight": 60
+      },
+      {
+        "ring": [
+          [
+            -13.5,
+            1.5
+          ],
+          [
+            -13.1,
+            -0.9
+          ],
+          [
+            -10.7,
+            -0.4
+          ],
+          [
+            -10.7,
+            1.5
+          ],
+          [
+            -12.1,
+            2.4
+          ]
+        ],
+        "height": 87,
+        "minHeight": 81
+      },
+      {
+        "ring": [
+          [
+            -9.7,
+            31.3
+          ],
+          [
+            -49.1,
+            35.1
+          ],
+          [
+            -49.6,
+            34.2
+          ],
+          [
+            -50.5,
+            34.7
+          ],
+          [
+            -52.9,
+            6.2
+          ],
+          [
+            -18.8,
+            2.9
+          ],
+          [
+            -18.3,
+            8.1
+          ],
+          [
+            -11.6,
+            7.6
+          ]
+        ],
+        "height": 26,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/373862/-59924"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.592
+}

@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 568,
+    "geonames_id": "1266049",
+    "destination": "Kota",
+    "country": "IN",
+    "form": "Palace",
+    "landmark": "Garh Palace",
+    "landmark_lat": 25.17536,
+    "landmark_lon": 75.82979,
+    "map_id": "",
+    "source": "https://www.tourism.rajasthan.gov.in/kota.html",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.819
+}

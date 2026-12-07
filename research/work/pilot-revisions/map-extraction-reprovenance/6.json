@@ -1,0 +1,186 @@
+{
+  "city": {
+    "rank": 6,
+    "geonames_id": "1795565",
+    "destination": "Shenzhen",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Ping An Finance Centre",
+    "landmark_lat": 22.5367,
+    "landmark_lon": 114.0503,
+    "map_id": "Q1077308",
+    "source": "https://en.wikipedia.org/wiki/Ping_An_Finance_Centre",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Ping An Finance Centre",
+    "parts": [
+      {
+        "ring": [
+          [
+            -7.1,
+            -14.7
+          ],
+          [
+            18.3,
+            -14.7
+          ],
+          [
+            11.6,
+            0.7
+          ],
+          [
+            -0.5,
+            0.7
+          ]
+        ],
+        "height": 590,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -0.5,
+            12.8
+          ],
+          [
+            -0.5,
+            0.7
+          ],
+          [
+            11.6,
+            0.7
+          ],
+          [
+            11.6,
+            12.8
+          ]
+        ],
+        "height": 600,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -15.9,
+            -5.4
+          ],
+          [
+            -0.5,
+            0.7
+          ],
+          [
+            -0.5,
+            12.8
+          ],
+          [
+            -15.9,
+            18.9
+          ]
+        ],
+        "height": 590,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -15.9,
+            -5.4
+          ],
+          [
+            -7.6,
+            -6.5
+          ],
+          [
+            -0.5,
+            0.7
+          ]
+        ],
+        "height": 590,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -7.6,
+            -6.5
+          ],
+          [
+            -7.1,
+            -14.7
+          ],
+          [
+            -0.5,
+            0.7
+          ]
+        ],
+        "height": 590,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            27.1,
+            18.9
+          ],
+          [
+            11.6,
+            12.8
+          ],
+          [
+            11.6,
+            0.7
+          ],
+          [
+            27.1,
+            -5.9
+          ]
+        ],
+        "height": 590,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            11.6,
+            0.7
+          ],
+          [
+            18.8,
+            -6.5
+          ],
+          [
+            27.1,
+            -5.9
+          ]
+        ],
+        "height": 590,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            18.3,
+            -14.7
+          ],
+          [
+            18.8,
+            -6.5
+          ],
+          [
+            11.6,
+            0.7
+          ]
+        ],
+        "height": 590,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/225367/1140503"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.311
+}

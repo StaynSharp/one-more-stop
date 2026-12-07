@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 727,
+    "geonames_id": "1863289",
+    "destination": "Hamamatsu",
+    "country": "JP",
+    "form": "Fortification",
+    "landmark": "Hamamatsu Castle",
+    "landmark_lat": 34.71178,
+    "landmark_lon": 137.72488,
+    "map_id": "",
+    "source": "https://en.wikipedia.org/wiki/Hamamatsu_Castle",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.259
+}

@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 283,
+    "geonames_id": "232422",
+    "destination": "Kampala",
+    "country": "UG",
+    "form": "Religious building",
+    "landmark": "Uganda National Mosque",
+    "landmark_lat": 0.31549,
+    "landmark_lon": 32.56847,
+    "map_id": "Q4022677",
+    "source": "https://en.wikivoyage.org/wiki/Kampala#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 2.172
+}

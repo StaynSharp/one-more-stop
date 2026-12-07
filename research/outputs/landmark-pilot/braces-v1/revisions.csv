@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+Hong Kong,Bank of China Tower,Q864813,https://www.bochk.com/en/aboutus/corpprofile/boctower.html,../44.png,Added visible diagonal facade braces to procedural tower,44.png,44.mp4,Bank of China Tower,Hong Kong,Low,Brace pattern cues the building but smoke overlaps the tower and the city guess depends on the landmark,Hold for human calibration and framing

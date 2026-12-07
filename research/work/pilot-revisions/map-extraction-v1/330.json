@@ -1,0 +1,107 @@
+{
+  "city": {
+    "rank": 330,
+    "geonames_id": "3405870",
+    "destination": "Belém",
+    "country": "BR",
+    "form": "Needs classification",
+    "landmark": "Theatro da Paz",
+    "landmark_lat": -1.45277778,
+    "landmark_lon": -48.49361111,
+    "map_id": "Q3063375",
+    "source": "https://www.theatrodapaz.com.br/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Theatro da Paz",
+    "parts": [
+      {
+        "ring": [
+          [
+            -21.9,
+            -10.4
+          ],
+          [
+            -14.7,
+            -3.8
+          ],
+          [
+            -13.5,
+            -5
+          ],
+          [
+            5.6,
+            14.1
+          ],
+          [
+            4.4,
+            14.7
+          ],
+          [
+            24,
+            34.3
+          ],
+          [
+            0.2,
+            58.8
+          ],
+          [
+            -18.9,
+            40.3
+          ],
+          [
+            -20.1,
+            41.5
+          ],
+          [
+            -39.8,
+            21.8
+          ],
+          [
+            -38.6,
+            20
+          ],
+          [
+            -42.7,
+            15.8
+          ],
+          [
+            -42.7,
+            11.7
+          ],
+          [
+            -38.6,
+            8.1
+          ],
+          [
+            -42.2,
+            4.5
+          ],
+          [
+            -30.8,
+            -7.4
+          ],
+          [
+            -26.6,
+            -3.2
+          ],
+          [
+            -24.3,
+            -6.2
+          ],
+          [
+            -24.9,
+            -6.8
+          ]
+        ],
+        "height": 11,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/-14528/-484936"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.522
+}

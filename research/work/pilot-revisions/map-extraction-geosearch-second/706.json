@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 706,
+    "geonames_id": "3397277",
+    "destination": "João Pessoa",
+    "country": "BR",
+    "form": "Tower",
+    "landmark": "Cabo Branco Lighthouse",
+    "landmark_lat": -7.14861111,
+    "landmark_lon": -34.79666667,
+    "map_id": "Q5015722",
+    "source": "https://en.wikipedia.org/?curid=27635641",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.437
+}

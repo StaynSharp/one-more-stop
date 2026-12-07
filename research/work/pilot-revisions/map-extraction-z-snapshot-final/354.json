@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 354,
+    "geonames_id": "1803300",
+    "destination": "Liuzhou",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Diwang International Fortune Center",
+    "landmark_lat": 24.3206534,
+    "landmark_lon": 109.4117163,
+    "map_id": "Q2676828",
+    "source": "https://en.wikipedia.org/wiki/Diwang_International_Fortune_Center",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 0,
+    "minimumHeight": 6,
+    "nearPinParts": 0
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.099
+}

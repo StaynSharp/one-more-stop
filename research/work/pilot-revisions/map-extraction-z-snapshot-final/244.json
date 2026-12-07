@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 244,
+    "geonames_id": "2335727",
+    "destination": "Kaduna",
+    "country": "NG",
+    "form": "Arena",
+    "landmark": "Ahmadu Bello Stadium",
+    "landmark_lat": 10.50027,
+    "landmark_lon": 7.42835,
+    "map_id": "Q401013",
+    "source": "https://en.wikivoyage.org/wiki/Kaduna#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 5,
+    "usableParts": 3,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.938
+}

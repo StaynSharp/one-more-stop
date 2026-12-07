@@ -1,0 +1,47 @@
+{
+  "city": {
+    "rank": 285,
+    "geonames_id": "2538475",
+    "destination": "Rabat",
+    "country": "MA",
+    "form": "Tower",
+    "landmark": "Hassan Tower",
+    "landmark_lat": 34.02416111,
+    "landmark_lon": -6.822825,
+    "map_id": "Q579331",
+    "source": "https://whc.unesco.org/en/list/1401/",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": {
+    "label": "Hassan Tower",
+    "parts": [
+      {
+        "ring": [
+          [
+            7.3,
+            -7.4
+          ],
+          [
+            13.7,
+            7
+          ],
+          [
+            -0.6,
+            12.9
+          ],
+          [
+            -7,
+            -0.9
+          ]
+        ],
+        "height": 44,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/340242/-68228"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "seconds": 0.72
+}

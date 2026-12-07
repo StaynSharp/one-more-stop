@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 770,
+    "geonames_id": "1732903",
+    "destination": "Shah Alam",
+    "country": "MY",
+    "form": "Religious building",
+    "landmark": "Sultan Salahuddin Abdul Aziz Mosque",
+    "landmark_lat": 3.078,
+    "landmark_lon": 101.521,
+    "map_id": "Q308510",
+    "source": "https://en.wikipedia.org/?curid=4282154",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.614
+}

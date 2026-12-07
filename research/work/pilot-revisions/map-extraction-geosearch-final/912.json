@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 912,
+    "geonames_id": "3693528",
+    "destination": "Piura",
+    "country": "PE",
+    "form": "Religious building",
+    "landmark": "Piura Cathedral",
+    "landmark_lat": -5.1966,
+    "landmark_lon": -80.6268,
+    "map_id": "Q26250307",
+    "source": "https://en.wikipedia.org/?curid=53203094",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.716
+}

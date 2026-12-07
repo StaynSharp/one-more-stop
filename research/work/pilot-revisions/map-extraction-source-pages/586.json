@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 586,
+    "geonames_id": "3645528",
+    "destination": "Ciudad Guayana",
+    "country": "VE",
+    "form": "Needs classification",
+    "landmark": "Macagua Dam",
+    "landmark_lat": 8.30388889,
+    "landmark_lon": -62.66805556,
+    "map_id": "Q1328571",
+    "source": "https://en.wikipedia.org/?curid=30455266",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.985
+}

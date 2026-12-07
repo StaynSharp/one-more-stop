@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 62,
+    "geonames_id": "2147714",
+    "destination": "Sydney",
+    "country": "AU",
+    "form": "Needs classification",
+    "landmark": "Sydney Opera House",
+    "landmark_lat": -33.85722,
+    "landmark_lon": 151.21526,
+    "map_id": "Q45178",
+    "source": "https://en.wikivoyage.org/wiki/Sydney/City_Centre#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.273
+}

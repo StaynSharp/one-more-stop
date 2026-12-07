@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 570,
+    "geonames_id": "6943660",
+    "destination": "Shivaji Nagar",
+    "country": "IN",
+    "form": "Needs classification",
+    "landmark": "Pataleshwar Caves",
+    "landmark_lat": 18.527,
+    "landmark_lon": 73.84977778,
+    "map_id": "Q7144204",
+    "source": "https://en.wikipedia.org/wiki/Pataleshwar_Caves",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 20,
+    "usableParts": 10,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 2.34
+}

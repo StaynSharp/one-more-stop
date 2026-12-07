@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 97,
+    "geonames_id": "344979",
+    "destination": "Addis Ababa",
+    "country": "ET",
+    "form": "Religious building",
+    "landmark": "Holy Trinity Cathedral",
+    "landmark_lat": 9.0308,
+    "landmark_lon": 38.766,
+    "map_id": "Q2599114",
+    "source": "https://en.wikivoyage.org/wiki/Addis_Ababa#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.435
+}

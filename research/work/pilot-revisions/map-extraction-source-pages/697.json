@@ -1,0 +1,20 @@
+{
+  "city": {
+    "rank": 697,
+    "geonames_id": "3522790",
+    "destination": "Naucalpan de Juárez",
+    "country": "MX",
+    "form": "Needs classification",
+    "landmark": "Torres de Satélite",
+    "landmark_lat": 19.49926389,
+    "landmark_lon": -99.23688611,
+    "map_id": "Q3353239",
+    "source": "https://en.wikipedia.org/?curid=2998181",
+    "identity_status": "Source-page pin; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.25
+}

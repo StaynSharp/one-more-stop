@@ -1,0 +1,19 @@
+{
+  "city": {
+    "rank": 980,
+    "geonames_id": "4347778",
+    "destination": "Baltimore",
+    "country": "US",
+    "form": "Needs classification",
+    "landmark": "National Aquarium",
+    "landmark_lat": 39.2844,
+    "landmark_lon": -76.6069,
+    "map_id": "Q1000257",
+    "source": "https://en.wikivoyage.org/wiki/Baltimore/South_Baltimore#See",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "seconds": 0.485
+}

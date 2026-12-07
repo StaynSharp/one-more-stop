@@ -1,0 +1,2 @@
+destination,landmark,map_id,source,prior_still,revision,phone_still,phone_clip,terra_landmark,terra_city,terra_confidence,main_issue,status
+San Francisco,Golden Gate Bridge,Q44440,https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/,../bridge-v1/701.png,Compressed the span and widened the tower legs for phone visibility,701.png,701.mp4,Golden Gate Bridge,San Francisco,Low,Orange suspension bridge is suggestive but simplified tower details and absence of water limit recognition,Hold for water context and human calibration

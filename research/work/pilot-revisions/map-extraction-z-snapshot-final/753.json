@@ -1,0 +1,26 @@
+{
+  "city": {
+    "rank": 753,
+    "geonames_id": "88319",
+    "destination": "Benghazi",
+    "country": "LY",
+    "form": "Religious building",
+    "landmark": "Benghazi Cathedral",
+    "landmark_lat": 32.113889,
+    "landmark_lon": 20.059444,
+    "map_id": "Q773980",
+    "source": "https://en.wikipedia.org/wiki/Benghazi_Cathedral",
+    "identity_status": "Candidate; verify geometry belongs to this feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 5,
+    "minimumHeight": 6,
+    "nearPinParts": 1
+  },
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.537
+}
