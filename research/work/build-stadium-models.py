@@ -4,10 +4,11 @@ Usage (from `research`): python3 work/build-stadium-models.py \
     stadium-review-20 stadium-profile-batch-20 work/stadium-pins-batch-20.json
 
 The extracted footprint from the recorded OpenFreeMap snapshot supplies the
-ground plate and its extent; the bowl, tiers, roof ring and masts are
-procedural, derived from the published exterior proportions of each stadium
-and scaled to that footprint. Every added part is tagged `procedural: true` so
-an evidence review can separate map-derived geometry from modelling.
+ground plate and its extent. The three seating bands, roof ring and masts are
+authored here with approximate heights chosen for this revision; no verified
+exterior reference supplied their proportions, and they are not evidence of
+the buildings' massing. Every added part is tagged `procedural: true` so an
+evidence review can separate map-derived geometry from modelling.
 """
 import json
 import math

@@ -22,9 +22,15 @@ for city in json.loads((root / batch_input).read_text()):
     if not all((captures / file).is_file() for file in (still, clip)):
         continue
     rank_model = json.loads((models / f'{rank}.json').read_text())
+    parts = rank_model['model']['parts']
+    procedural = sum(1 for part in parts if part.get('procedural'))
+    derived = len(parts) - procedural
+    revision = (f'Rendered {derived} map-derived parts from recorded snapshot'
+                if not procedural else
+                f'Rendered {derived} map-derived part(s) plus {procedural} procedural parts')
     rows.append(previous.get(city['geonames_id']) or {
         **{key: city[key] for key in fields[:5]},
-        'revision': f'Rendered {len(rank_model["model"]["parts"])} map-derived parts from recorded snapshot',
+        'revision': revision,
         'phone_still': still, 'phone_clip': clip,
         'main_issue': 'Extracted feature identity unverified',
         'status': 'Hold for feature identity and blind review',

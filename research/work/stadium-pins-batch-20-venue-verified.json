@@ -1,0 +1,28 @@
+[
+  {
+    "rank": 526,
+    "geonames_id": "964420",
+    "destination": "Gqeberha",
+    "country": "ZA",
+    "form": "Stadium",
+    "landmark": "Nelson Mandela Bay Stadium",
+    "landmark_lat": -33.937778,
+    "landmark_lon": 25.598889,
+    "map_id": "Q181445",
+    "source": "https://www.wikidata.org/wiki/Q181445",
+    "identity_status": "Entity pin; verify geometry belongs to the landmark"
+  },
+  {
+    "rank": 994,
+    "geonames_id": "10063567",
+    "destination": "Iskandar Puteri",
+    "country": "MY",
+    "form": "Stadium",
+    "landmark": "Sultan Ibrahim Stadium",
+    "landmark_lat": 1.4817222222222222,
+    "landmark_lon": 103.61925,
+    "map_id": "Q48727156",
+    "source": "https://www.wikidata.org/wiki/Q48727156",
+    "identity_status": "Entity pin; verify geometry belongs to the landmark"
+  }
+]
