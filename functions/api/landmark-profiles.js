@@ -51,6 +51,39 @@ function orientalPearlTower() {
   return {label:'Oriental Pearl Tower',id:'osm/312418/1214958',parts,source:'procedural'};
 }
 
+const petronasId = 'osm/31578/1017116';
+// Older Kuala Lumpur greetings could pin either of these discovery results.
+const previousKualaLumpurIds = ['osm/31376/1016874','osm/31419/1016917'];
+
+// Original geometry. Architectural dimensions and the KLCC location:
+// https://www.petronastwintowers.com.my/the-towers/design-structure/
+// https://www.wikidata.org/wiki/Q83063
+function petronasTwinTowers() {
+  const parts = [];
+  for (const center of [-52,52]) {
+    function section(radius, minHeight, height) {
+      // Alternating radii suggest the eight-pointed plan and fluted facade.
+      const ring = Array.from({length:16},(_,i) => {
+        const angle = i*Math.PI/8;
+        const r = radius*(i%2 ? .87 : 1);
+        return [center+r*Math.cos(angle),r*Math.sin(angle)].map(value => Math.round(value*10)/10);
+      });
+      parts.push({ring,minHeight,height});
+    }
+    const tiers = [
+      [23,0,189],[21,189,245],[19,245,291],[16,291,327],
+      [13,327,355],[10,355,374],[7,374,389],[4.5,389,402],
+      [2.2,402,428],[1.2,428,452]
+    ];
+    for (const [radius,bottom,top] of tiers) section(radius,bottom,top);
+    for (const floor of [24,48,72,96,120,144,168]) section(24.1,floor,floor+2.3);
+    for (const [radius,bottom] of tiers.slice(1,7)) section(radius+1.1,bottom,bottom+2.6);
+  }
+  const bridgeDeck = {ring:[[-31,-4],[31,-4],[31,4],[-31,4]],minHeight:165,height:174};
+  parts.push(bridgeDeck);
+  return {label:'Petronas Twin Towers',id:petronasId,parts,source:'procedural'};
+}
+
 // Checked building geometry returned by OpenFreeMap for the Empire State Building.
 const empireStateBuilding = {
   label:"Empire State Building",
@@ -69,6 +102,8 @@ const empireStateBuilding = {
 };
 
 export function knownLandmark(lat,lon,id) {
+  if (Math.hypot(lat-3.1412,lon-101.6865)<.018 &&
+      (!id || id===petronasId || previousKualaLumpurIds.includes(id))) return petronasTwinTowers();
   if(Math.hypot(lat-23.13,lon-113.26)<.045 && (!id || id==='osm/231472/1132630')) return cantonTower();
   if(Math.hypot(lat-31.222,lon-121.46)<.065 && (!id || id==='osm/312418/1214958')) return orientalPearlTower();
   if(Math.hypot(lat-40.714,lon+74.006)<.035 && (!id || id===empireStateBuilding.id)) return empireStateBuilding;
