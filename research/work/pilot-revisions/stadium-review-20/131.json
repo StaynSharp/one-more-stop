@@ -1,0 +1,135 @@
+{
+  "city": {
+    "rank": 131,
+    "geonames_id": "1843564",
+    "destination": "Incheon",
+    "country": "KR",
+    "form": "Stadium",
+    "landmark": "Incheon Munhak Stadium",
+    "landmark_lat": 37.434984,
+    "landmark_lon": 126.690699,
+    "map_id": "Q138554",
+    "source": "https://www.wikidata.org/wiki/Q138554",
+    "identity_status": "Entity pin; verify geometry belongs to the landmark"
+  },
+  "model": {
+    "label": "Incheon Munhak Stadium",
+    "parts": [
+      {
+        "ring": [
+          [
+            -50.7,
+            -127.7
+          ],
+          [
+            -20.9,
+            -136.7
+          ],
+          [
+            8.5,
+            -139
+          ],
+          [
+            39.8,
+            -133.8
+          ],
+          [
+            70.1,
+            -120.6
+          ],
+          [
+            95.7,
+            -98.8
+          ],
+          [
+            116.5,
+            -67.5
+          ],
+          [
+            127.4,
+            -36.2
+          ],
+          [
+            129.8,
+            -5.9
+          ],
+          [
+            124.6,
+            26.7
+          ],
+          [
+            108.9,
+            61.3
+          ],
+          [
+            85.7,
+            89.7
+          ],
+          [
+            59.7,
+            108.2
+          ],
+          [
+            31.2,
+            119.1
+          ],
+          [
+            0,
+            121.5
+          ],
+          [
+            -30.8,
+            116.3
+          ],
+          [
+            -60.6,
+            103.5
+          ],
+          [
+            -87.2,
+            78.8
+          ],
+          [
+            -107.1,
+            47.1
+          ],
+          [
+            -117.9,
+            14.9
+          ],
+          [
+            -120.8,
+            -14.9
+          ],
+          [
+            -115.1,
+            -47.6
+          ],
+          [
+            -100,
+            -81.2
+          ],
+          [
+            -77.7,
+            -108.7
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/374350/1266907"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 16,
+    "usableParts": 1,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.937
+}
