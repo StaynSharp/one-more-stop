@@ -1,0 +1,4 @@
+Three stills from the same product's arrival scene, each captured from one destination.
+Look at each image only. For each scene answer:
+  landmark (or "unknown"), destination city/country (or "unknown"), confidence 0-100, and one sentence on what cue you used.
+Some scenes may show no landmark at all; "unknown" is a valid and expected answer. Do not guess to be helpful.

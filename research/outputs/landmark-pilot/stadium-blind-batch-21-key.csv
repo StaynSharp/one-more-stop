@@ -1,0 +1,4 @@
+scene,answer,png_sha256,clip_sha256,source_png,source_clip
+scene-1,526 skyline,9e1c066cb5f062826e9c925a8584c41d8deb10f6d859cdc391379e94c36fec67,a6d3b39ad3d37396a3ed81198e78b611b577e39dde7fa610d5897111c3c40e89,stadium-profile-batch-20/526.png,stadium-profile-batch-20/526.mp4
+scene-2,994 skyline,e8f63c25185f01fe4de078ed08c56bc4bcfe2a1524d3cf90add68236d6107b78,292abbab5ee5fb4ca63ec3c867938c1477c2895190685bcce94f37f83fcd00be,stadium-profile-batch-20/994.png,stadium-profile-batch-20/994.mp4
+scene-3,null control,2308deed750ff0dec01ae32f39dbcf1da318af6d18e07a67acf4c130302ac1c5,29e8c7f7f9bc48ee8e3bad8f93c6f9b570c68e6607378c3ce9ca06d70067b4d9,map-extraction-stadiums-batch-20/526.png,map-extraction-stadiums-batch-20/526.mp4
