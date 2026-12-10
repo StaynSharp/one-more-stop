@@ -1,0 +1,55 @@
+{
+  "city": {
+    "rank": 31,
+    "geonames_id": "1799962",
+    "destination": "Nanjing",
+    "country": "CN",
+    "form": "Monument",
+    "landmark": "Dr. Sun Yat-sen Mausoleum",
+    "landmark_lat": 32.06437,
+    "landmark_lon": 118.84829,
+    "map_id": "Q1338405",
+    "source": "https://en.wikivoyage.org/wiki/Nanjing#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Dr. Sun Yat-sen Mausoleum",
+    "parts": [
+      {
+        "ring": [
+          [
+            -13.2,
+            10.7
+          ],
+          [
+            -14.2,
+            -12.1
+          ],
+          [
+            12.6,
+            -13.6
+          ],
+          [
+            14.1,
+            9.2
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/320644/1188483"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 2,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.372
+}

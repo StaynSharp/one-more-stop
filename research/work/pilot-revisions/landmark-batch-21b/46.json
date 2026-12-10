@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 46,
+    "geonames_id": "1790842",
+    "destination": "Wuzhong",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "One Hundred and Eight Stupas",
+    "landmark_lat": 37.87416667,
+    "landmark_lon": 105.97861111,
+    "map_id": "Q1637483",
+    "source": "https://en.wikipedia.org/wiki/One_Hundred_and_Eight_Stupas",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 0,
+    "minimumHeight": 3,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.503
+}

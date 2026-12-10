@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 100,
+    "geonames_id": "1795940",
+    "destination": "Shantou",
+    "country": "CN",
+    "form": "Bridge",
+    "landmark": "Shantou Bay Bridge",
+    "landmark_lat": 23.331883,
+    "landmark_lon": 116.744884,
+    "map_id": "Q7489099",
+    "source": "https://en.wikipedia.org/wiki/Shantou_Bay_Bridge",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 0,
+    "minimumHeight": 3,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.415
+}

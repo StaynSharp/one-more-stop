@@ -1,0 +1,55 @@
+{
+  "city": {
+    "rank": 53,
+    "geonames_id": "11072148",
+    "destination": "Puxi",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Jade Buddha Temple",
+    "landmark_lat": 31.24319167,
+    "landmark_lon": 121.44052778,
+    "map_id": "Q967601",
+    "source": "https://www.shanghai.gov.cn/nw17239/20260928/b7e4fcd79c274fb7b95a88f2cfe662df.html",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Jade Buddha Temple",
+    "parts": [
+      {
+        "ring": [
+          [
+            -6.2,
+            3.1
+          ],
+          [
+            7.6,
+            -6.1
+          ],
+          [
+            13.7,
+            3.6
+          ],
+          [
+            -0.1,
+            12.3
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/312432/1214405"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 24,
+    "usableParts": 22,
+    "minimumHeight": 3,
+    "nearPinParts": 4
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.977
+}

@@ -1,0 +1,146 @@
+{
+  "city": {
+    "rank": 54,
+    "geonames_id": "1784658",
+    "destination": "Zhengzhou",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Henan Museum",
+    "landmark_lat": 34.788889,
+    "landmark_lon": 113.666111,
+    "map_id": "Q857752",
+    "source": "https://en.wikivoyage.org/wiki/Zhengzhou#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Henan Museum",
+    "source": "OpenStreetMap plate + procedural gable",
+    "wikidata": "Q857752",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            29,
+            -38.2
+          ],
+          [
+            29,
+            0
+          ],
+          [
+            -20,
+            0
+          ],
+          [
+            -20.5,
+            -38.2
+          ],
+          [
+            -69.5,
+            -37.7
+          ],
+          [
+            -69.5,
+            -100.9
+          ],
+          [
+            77,
+            -101.4
+          ],
+          [
+            77,
+            -38.2
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -51.27,
+            -35.49
+          ],
+          [
+            51.27,
+            -35.49
+          ],
+          [
+            51.27,
+            35.49
+          ],
+          [
+            -51.27,
+            35.49
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 14,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -54.94,
+            -38.03
+          ],
+          [
+            54.94,
+            -38.03
+          ],
+          [
+            54.94,
+            38.03
+          ],
+          [
+            -54.94,
+            38.03
+          ]
+        ],
+        "minHeight": 14,
+        "height": 20,
+        "color": 12173512,
+        "procedural": true,
+        "form": "gable"
+      },
+      {
+        "ring": [
+          [
+            -14.65,
+            -10.14
+          ],
+          [
+            14.65,
+            -10.14
+          ],
+          [
+            14.65,
+            10.14
+          ],
+          [
+            -14.65,
+            10.14
+          ]
+        ],
+        "minHeight": 20,
+        "height": 28,
+        "color": 14209730,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural gable on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 13,
+    "usableParts": 1,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.47
+}

@@ -1,0 +1,130 @@
+{
+  "city": {
+    "rank": 60,
+    "geonames_id": "2038180",
+    "destination": "Changchun",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Museum of the Imperial Palace of Manchukuo",
+    "landmark_lat": 43.90356,
+    "landmark_lon": 125.3428,
+    "map_id": "Q83332",
+    "source": "https://en.wikivoyage.org/wiki/Changchun#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Museum of the Imperial Palace of Manchukuo",
+    "source": "OpenStreetMap plate + procedural gable",
+    "wikidata": "Q83332",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            -17.4,
+            -17.9
+          ],
+          [
+            -9.2,
+            -20.1
+          ],
+          [
+            -0.6,
+            19.5
+          ],
+          [
+            -8.8,
+            21.2
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -5.88,
+            -14.45
+          ],
+          [
+            5.88,
+            -14.45
+          ],
+          [
+            5.88,
+            14.45
+          ],
+          [
+            -5.88,
+            14.45
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 14,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -6.3,
+            -15.49
+          ],
+          [
+            6.3,
+            -15.49
+          ],
+          [
+            6.3,
+            15.49
+          ],
+          [
+            -6.3,
+            15.49
+          ]
+        ],
+        "minHeight": 14,
+        "height": 20,
+        "color": 12173512,
+        "procedural": true,
+        "form": "gable"
+      },
+      {
+        "ring": [
+          [
+            -1.68,
+            -4.13
+          ],
+          [
+            1.68,
+            -4.13
+          ],
+          [
+            1.68,
+            4.13
+          ],
+          [
+            -1.68,
+            4.13
+          ]
+        ],
+        "minHeight": 20,
+        "height": 28,
+        "color": 14209730,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural gable on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 13,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.427
+}

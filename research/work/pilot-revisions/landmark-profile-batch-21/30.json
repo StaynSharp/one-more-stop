@@ -1,0 +1,146 @@
+{
+  "city": {
+    "rank": 30,
+    "geonames_id": "1791681",
+    "destination": "Weifang",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Weifang World Kite Museum",
+    "landmark_lat": 36.70372,
+    "landmark_lon": 119.10899,
+    "map_id": "Q55698056",
+    "source": "https://en.wikivoyage.org/wiki/Weifang#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Weifang World Kite Museum",
+    "source": "OpenStreetMap plate + procedural gable",
+    "wikidata": "Q55698056",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            -34,
+            -26.8
+          ],
+          [
+            80.8,
+            -29.6
+          ],
+          [
+            81.3,
+            25.4
+          ],
+          [
+            -36.4,
+            27.3
+          ],
+          [
+            -35.9,
+            6.2
+          ],
+          [
+            -41.6,
+            5.8
+          ],
+          [
+            -41.6,
+            -10
+          ],
+          [
+            -34.4,
+            -11.9
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -43.02,
+            -19.91
+          ],
+          [
+            43.02,
+            -19.91
+          ],
+          [
+            43.02,
+            19.91
+          ],
+          [
+            -43.02,
+            19.91
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 14,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -46.09,
+            -21.34
+          ],
+          [
+            46.09,
+            -21.34
+          ],
+          [
+            46.09,
+            21.34
+          ],
+          [
+            -46.09,
+            21.34
+          ]
+        ],
+        "minHeight": 14,
+        "height": 20,
+        "color": 12173512,
+        "procedural": true,
+        "form": "gable"
+      },
+      {
+        "ring": [
+          [
+            -12.29,
+            -5.69
+          ],
+          [
+            12.29,
+            -5.69
+          ],
+          [
+            12.29,
+            5.69
+          ],
+          [
+            -12.29,
+            5.69
+          ]
+        ],
+        "minHeight": 20,
+        "height": 28,
+        "color": 14209730,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural gable on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 1,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.428
+}

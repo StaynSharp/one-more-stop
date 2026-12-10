@@ -1,0 +1,202 @@
+{
+  "city": {
+    "rank": 39,
+    "geonames_id": "1581130",
+    "destination": "Hanoi",
+    "country": "VN",
+    "form": "Religious building",
+    "landmark": "Temple of Literature",
+    "landmark_lat": 21.0291,
+    "landmark_lon": 105.8361,
+    "map_id": "Q1202019",
+    "source": "https://en.wikivoyage.org/wiki/Hanoi#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Temple of Literature",
+    "source": "OpenStreetMap plate + procedural dome",
+    "wikidata": "Q1202019",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            20,
+            -10.7
+          ],
+          [
+            26.7,
+            -7.9
+          ],
+          [
+            17.8,
+            14.9
+          ],
+          [
+            11.7,
+            12.1
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -4.65,
+            -7.94
+          ],
+          [
+            4.65,
+            -7.94
+          ],
+          [
+            4.65,
+            7.94
+          ],
+          [
+            -4.65,
+            7.94
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 12,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -3.38,
+            -5.76
+          ],
+          [
+            3.38,
+            -5.76
+          ],
+          [
+            3.38,
+            5.76
+          ],
+          [
+            -3.38,
+            5.76
+          ]
+        ],
+        "minHeight": 12,
+        "height": 15,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -3.75,
+            -6.4
+          ],
+          [
+            3.75,
+            -6.4
+          ],
+          [
+            3.75,
+            6.4
+          ],
+          [
+            -3.75,
+            6.4
+          ]
+        ],
+        "minHeight": 15,
+        "height": 22,
+        "color": 12175547,
+        "procedural": true,
+        "form": "roundDome"
+      },
+      {
+        "ring": [
+          [
+            -0.64,
+            -0.64
+          ],
+          [
+            0.64,
+            -0.64
+          ],
+          [
+            0.64,
+            0.64
+          ],
+          [
+            -0.64,
+            0.64
+          ]
+        ],
+        "minHeight": 22,
+        "height": 28,
+        "color": 14209730,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            10.02
+          ],
+          [
+            1.5,
+            10.02
+          ],
+          [
+            1.5,
+            13.02
+          ],
+          [
+            -1.5,
+            13.02
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            -13.02
+          ],
+          [
+            1.5,
+            -13.02
+          ],
+          [
+            1.5,
+            -10.02
+          ],
+          [
+            -1.5,
+            -10.02
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural dome on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 112,
+    "usableParts": 37,
+    "minimumHeight": 3,
+    "nearPinParts": 2
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.742
+}

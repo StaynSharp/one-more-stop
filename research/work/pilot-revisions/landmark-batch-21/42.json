@@ -1,0 +1,183 @@
+{
+  "city": {
+    "rank": 42,
+    "geonames_id": "3688689",
+    "destination": "Bogotá",
+    "country": "CO",
+    "form": "Arena",
+    "landmark": "Estadio El Campín",
+    "landmark_lat": 4.64611111,
+    "landmark_lon": -74.0775,
+    "map_id": "Q179027",
+    "source": "https://en.wikipedia.org/wiki/Estadio_El_Camp%C3%ADn",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Estadio El Campín",
+    "parts": [
+      {
+        "ring": [
+          [
+            -71.4,
+            -56.1
+          ],
+          [
+            -66.1,
+            -66.2
+          ],
+          [
+            -57.7,
+            -75.7
+          ],
+          [
+            -48.8,
+            -84
+          ],
+          [
+            -35.2,
+            -91.8
+          ],
+          [
+            -22.7,
+            -97.1
+          ],
+          [
+            -6.6,
+            -100.7
+          ],
+          [
+            9.4,
+            -100.1
+          ],
+          [
+            23.7,
+            -95.9
+          ],
+          [
+            36.8,
+            -90
+          ],
+          [
+            47.5,
+            -81.7
+          ],
+          [
+            59.4,
+            -69.2
+          ],
+          [
+            68.9,
+            -53.7
+          ],
+          [
+            73.6,
+            -34.1
+          ],
+          [
+            74.2,
+            -15.7
+          ],
+          [
+            73.1,
+            15.8
+          ],
+          [
+            70.7,
+            42.6
+          ],
+          [
+            64.7,
+            69.9
+          ],
+          [
+            58.8,
+            90.7
+          ],
+          [
+            48.7,
+            107.4
+          ],
+          [
+            36.2,
+            119.9
+          ],
+          [
+            24.3,
+            128.2
+          ],
+          [
+            4.7,
+            134.1
+          ],
+          [
+            -13.2,
+            135.3
+          ],
+          [
+            -32.2,
+            132.4
+          ],
+          [
+            -51.2,
+            124
+          ],
+          [
+            -65.5,
+            112.7
+          ],
+          [
+            -75.6,
+            100.9
+          ],
+          [
+            -82.1,
+            84.8
+          ],
+          [
+            -85.1,
+            71.1
+          ],
+          [
+            -95.2,
+            70.5
+          ],
+          [
+            -96.4,
+            58
+          ],
+          [
+            -96.4,
+            20
+          ],
+          [
+            -94,
+            -16.3
+          ],
+          [
+            -89.3,
+            -35.9
+          ],
+          [
+            -80.3,
+            -60.3
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/46461/-740775"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 27,
+    "usableParts": 1,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.585
+}

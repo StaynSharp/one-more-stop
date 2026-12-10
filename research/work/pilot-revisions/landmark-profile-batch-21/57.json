@@ -1,0 +1,202 @@
+{
+  "city": {
+    "rank": 57,
+    "geonames_id": "1799869",
+    "destination": "Nanning",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Nanning Mosque",
+    "landmark_lat": 22.81779,
+    "landmark_lon": 108.31418,
+    "map_id": "Q19840469",
+    "source": "https://en.wikivoyage.org/wiki/Nanning#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Nanning Mosque",
+    "source": "OpenStreetMap plate + procedural dome",
+    "wikidata": "Q19840469",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            -15.7,
+            -26.6
+          ],
+          [
+            25.5,
+            17.9
+          ],
+          [
+            9,
+            32.8
+          ],
+          [
+            -32.8,
+            -12.3
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -18.07,
+            -18.41
+          ],
+          [
+            18.07,
+            -18.41
+          ],
+          [
+            18.07,
+            18.41
+          ],
+          [
+            -18.07,
+            18.41
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 12,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -13.12,
+            -13.37
+          ],
+          [
+            13.12,
+            -13.37
+          ],
+          [
+            13.12,
+            13.37
+          ],
+          [
+            -13.12,
+            13.37
+          ]
+        ],
+        "minHeight": 12,
+        "height": 15,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -14.57,
+            -14.85
+          ],
+          [
+            14.57,
+            -14.85
+          ],
+          [
+            14.57,
+            14.85
+          ],
+          [
+            -14.57,
+            14.85
+          ]
+        ],
+        "minHeight": 15,
+        "height": 22,
+        "color": 12175547,
+        "procedural": true,
+        "form": "roundDome"
+      },
+      {
+        "ring": [
+          [
+            -1.49,
+            -1.49
+          ],
+          [
+            1.49,
+            -1.49
+          ],
+          [
+            1.49,
+            1.49
+          ],
+          [
+            -1.49,
+            1.49
+          ]
+        ],
+        "minHeight": 22,
+        "height": 28,
+        "color": 14209730,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            25.23
+          ],
+          [
+            1.5,
+            25.23
+          ],
+          [
+            1.5,
+            28.23
+          ],
+          [
+            -1.5,
+            28.23
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            -28.23
+          ],
+          [
+            1.5,
+            -28.23
+          ],
+          [
+            1.5,
+            -25.23
+          ],
+          [
+            -1.5,
+            -25.23
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural dome on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 21,
+    "usableParts": 9,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.404
+}

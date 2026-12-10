@@ -1,0 +1,20 @@
+variant,scene,rank,destination_key,landmark_key,form,reviewer_landmark,reviewer_destination,confidence,outcome,cue
+profile-revision,scene-01,53,Puxi,Jade Buddha Temple,Religious building,unknown,unknown,75,unknown,"Domed, towered church-like block; silhouette generic (flat slab plus one dome), matches no specific cathedral."
+profile-revision,scene-02,7,Kinshasa,Martyrs Stadium,Arena,unknown,unknown,88,unknown,"Only cabins, pines, a frozen pond and a dark ridge; no man-made landmark."
+profile-revision,scene-03,60,Changchun,Museum of the Imperial Palace of Manchukuo,Museum,unknown,unknown,85,unknown,"Tall rectangular prism on a gabled hall reads as a workshop chimney, not an obelisk."
+profile-revision,scene-04,43,Dalian,Lüshun Museum,Museum,unknown,unknown,85,unknown,Wide blank warehouse-like building with a rooftop vent; no steeple or monument.
+profile-revision,scene-05,56,Abidjan,Felix Houphouet Boigny Stadium,Arena,unknown,unknown,85,unknown,Central octagonal snow-covered basin is the focal point; background is mountain and firs.
+profile-revision,scene-06,39,Hanoi,Temple of Literature,Religious building,unknown,unknown,5,unknown,Snowy village with Santa's sleigh; no real-world landmark or text.
+profile-revision,scene-07,42,Bogotá,Estadio El Campín,Arena,unknown,unknown,5,unknown,Santa over cabins framing a large anonymous circular stadium-like ring.
+profile-revision,scene-08,54,Zhengzhou,Henan Museum,Museum,unknown,unknown,5,unknown,"Fantasy holiday diorama, not a city."
+profile-revision,scene-09,30,Weifang,Weifang World Kite Museum,Museum,unknown,unknown,5,unknown,Alpine chalets and a sleigh against a dark unnamed peak.
+profile-revision,scene-10,31,Nanjing,Dr. Sun Yat-sen Mausoleum,Monument,unknown,unknown,8,unknown,"Pale tapering obelisk-like spire on a squat plinth; generic, only loose resemblance."
+profile-revision,scene-11,24,Harbin,St. Sophia Cathedral,Religious building,unknown,unknown,8,unknown,Sage-green shallow dome with one flat-topped slab tower; too plain to name.
+profile-revision,scene-12,10,Ho Chi Minh City,Independence Palace,Palace,unknown,unknown,92,unknown,Christmas diorama with Santa; no real-world landmark or city label.
+profile-revision,scene-13,55,Ahmedabad,Sidi Saiyyed Mosque,Religious building,unknown,unknown,88,unknown,Abstract two-slab tower with a recessed dome; no real-city silhouette.
+profile-revision,scene-14,13,Lahore,Badshahi Mosque,Religious building,unknown,unknown,90,unknown,Generic snowy cabin village with a smooth unnamed mountain; no real landmark.
+profile-revision,scene-15,58,Kunming,Yuantong Temple,Religious building,unknown,unknown,88,unknown,A generic domed industrial block with twin chimneys matches no specific landmark.
+profile-revision,scene-16,59,Shijiazhuang,Hebei Museum,Museum,unknown,unknown,90,unknown,"Chalets, pines and Santa over an anonymous alp."
+profile-revision,scene-17,3,Chengdu,Wuhouci Temple,Religious building,unknown,unknown,88,unknown,Toy-like village against a dome-and-chimney plant; reads as a fictional workshop.
+profile-revision,scene-18,57,Nanning,Nanning Mosque,Religious building,unknown,unknown,85,unknown,Blocky domed building with a searchlight beam; fictional workshop architecture.
+profile-revision,scene-19,9,Lagos,"National Theatre, Nigeria",Needs classification,unknown,unknown,88,unknown,Santa before a circular platform in a generic snowbound village.

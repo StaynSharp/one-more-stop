@@ -1,0 +1,210 @@
+{
+  "city": {
+    "rank": 9,
+    "geonames_id": "2332459",
+    "destination": "Lagos",
+    "country": "NG",
+    "form": "Needs classification",
+    "landmark": "National Theatre, Nigeria",
+    "landmark_lat": 6.47638889,
+    "landmark_lon": 3.36944444,
+    "map_id": "Q6970499",
+    "source": "https://en.wikipedia.org/wiki/National_Theatre%2C_Nigeria",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "National Theatre, Nigeria",
+    "source": "OpenStreetMap plate + procedural gable",
+    "wikidata": "Q6970499",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            18.4,
+            45.3
+          ],
+          [
+            5.4,
+            48.3
+          ],
+          [
+            -1.2,
+            47.7
+          ],
+          [
+            -14.2,
+            44.2
+          ],
+          [
+            -25.5,
+            36.5
+          ],
+          [
+            -33.2,
+            25.8
+          ],
+          [
+            -36.1,
+            19.3
+          ],
+          [
+            -38.5,
+            6.2
+          ],
+          [
+            -36.7,
+            -6.8
+          ],
+          [
+            -34.4,
+            -13.3
+          ],
+          [
+            -26.7,
+            -24
+          ],
+          [
+            -21.9,
+            -28.7
+          ],
+          [
+            -10.1,
+            -35.3
+          ],
+          [
+            3,
+            -37.6
+          ],
+          [
+            9.5,
+            -37
+          ],
+          [
+            22.5,
+            -33.5
+          ],
+          [
+            28.5,
+            -29.9
+          ],
+          [
+            38,
+            -20.4
+          ],
+          [
+            44.5,
+            -8.6
+          ],
+          [
+            46.8,
+            4.4
+          ],
+          [
+            46.2,
+            11
+          ],
+          [
+            42.7,
+            24
+          ],
+          [
+            35,
+            34.7
+          ],
+          [
+            24.3,
+            43
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -29.85,
+            -30.07
+          ],
+          [
+            29.85,
+            -30.07
+          ],
+          [
+            29.85,
+            30.07
+          ],
+          [
+            -29.85,
+            30.07
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 12,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -31.99,
+            -32.21
+          ],
+          [
+            31.99,
+            -32.21
+          ],
+          [
+            31.99,
+            32.21
+          ],
+          [
+            -31.99,
+            32.21
+          ]
+        ],
+        "minHeight": 12,
+        "height": 18,
+        "color": 12173512,
+        "procedural": true,
+        "form": "gable"
+      },
+      {
+        "ring": [
+          [
+            -8.53,
+            -8.59
+          ],
+          [
+            8.53,
+            -8.59
+          ],
+          [
+            8.53,
+            8.59
+          ],
+          [
+            -8.53,
+            8.59
+          ]
+        ],
+        "minHeight": 18,
+        "height": 26,
+        "color": 14209730,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural gable on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 3,
+    "usableParts": 2,
+    "minimumHeight": 3,
+    "nearPinParts": 2
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.517
+}

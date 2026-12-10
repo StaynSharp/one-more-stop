@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 28,
+    "geonames_id": "1808722",
+    "destination": "Hefei",
+    "country": "CN",
+    "form": "Arena",
+    "landmark": "Anhui Laomingguang Stadium",
+    "landmark_lat": 31.855316,
+    "landmark_lon": 117.29013,
+    "map_id": "Q4764371",
+    "source": "https://en.wikipedia.org/wiki/Anhui_Laomingguang_Stadium",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 5,
+    "usableParts": 2,
+    "minimumHeight": 3,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.386
+}

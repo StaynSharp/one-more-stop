@@ -1,0 +1,210 @@
+{
+  "city": {
+    "rank": 3,
+    "geonames_id": "1815286",
+    "destination": "Chengdu",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Wuhouci Temple",
+    "landmark_lat": 30.648306,
+    "landmark_lon": 104.047028,
+    "map_id": "Q1069942",
+    "source": "https://en.wikivoyage.org/wiki/Chengdu#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Wuhouci Temple",
+    "source": "OpenStreetMap plate + procedural dome",
+    "wikidata": "Q1069942",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            -0.9,
+            3.6
+          ],
+          [
+            -0.4,
+            -3
+          ],
+          [
+            11.4,
+            -2.5
+          ],
+          [
+            12.4,
+            -16.9
+          ],
+          [
+            22.2,
+            -16.4
+          ],
+          [
+            20.6,
+            4.6
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -7.16,
+            -6.67
+          ],
+          [
+            7.16,
+            -6.67
+          ],
+          [
+            7.16,
+            6.67
+          ],
+          [
+            -7.16,
+            6.67
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 12,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -5.2,
+            -4.84
+          ],
+          [
+            5.2,
+            -4.84
+          ],
+          [
+            5.2,
+            4.84
+          ],
+          [
+            -5.2,
+            4.84
+          ]
+        ],
+        "minHeight": 12,
+        "height": 15,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -5.77,
+            -5.38
+          ],
+          [
+            5.77,
+            -5.38
+          ],
+          [
+            5.77,
+            5.38
+          ],
+          [
+            -5.77,
+            5.38
+          ]
+        ],
+        "minHeight": 15,
+        "height": 22,
+        "color": 12175547,
+        "procedural": true,
+        "form": "roundDome"
+      },
+      {
+        "ring": [
+          [
+            -0.54,
+            -0.54
+          ],
+          [
+            0.54,
+            -0.54
+          ],
+          [
+            0.54,
+            0.54
+          ],
+          [
+            -0.54,
+            0.54
+          ]
+        ],
+        "minHeight": 22,
+        "height": 28,
+        "color": 14209730,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            8.18
+          ],
+          [
+            1.5,
+            8.18
+          ],
+          [
+            1.5,
+            11.18
+          ],
+          [
+            -1.5,
+            11.18
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            -11.18
+          ],
+          [
+            1.5,
+            -11.18
+          ],
+          [
+            1.5,
+            -8.18
+          ],
+          [
+            -1.5,
+            -8.18
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural dome on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 42,
+    "usableParts": 19,
+    "minimumHeight": 3,
+    "nearPinParts": 4
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.237
+}

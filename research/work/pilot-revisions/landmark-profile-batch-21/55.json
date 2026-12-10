@@ -1,0 +1,202 @@
+{
+  "city": {
+    "rank": 55,
+    "geonames_id": "1279233",
+    "destination": "Ahmedabad",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "Sidi Saiyyed Mosque",
+    "landmark_lat": 23.026803,
+    "landmark_lon": 72.581019,
+    "map_id": "Q2032778",
+    "source": "https://en.wikivoyage.org/wiki/Ahmedabad/Central_Zone#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Sidi Saiyyed Mosque",
+    "source": "OpenStreetMap plate + procedural dome",
+    "wikidata": "Q2032778",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            -8.6,
+            -34
+          ],
+          [
+            6.8,
+            -34
+          ],
+          [
+            6.8,
+            -14.3
+          ],
+          [
+            -8.6,
+            -13.7
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -4.77,
+            -6.29
+          ],
+          [
+            4.77,
+            -6.29
+          ],
+          [
+            4.77,
+            6.29
+          ],
+          [
+            -4.77,
+            6.29
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 12,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -3.46,
+            -4.57
+          ],
+          [
+            3.46,
+            -4.57
+          ],
+          [
+            3.46,
+            4.57
+          ],
+          [
+            -3.46,
+            4.57
+          ]
+        ],
+        "minHeight": 12,
+        "height": 15,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -3.85,
+            -5.08
+          ],
+          [
+            3.85,
+            -5.08
+          ],
+          [
+            3.85,
+            5.08
+          ],
+          [
+            -3.85,
+            5.08
+          ]
+        ],
+        "minHeight": 15,
+        "height": 22,
+        "color": 12175547,
+        "procedural": true,
+        "form": "roundDome"
+      },
+      {
+        "ring": [
+          [
+            -0.51,
+            -0.51
+          ],
+          [
+            0.51,
+            -0.51
+          ],
+          [
+            0.51,
+            0.51
+          ],
+          [
+            -0.51,
+            0.51
+          ]
+        ],
+        "minHeight": 22,
+        "height": 28,
+        "color": 14209730,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            7.63
+          ],
+          [
+            1.5,
+            7.63
+          ],
+          [
+            1.5,
+            10.63
+          ],
+          [
+            -1.5,
+            10.63
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            -10.63
+          ],
+          [
+            1.5,
+            -10.63
+          ],
+          [
+            1.5,
+            -7.63
+          ],
+          [
+            -1.5,
+            -7.63
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural dome on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 34,
+    "usableParts": 2,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.473
+}

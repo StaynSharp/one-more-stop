@@ -1,0 +1,202 @@
+{
+  "city": {
+    "rank": 53,
+    "geonames_id": "11072148",
+    "destination": "Puxi",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Jade Buddha Temple",
+    "landmark_lat": 31.24319167,
+    "landmark_lon": 121.44052778,
+    "map_id": "Q967601",
+    "source": "https://www.shanghai.gov.cn/nw17239/20260928/b7e4fcd79c274fb7b95a88f2cfe662df.html",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Jade Buddha Temple",
+    "source": "OpenStreetMap plate + procedural dome",
+    "wikidata": "Q967601",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            -6.2,
+            3.1
+          ],
+          [
+            7.6,
+            -6.1
+          ],
+          [
+            13.7,
+            3.6
+          ],
+          [
+            -0.1,
+            12.3
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -6.17,
+            -5.7
+          ],
+          [
+            6.17,
+            -5.7
+          ],
+          [
+            6.17,
+            5.7
+          ],
+          [
+            -6.17,
+            5.7
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 12,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -4.48,
+            -4.14
+          ],
+          [
+            4.48,
+            -4.14
+          ],
+          [
+            4.48,
+            4.14
+          ],
+          [
+            -4.48,
+            4.14
+          ]
+        ],
+        "minHeight": 12,
+        "height": 15,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -4.97,
+            -4.6
+          ],
+          [
+            4.97,
+            -4.6
+          ],
+          [
+            4.97,
+            4.6
+          ],
+          [
+            -4.97,
+            4.6
+          ]
+        ],
+        "minHeight": 15,
+        "height": 22,
+        "color": 12175547,
+        "procedural": true,
+        "form": "roundDome"
+      },
+      {
+        "ring": [
+          [
+            -0.46,
+            -0.46
+          ],
+          [
+            0.46,
+            -0.46
+          ],
+          [
+            0.46,
+            0.46
+          ],
+          [
+            -0.46,
+            0.46
+          ]
+        ],
+        "minHeight": 22,
+        "height": 28,
+        "color": 14209730,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            6.78
+          ],
+          [
+            1.5,
+            6.78
+          ],
+          [
+            1.5,
+            9.78
+          ],
+          [
+            -1.5,
+            9.78
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            -9.78
+          ],
+          [
+            1.5,
+            -9.78
+          ],
+          [
+            1.5,
+            -6.78
+          ],
+          [
+            -1.5,
+            -6.78
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural dome on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 24,
+    "usableParts": 22,
+    "minimumHeight": 3,
+    "nearPinParts": 4
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.977
+}

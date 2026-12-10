@@ -1,0 +1,20 @@
+variant,scene,rank,destination_key,landmark_key,reviewer_landmark,reviewer_destination,confidence,outcome,cue
+baseline-extraction,scene-01,54,Zhengzhou,Henan Museum,unknown,unknown,88,unknown,"No real landmark, skyline or signage anywhere in frame."
+baseline-extraction,scene-02,3,Chengdu,Wuhouci Temple,unknown,unknown,88,unknown,Generic Santa-village render with no recognisable building or text.
+baseline-extraction,scene-03,56,Abidjan,Felix Houphouet Boigny Stadium,unknown,unknown,82,unknown,"Broad conical snow mountain, too smooth and generic to name."
+baseline-extraction,scene-04,53,Puxi,Jade Buddha Temple,unknown,unknown,88,unknown,Low-poly cabins and sleigh; no identifiable architecture or terrain profile.
+baseline-extraction,scene-05,39,Hanoi,Temple of Literature,unknown,unknown,88,unknown,"Generic alpine/Nordic motif, not a real place."
+baseline-extraction,scene-06,31,Nanjing,Dr. Sun Yat-sen Mausoleum,unknown,unknown,88,unknown,Chimney smoke over cabins beneath a featureless mountain; no skyline or label.
+baseline-extraction,scene-07,60,Changchun,Museum of the Imperial Palace of Manchukuo,unknown,unknown,88,unknown,Christmas-card village; nothing naming a real city.
+baseline-extraction,scene-08,24,Harbin,St. Sophia Cathedral,unknown,unknown,88,unknown,Generic snowy cabin village; blank rounded mountain.
+baseline-extraction,scene-09,7,Kinshasa,Martyrs Stadium,unknown,unknown,88,unknown,Same vignette; featureless hill silhouette rather than a skyline.
+baseline-extraction,scene-10,55,Ahmedabad,Sidi Saiyyed Mosque,unknown,unknown,87,unknown,Snow-roofed cabins and a smooth generic mountain.
+baseline-extraction,scene-11,13,Lahore,Badshahi Mosque,unknown,unknown,87,unknown,Cabin cluster with Santa; no monument or distinctive terrain.
+baseline-extraction,scene-12,30,Weifang,Weifang World Kite Museum,unknown,unknown,86,unknown,Cozy chalets against a plain rounded peak.
+baseline-extraction,scene-13,9,Lagos,"National Theatre, Nigeria",unknown,unknown,86,unknown,Closest framing of the same cabins; nothing identifiable.
+baseline-extraction,scene-14,43,Dalian,Lüshun Museum,unknown,unknown,15,unknown,Fictional Santa's Village; generic Christmas-card iconography.
+baseline-extraction,scene-15,10,Ho Chi Minh City,Independence Palace,unknown,unknown,15,unknown,Same cluster from another angle; no signage.
+baseline-extraction,scene-16,58,Kunming,Yuantong Temple,unknown,unknown,15,unknown,Snow-laden pines and a featureless rounded mountain.
+baseline-extraction,scene-17,57,Nanning,Nanning Mosque,unknown,unknown,15,unknown,Wider view of the mock village; purely symbolic imagery.
+baseline-extraction,scene-18,42,Bogotá,Estadio El Campín,unknown,unknown,15,unknown,Generic timber cabins with a smooth snowdrift hill.
+baseline-extraction,scene-19,59,Shijiazhuang,Hebei Museum,unknown,unknown,15,unknown,Santa's sleigh over snowy roofs; zero real-world cues.

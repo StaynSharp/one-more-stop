@@ -1,0 +1,55 @@
+{
+  "city": {
+    "rank": 55,
+    "geonames_id": "1279233",
+    "destination": "Ahmedabad",
+    "country": "IN",
+    "form": "Religious building",
+    "landmark": "Sidi Saiyyed Mosque",
+    "landmark_lat": 23.026803,
+    "landmark_lon": 72.581019,
+    "map_id": "Q2032778",
+    "source": "https://en.wikivoyage.org/wiki/Ahmedabad/Central_Zone#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Sidi Saiyyed Mosque",
+    "parts": [
+      {
+        "ring": [
+          [
+            -8.6,
+            -34
+          ],
+          [
+            6.8,
+            -34
+          ],
+          [
+            6.8,
+            -14.3
+          ],
+          [
+            -8.6,
+            -13.7
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/230268/725810"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 34,
+    "usableParts": 2,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.473
+}

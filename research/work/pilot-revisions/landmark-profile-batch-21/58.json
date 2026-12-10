@@ -1,0 +1,202 @@
+{
+  "city": {
+    "rank": 58,
+    "geonames_id": "1804651",
+    "destination": "Kunming",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Yuantong Temple",
+    "landmark_lat": 25.055039,
+    "landmark_lon": 102.710348,
+    "map_id": "Q864894",
+    "source": "https://en.wikivoyage.org/wiki/Kunming#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Yuantong Temple",
+    "source": "OpenStreetMap plate + procedural dome",
+    "wikidata": "Q864894",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            8.9,
+            -29.9
+          ],
+          [
+            39.1,
+            -24.5
+          ],
+          [
+            35.9,
+            -4.5
+          ],
+          [
+            5.6,
+            -9.3
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -10.38,
+            -7.87
+          ],
+          [
+            10.38,
+            -7.87
+          ],
+          [
+            10.38,
+            7.87
+          ],
+          [
+            -10.38,
+            7.87
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 12,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -7.54,
+            -5.71
+          ],
+          [
+            7.54,
+            -5.71
+          ],
+          [
+            7.54,
+            5.71
+          ],
+          [
+            -7.54,
+            5.71
+          ]
+        ],
+        "minHeight": 12,
+        "height": 15,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -8.38,
+            -6.35
+          ],
+          [
+            8.38,
+            -6.35
+          ],
+          [
+            8.38,
+            6.35
+          ],
+          [
+            -8.38,
+            6.35
+          ]
+        ],
+        "minHeight": 15,
+        "height": 22,
+        "color": 12175547,
+        "procedural": true,
+        "form": "roundDome"
+      },
+      {
+        "ring": [
+          [
+            -0.64,
+            -0.64
+          ],
+          [
+            0.64,
+            -0.64
+          ],
+          [
+            0.64,
+            0.64
+          ],
+          [
+            -0.64,
+            0.64
+          ]
+        ],
+        "minHeight": 22,
+        "height": 28,
+        "color": 14209730,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            9.93
+          ],
+          [
+            1.5,
+            9.93
+          ],
+          [
+            1.5,
+            12.93
+          ],
+          [
+            -1.5,
+            12.93
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            -12.93
+          ],
+          [
+            1.5,
+            -12.93
+          ],
+          [
+            1.5,
+            -9.93
+          ],
+          [
+            -1.5,
+            -9.93
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural dome on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 43,
+    "usableParts": 10,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.41
+}

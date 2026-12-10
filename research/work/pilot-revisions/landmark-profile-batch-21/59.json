@@ -1,0 +1,130 @@
+{
+  "city": {
+    "rank": 59,
+    "geonames_id": "1795270",
+    "destination": "Shijiazhuang",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Hebei Museum",
+    "landmark_lat": 38.040949,
+    "landmark_lon": 114.523183,
+    "map_id": "Q11141357",
+    "source": "https://en.wikipedia.org/wiki/Hebei_Museum",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Hebei Museum",
+    "source": "OpenStreetMap plate + procedural gable",
+    "wikidata": "Q11141357",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            -6.9,
+            -73.1
+          ],
+          [
+            66.9,
+            -75
+          ],
+          [
+            68.8,
+            12.4
+          ],
+          [
+            -5,
+            14.3
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -26.5,
+            -31.25
+          ],
+          [
+            26.5,
+            -31.25
+          ],
+          [
+            26.5,
+            31.25
+          ],
+          [
+            -26.5,
+            31.25
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 14,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -28.39,
+            -33.49
+          ],
+          [
+            28.39,
+            -33.49
+          ],
+          [
+            28.39,
+            33.49
+          ],
+          [
+            -28.39,
+            33.49
+          ]
+        ],
+        "minHeight": 14,
+        "height": 20,
+        "color": 12173512,
+        "procedural": true,
+        "form": "gable"
+      },
+      {
+        "ring": [
+          [
+            -7.57,
+            -8.93
+          ],
+          [
+            7.57,
+            -8.93
+          ],
+          [
+            7.57,
+            8.93
+          ],
+          [
+            -7.57,
+            8.93
+          ]
+        ],
+        "minHeight": 20,
+        "height": 28,
+        "color": 14209730,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural gable on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 3,
+    "usableParts": 1,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.861
+}

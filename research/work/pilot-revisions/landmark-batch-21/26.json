@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 26,
+    "geonames_id": "1812545",
+    "destination": "Dongguan",
+    "country": "CN",
+    "form": "Arena",
+    "landmark": "Dongguan Arena",
+    "landmark_lat": 23.0244,
+    "landmark_lon": 113.7481,
+    "map_id": "Q5295899",
+    "source": "https://en.wikipedia.org/wiki/Dongguan_Arena",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 7,
+    "usableParts": 1,
+    "minimumHeight": 3,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.42
+}

@@ -1,0 +1,55 @@
+{
+  "city": {
+    "rank": 39,
+    "geonames_id": "1581130",
+    "destination": "Hanoi",
+    "country": "VN",
+    "form": "Religious building",
+    "landmark": "Temple of Literature",
+    "landmark_lat": 21.0291,
+    "landmark_lon": 105.8361,
+    "map_id": "Q1202019",
+    "source": "https://en.wikivoyage.org/wiki/Hanoi#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Temple of Literature",
+    "parts": [
+      {
+        "ring": [
+          [
+            20,
+            -10.7
+          ],
+          [
+            26.7,
+            -7.9
+          ],
+          [
+            17.8,
+            14.9
+          ],
+          [
+            11.7,
+            12.1
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/210291/1058361"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 112,
+    "usableParts": 37,
+    "minimumHeight": 3,
+    "nearPinParts": 2
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.742
+}

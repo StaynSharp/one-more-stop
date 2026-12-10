@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 22,
+    "geonames_id": "1185241",
+    "destination": "Dhaka",
+    "country": "BD",
+    "form": "Fortification",
+    "landmark": "Lalbagh Fort",
+    "landmark_lat": 23.719033,
+    "landmark_lon": 90.388058,
+    "map_id": "Q1801226",
+    "source": "https://en.wikivoyage.org/wiki/Dhaka/Old_Dhaka#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 31,
+    "usableParts": 2,
+    "minimumHeight": 3,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.475
+}

@@ -1,0 +1,106 @@
+{
+  "city": {
+    "rank": 31,
+    "geonames_id": "1799962",
+    "destination": "Nanjing",
+    "country": "CN",
+    "form": "Monument",
+    "landmark": "Dr. Sun Yat-sen Mausoleum",
+    "landmark_lat": 32.06437,
+    "landmark_lon": 118.84829,
+    "map_id": "Q1338405",
+    "source": "https://en.wikivoyage.org/wiki/Nanjing#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Dr. Sun Yat-sen Mausoleum",
+    "source": "OpenStreetMap plate + procedural obelisk",
+    "wikidata": "Q1338405",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            -13.2,
+            10.7
+          ],
+          [
+            -14.2,
+            -12.1
+          ],
+          [
+            12.6,
+            -13.6
+          ],
+          [
+            14.1,
+            9.2
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -7.78,
+            -6.68
+          ],
+          [
+            7.78,
+            -6.68
+          ],
+          [
+            7.78,
+            6.68
+          ],
+          [
+            -7.78,
+            6.68
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 6,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -2.55,
+            -2.19
+          ],
+          [
+            2.55,
+            -2.19
+          ],
+          [
+            2.55,
+            2.19
+          ],
+          [
+            -2.55,
+            2.19
+          ]
+        ],
+        "minHeight": 6,
+        "height": 38,
+        "color": 15263455,
+        "procedural": true,
+        "form": "pyramid"
+      }
+    ]
+  },
+  "status": "Procedural obelisk on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 1,
+    "usableParts": 2,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.372
+}

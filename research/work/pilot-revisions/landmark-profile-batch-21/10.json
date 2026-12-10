@@ -1,0 +1,183 @@
+{
+  "city": {
+    "rank": 10,
+    "geonames_id": "1566083",
+    "destination": "Ho Chi Minh City",
+    "country": "VN",
+    "form": "Palace",
+    "landmark": "Independence Palace",
+    "landmark_lat": 10.7771,
+    "landmark_lon": 106.69551,
+    "map_id": "Q933384",
+    "source": "https://en.wikivoyage.org/wiki/Ho_Chi_Minh_City#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Independence Palace",
+    "source": "OpenStreetMap plate + procedural upturned",
+    "wikidata": "Q933384",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            4.3,
+            -9.8
+          ],
+          [
+            36,
+            19.5
+          ],
+          [
+            16.6,
+            40
+          ],
+          [
+            7.2,
+            31.2
+          ],
+          [
+            10.2,
+            28.3
+          ],
+          [
+            -3.3,
+            15.4
+          ],
+          [
+            -20.3,
+            33.6
+          ],
+          [
+            -16.8,
+            36.5
+          ],
+          [
+            -36.1,
+            57
+          ],
+          [
+            -59,
+            35.9
+          ],
+          [
+            -40.2,
+            14.8
+          ],
+          [
+            -37.3,
+            17.8
+          ],
+          [
+            -20.3,
+            -0.4
+          ],
+          [
+            -33.8,
+            -12.7
+          ],
+          [
+            -36.7,
+            -9.2
+          ],
+          [
+            -46.7,
+            -18
+          ],
+          [
+            -27.3,
+            -38.5
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -31.35,
+            -31.52
+          ],
+          [
+            31.35,
+            -31.52
+          ],
+          [
+            31.35,
+            31.52
+          ],
+          [
+            -31.35,
+            31.52
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 12,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -37.05,
+            -37.25
+          ],
+          [
+            37.05,
+            -37.25
+          ],
+          [
+            37.05,
+            37.25
+          ],
+          [
+            -37.05,
+            37.25
+          ]
+        ],
+        "minHeight": 12,
+        "height": 24,
+        "color": 8019786,
+        "procedural": true,
+        "form": "upturnedRoof"
+      },
+      {
+        "ring": [
+          [
+            -14.25,
+            -14.32
+          ],
+          [
+            14.25,
+            -14.32
+          ],
+          [
+            14.25,
+            14.32
+          ],
+          [
+            -14.25,
+            14.32
+          ]
+        ],
+        "minHeight": 24,
+        "height": 29,
+        "color": 7164995,
+        "procedural": true,
+        "form": "upturnedRoof"
+      }
+    ]
+  },
+  "status": "Procedural upturned on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 47,
+    "usableParts": 1,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.67
+}

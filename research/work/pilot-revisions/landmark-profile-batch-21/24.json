@@ -1,0 +1,254 @@
+{
+  "city": {
+    "rank": 24,
+    "geonames_id": "2037013",
+    "destination": "Harbin",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "St. Sophia Cathedral",
+    "landmark_lat": 45.768094,
+    "landmark_lon": 126.621522,
+    "map_id": "Q1632027",
+    "source": "https://en.wikivoyage.org/wiki/Harbin#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "St. Sophia Cathedral",
+    "source": "OpenStreetMap plate + procedural dome",
+    "wikidata": "Q1632027",
+    "framing": "skyline",
+    "parts": [
+      {
+        "ring": [
+          [
+            -39.7,
+            -12.2
+          ],
+          [
+            -25.2,
+            -16.8
+          ],
+          [
+            -26.4,
+            -20.1
+          ],
+          [
+            -14.4,
+            -24.3
+          ],
+          [
+            -13.1,
+            -21
+          ],
+          [
+            -7.7,
+            -22.6
+          ],
+          [
+            -1.5,
+            -21.8
+          ],
+          [
+            1.5,
+            -19.7
+          ],
+          [
+            3.1,
+            -16.8
+          ],
+          [
+            2.3,
+            -12.6
+          ],
+          [
+            0.6,
+            -10.2
+          ],
+          [
+            -2.3,
+            -7.7
+          ],
+          [
+            -8.5,
+            -5.6
+          ],
+          [
+            -7.3,
+            -1.8
+          ],
+          [
+            -20.6,
+            2.3
+          ],
+          [
+            -21.4,
+            -1.4
+          ],
+          [
+            -35.2,
+            2.7
+          ]
+        ],
+        "minHeight": 0,
+        "height": 2.5,
+        "color": 3752524
+      },
+      {
+        "ring": [
+          [
+            -13.27,
+            -8.37
+          ],
+          [
+            13.27,
+            -8.37
+          ],
+          [
+            13.27,
+            8.37
+          ],
+          [
+            -13.27,
+            8.37
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 12,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -9.63,
+            -6.08
+          ],
+          [
+            9.63,
+            -6.08
+          ],
+          [
+            9.63,
+            6.08
+          ],
+          [
+            -9.63,
+            6.08
+          ]
+        ],
+        "minHeight": 12,
+        "height": 15,
+        "color": 10133670,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -10.7,
+            -6.75
+          ],
+          [
+            10.7,
+            -6.75
+          ],
+          [
+            10.7,
+            6.75
+          ],
+          [
+            -10.7,
+            6.75
+          ]
+        ],
+        "minHeight": 15,
+        "height": 22,
+        "color": 12175547,
+        "procedural": true,
+        "form": "roundDome"
+      },
+      {
+        "ring": [
+          [
+            -0.68,
+            -0.68
+          ],
+          [
+            0.68,
+            -0.68
+          ],
+          [
+            0.68,
+            0.68
+          ],
+          [
+            -0.68,
+            0.68
+          ]
+        ],
+        "minHeight": 22,
+        "height": 28,
+        "color": 14209730,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            10.65
+          ],
+          [
+            1.5,
+            10.65
+          ],
+          [
+            1.5,
+            13.65
+          ],
+          [
+            -1.5,
+            13.65
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      },
+      {
+        "ring": [
+          [
+            -1.5,
+            -13.65
+          ],
+          [
+            1.5,
+            -13.65
+          ],
+          [
+            1.5,
+            -10.65
+          ],
+          [
+            -1.5,
+            -10.65
+          ]
+        ],
+        "minHeight": 2.5,
+        "height": 32,
+        "color": 14275266,
+        "procedural": true
+      }
+    ]
+  },
+  "status": "Procedural dome on extracted plate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 8,
+    "usableParts": 7,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.414
+}

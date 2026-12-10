@@ -1,0 +1,85 @@
+{
+  "city": {
+    "rank": 3,
+    "geonames_id": "1815286",
+    "destination": "Chengdu",
+    "country": "CN",
+    "form": "Religious building",
+    "landmark": "Wuhouci Temple",
+    "landmark_lat": 30.648306,
+    "landmark_lon": 104.047028,
+    "map_id": "Q1069942",
+    "source": "https://en.wikivoyage.org/wiki/Chengdu#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Wuhouci Temple",
+    "parts": [
+      {
+        "ring": [
+          [
+            -0.9,
+            3.6
+          ],
+          [
+            -0.4,
+            -3
+          ],
+          [
+            11.4,
+            -2.5
+          ],
+          [
+            12.4,
+            -16.9
+          ],
+          [
+            22.2,
+            -16.4
+          ],
+          [
+            20.6,
+            4.6
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      },
+      {
+        "ring": [
+          [
+            -13.2,
+            -7.2
+          ],
+          [
+            0.1,
+            -6.1
+          ],
+          [
+            -0.9,
+            3.6
+          ],
+          [
+            -13.8,
+            2.1
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/306483/1040470"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 42,
+    "usableParts": 19,
+    "minimumHeight": 3,
+    "nearPinParts": 4
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.237
+}

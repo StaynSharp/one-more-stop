@@ -1,0 +1,175 @@
+{
+  "city": {
+    "rank": 13,
+    "geonames_id": "1172451",
+    "destination": "Lahore",
+    "country": "PK",
+    "form": "Religious building",
+    "landmark": "Badshahi Mosque",
+    "landmark_lat": 31.588229,
+    "landmark_lon": 74.310074,
+    "map_id": "Q330872",
+    "source": "https://en.wikivoyage.org/wiki/Lahore#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Badshahi Mosque",
+    "parts": [
+      {
+        "ring": [
+          [
+            -99.5,
+            -57.8
+          ],
+          [
+            -97,
+            -60.4
+          ],
+          [
+            -93.9,
+            -60.9
+          ],
+          [
+            -90.3,
+            -58.8
+          ],
+          [
+            -89.3,
+            -56.8
+          ],
+          [
+            70.2,
+            -88.3
+          ],
+          [
+            70.7,
+            -90.8
+          ],
+          [
+            73.3,
+            -92.9
+          ],
+          [
+            75.3,
+            -93.4
+          ],
+          [
+            75.8,
+            -84.2
+          ],
+          [
+            78.3,
+            -68.5
+          ],
+          [
+            88.5,
+            -15.1
+          ],
+          [
+            101.2,
+            -17.2
+          ],
+          [
+            105.8,
+            4.7
+          ],
+          [
+            93.1,
+            7.2
+          ],
+          [
+            107.3,
+            76.8
+          ],
+          [
+            109.9,
+            76.3
+          ],
+          [
+            112.9,
+            77.8
+          ],
+          [
+            113.9,
+            80.9
+          ],
+          [
+            112.9,
+            83.9
+          ],
+          [
+            111.4,
+            85
+          ],
+          [
+            108.8,
+            85
+          ],
+          [
+            106.3,
+            84.5
+          ],
+          [
+            104.8,
+            80.9
+          ],
+          [
+            -55.3,
+            113.9
+          ],
+          [
+            -56.8,
+            117
+          ],
+          [
+            -58.3,
+            118
+          ],
+          [
+            -61.9,
+            117.5
+          ],
+          [
+            -63.4,
+            114.4
+          ],
+          [
+            -63.4,
+            112.4
+          ],
+          [
+            -93.9,
+            -49.7
+          ],
+          [
+            -97,
+            -49.7
+          ],
+          [
+            -99,
+            -51.7
+          ],
+          [
+            -100,
+            -54.8
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/315882/743101"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 2,
+    "usableParts": 1,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.463
+}

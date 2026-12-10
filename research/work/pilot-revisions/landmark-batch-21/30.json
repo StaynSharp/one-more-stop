@@ -1,0 +1,71 @@
+{
+  "city": {
+    "rank": 30,
+    "geonames_id": "1791681",
+    "destination": "Weifang",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Weifang World Kite Museum",
+    "landmark_lat": 36.70372,
+    "landmark_lon": 119.10899,
+    "map_id": "Q55698056",
+    "source": "https://en.wikivoyage.org/wiki/Weifang#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Weifang World Kite Museum",
+    "parts": [
+      {
+        "ring": [
+          [
+            -34,
+            -26.8
+          ],
+          [
+            80.8,
+            -29.6
+          ],
+          [
+            81.3,
+            25.4
+          ],
+          [
+            -36.4,
+            27.3
+          ],
+          [
+            -35.9,
+            6.2
+          ],
+          [
+            -41.6,
+            5.8
+          ],
+          [
+            -41.6,
+            -10
+          ],
+          [
+            -34.4,
+            -11.9
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/367037/1191090"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 4,
+    "usableParts": 1,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.428
+}

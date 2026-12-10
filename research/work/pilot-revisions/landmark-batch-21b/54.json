@@ -1,0 +1,71 @@
+{
+  "city": {
+    "rank": 54,
+    "geonames_id": "1784658",
+    "destination": "Zhengzhou",
+    "country": "CN",
+    "form": "Museum",
+    "landmark": "Henan Museum",
+    "landmark_lat": 34.788889,
+    "landmark_lon": 113.666111,
+    "map_id": "Q857752",
+    "source": "https://en.wikivoyage.org/wiki/Zhengzhou#See",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": {
+    "label": "Henan Museum",
+    "parts": [
+      {
+        "ring": [
+          [
+            29,
+            -38.2
+          ],
+          [
+            29,
+            0
+          ],
+          [
+            -20,
+            0
+          ],
+          [
+            -20.5,
+            -38.2
+          ],
+          [
+            -69.5,
+            -37.7
+          ],
+          [
+            -69.5,
+            -100.9
+          ],
+          [
+            77,
+            -101.4
+          ],
+          [
+            77,
+            -38.2
+          ]
+        ],
+        "height": 5,
+        "minHeight": 0
+      }
+    ],
+    "source": "OpenStreetMap",
+    "id": "osm/347889/1136661"
+  },
+  "status": "Geometry candidate; identity unverified",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 13,
+    "usableParts": 1,
+    "minimumHeight": 3,
+    "nearPinParts": 1
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 0.47
+}

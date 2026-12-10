@@ -1,0 +1,27 @@
+{
+  "city": {
+    "rank": 49,
+    "geonames_id": "1787093",
+    "destination": "Yantai",
+    "country": "CN",
+    "form": "Needs classification",
+    "landmark": "Yantai Shimao No.1 The Harbour",
+    "landmark_lat": 37.5401,
+    "landmark_lon": 121.4073,
+    "map_id": "Q5391505",
+    "source": "https://en.wikipedia.org/wiki/Yantai_Shimao_No.1_The_Harbour",
+    "identity_status": "Catalog landmark with entity pin; verify geometry belongs to the feature"
+  },
+  "model": null,
+  "status": "No suitable geometry",
+  "detail": "",
+  "diagnostics": {
+    "buildingFeatures": 30,
+    "usableParts": 1,
+    "minimumHeight": 3,
+    "nearPinParts": 0
+  },
+  "distance_method": "footprint-edge",
+  "tile_pattern": "https://tiles.openfreemap.org/planet/20261115_080022_pt/{z}/{x}/{y}.pbf",
+  "seconds": 1.97
+}
